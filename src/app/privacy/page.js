@@ -95,7 +95,7 @@ const SECTIONS = [
     body: (
       <p>
         For any privacy-related questions, email us at{" "}
-        <a href="mailto:info@iattechnologies.com">info@iattechnologies.com</a>.
+        <a href="mailto:contact@iatsolutions.co">contact@iatsolutions.co</a>.
       </p>
     ),
   },

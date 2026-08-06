@@ -343,7 +343,7 @@ export default function HomePage() {
               Tell us what slows your team down. We&apos;ll come back with a
               blueprint, a timeline, and a fixed quote — free, within 48 hours.
             </p>
-            <a href="mailto:info@iattechnologies.com" className="btn">
+            <a href="mailto:contact@iatsolutions.co" className="btn">
               Book a free discovery call <span className="arr">→</span>
             </a>
           </div>

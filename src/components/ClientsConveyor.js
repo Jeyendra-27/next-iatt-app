@@ -17,7 +17,8 @@ const CLIENTS = [
   "Vesa.png",
   "logo (1).png",
   "envisage-logo.jpg",
-  "rapidbox.png"
+  "rapidbox.png",
+  "mindmax.png"
 ];
 
 const LOGO_W = 240;

@@ -79,7 +79,7 @@ export default function ContactPage() {
                 <div>
                   <div className="ilab">Email</div>
                   <div className="ival">
-                    info@iattechnologies.com
+                    contact@iatsolutions.co
                   </div>
                 </div>
               </div>
