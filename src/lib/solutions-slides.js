@@ -70,30 +70,8 @@ const slides = [
   },
   {
     extra: "rev",
-    bg: "#0E7C66", fg: "#F0FBF7", ac: "#FFD166",
-    html: `<div class="bignum">04</div>
-    <div class="inner">
-      <div class="devwrap"><div class="devfloat">
-        <div class="laptop"><div class="lap-screen"><div class="lap-cam"></div><div class="lap-view">
-          <img class="lap-img" src="/images/pms.png" alt="Project screenshot">
-        </div></div><div class="lap-base"></div></div>
-      </div></div>
-      <div>
-        <span class="eyebrow mono t t1">04 — Web application</span>
-        <h2 class="t t2">Provider Management <em>System</em></h2>
-        <p class="desc t t3">Credentialing and network management for a healthcare group — onboarding providers, tracking licences and expiries, and giving compliance teams a live dashboard instead of spreadsheets.</p>
-        <div class="meta t t4">
-          <div class="mrow"><span class="mlab">Industry</span><span class="indus">Healthcare</span></div>
-          <div class="mrow"><span class="mlab">Platform</span><span class="mval">Web application</span></div>
-          <div class="mrow"><span class="mlab">Tech stack</span><span class="chips" data-tech="React,Django,PostgreSQL"></span></div>
-        </div>
-      </div>
-    </div>`,
-  },
-  {
-    extra: "",
     bg: "#D7263D", fg: "#FFF5F5", ac: "#FFD166",
-    html: `<div class="bignum">05</div>
+    html: `<div class="bignum">04</div>
     <div class="inner">
       <div class="devwrap"><div class="devfloat">
         <div class="phone"><div class="ph-view"><div class="ph-notch"></div>
@@ -101,7 +79,7 @@ const slides = [
         </div></div>
       </div></div>
       <div>
-        <span class="eyebrow mono t t1">05 — Mobile application</span>
+        <span class="eyebrow mono t t1">04 — Mobile application</span>
         <h2 class="t t2">POS <em>Application</em></h2>
         <p class="desc t t3">A counter-speed point-of-sale app for retail stores — barcode billing, split payments, and day-close reports that work offline and sync the moment the network returns.</p>
         <div class="meta t t4">
@@ -113,31 +91,9 @@ const slides = [
     </div>`,
   },
   {
-    extra: "rev",
-    bg: "#0F4C5C", fg: "#EFFBFF", ac: "#5EE0D8",
-    html: `<div class="bignum">06</div>
-    <div class="inner">
-      <div class="devwrap"><div class="devfloat">
-        <div class="laptop"><div class="lap-screen"><div class="lap-cam"></div><div class="lap-view">
-          <img class="lap-img" src="/images/docsync.png" alt="Project screenshot">
-        </div></div><div class="lap-base"></div></div>
-      </div></div>
-      <div>
-        <span class="eyebrow mono t t1">06 — Web application</span>
-        <h2 class="t t2"><em>DocSync</em></h2>
-        <p class="desc t t3">Centralized denial notes management — standardized notes, smart tag-based search, editable placeholders, bulk imports, and audit tracking that improve productivity, consistency, and compliance..</p>
-        <div class="meta t t4">
-          <div class="mrow"><span class="mlab">Industry</span><span class="indus">Healthcare</span></div>
-          <div class="mrow"><span class="mlab">Platform</span><span class="mval">Web application</span></div>
-          <div class="mrow"><span class="mlab">Tech stack</span><span class="chips" data-tech="React,FastAPI,MongoDB,AWS S3"></span></div>
-        </div>
-      </div>
-    </div>`,
-  },
-  {
     extra: "",
     bg: "#5B2EE5", fg: "#F5F1FF", ac: "#7CF5C8",
-    html: `<div class="bignum">07</div>
+    html: `<div class="bignum">05</div>
     <div class="inner">
       <div class="devwrap"><div class="devfloat">
         <div class="laptop"><div class="lap-screen"><div class="lap-cam"></div><div class="lap-view">
@@ -145,7 +101,7 @@ const slides = [
         </div></div><div class="lap-base"></div></div>
       </div></div>
       <div>
-        <span class="eyebrow mono t t1">07 — Web application</span>
+        <span class="eyebrow mono t t1">05 — Web application</span>
         <h2 class="t t2">Bulk <em>Email</em></h2>
         <p class="desc t t3">A high-volume campaign engine for a marketing team — drag-and-drop templates, list segmentation, throttled sending, and open/click analytics in real time.</p>
         <div class="meta t t4">
@@ -159,7 +115,7 @@ const slides = [
   {
     extra: "rev",
     bg: "#232823", fg: "#F2F4F0", ac: "#FFD400",
-    html: `<div class="bignum">08</div>
+    html: `<div class="bignum">06</div>
     <div class="inner">
       <div class="devwrap"><div class="devfloat">
         <div class="laptop"><div class="lap-screen"><div class="lap-cam"></div><div class="lap-view">
@@ -167,7 +123,7 @@ const slides = [
         </div></div><div class="lap-base"></div></div>
       </div></div>
       <div>
-        <span class="eyebrow mono t t1">08 — Web application</span>
+        <span class="eyebrow mono t t1">06 — Web application</span>
         <h2 class="t t2">Safety Issue <em>Tracker</em></h2>
         <p class="desc t t3">Incident reporting for a manufacturing plant — workers log hazards from the floor in seconds, issues route to the right supervisor, and severity trends surface before they become accidents.</p>
         <div class="meta t t4">
@@ -181,7 +137,7 @@ const slides = [
   {
     extra: "",
     bg: "#E8590C", fg: "#FFF6EF", ac: "#FFE3A3",
-    html: `<div class="bignum">09</div>
+    html: `<div class="bignum">07</div>
     <div class="inner">
       <div class="devwrap"><div class="devfloat">
         <div class="phone"><div class="ph-view"><div class="ph-notch"></div>
@@ -189,7 +145,7 @@ const slides = [
         </div></div>
       </div></div>
       <div>
-        <span class="eyebrow mono t t1">09 — Mobile application</span>
+        <span class="eyebrow mono t t1">07 — Mobile application</span>
         <h2 class="t t2"><em>SMAKLY</em></h2>
         <p class="desc t t3">Location-based venue discovery — smart search, personalised recommendations, advanced filters, reviews, and curated collections that help users discover and explore the perfect places effortlessly.</p>
         <div class="meta t t4">
@@ -203,7 +159,7 @@ const slides = [
   {
     extra: "rev",
     bg: "#343A40", fg: "#F1F3F5", ac: "#4DABF7",
-    html: `<div class="bignum">10</div>
+    html: `<div class="bignum">08</div>
     <div class="inner">
       <div class="devwrap"><div class="devfloat">
         <div class="laptop"><div class="lap-screen"><div class="lap-cam"></div><div class="lap-view">
@@ -211,7 +167,7 @@ const slides = [
         </div></div><div class="lap-base"></div></div>
       </div></div>
       <div>
-        <span class="eyebrow mono t t1">10 — Web application</span>
+        <span class="eyebrow mono t t1">08 — Web application</span>
         <h2 class="t t2">Inventory Management <em>System</em></h2>
         <p class="desc t t3">Multi-warehouse stock control — live quantities, reorder alerts, batch and expiry tracking, and barcode-driven goods-in/goods-out that keeps physical and digital stock in lockstep.</p>
         <div class="meta t t4">
