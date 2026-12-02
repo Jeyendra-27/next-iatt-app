@@ -194,15 +194,14 @@ The website was checked too: there are no Nungambakkam or Chetpet references in 
 
 ## 5. Before each release
 
-- [ ] Publish the approved Next.js security upgrade **before any SEO changes**, and confirm it's stable.
-- [ ] Get approval for the batch and preview. Note the current live Vercel deployment in case you need to roll back.
+- [x] Next.js 16 security upgrade published (PR #1, 2 Dec 2026).
+- [ ] Batch approved, committed on `main` (one commit per batch), and the local pre-push checks in CLAUDE.md passed. **Every push to `main` goes live immediately; previews aren't used.** Note the current live Vercel deployment in case you need to roll back.
 - [ ] Check that `.gitignore` is correct and Git isn't tracking `seo-data/`, `node_modules`, `.next`, `.vercel` or any `.env` files except `.env.example`.
-- [ ] Check that the lock file is committed, and that `npm ci`, the build and lint pass on Node 24. Run a type-check if TypeScript is set up.
+- [ ] Check that the lock file is committed, and that `npm ci`, `npm run build`, `npm run lint` and `npx tsc --noEmit -p jsconfig.json` pass on Node 24.
 - [ ] Set any environment variables that control indexing in Vercel Production **before** deploying code that uses them. There are none today.
-- [ ] Check that the Vercel preview is password-protected or sends `X-Robots-Tag: noindex`.
+- [ ] Previews (if any are created) must stay protected: Vercel Deployment Protection on, and after SEO-PLAN Batch 2E they also send `X-Robots-Tag: noindex`. Production must **never** be noindexed: after each push, `curl` the live `robots.txt` and headers.
 - [ ] Compare pages with the baseline. Every URL, status code, redirect, canonical, robots setting, title or content change must be approved.
-- [ ] **`/solutions`:** removing Provider Management System and DocSync is approved. Check that 8 projects appear, numbered 01–08.
-- [ ] **Client logos:** check that NeoPulse and Lom appear correctly on mobile and desktop.
+- [x] **`/solutions`** (8 projects) and the **NeoPulse/Lom client logos** are live (2 Dec 2026).
 - [ ] In Vercel → Domains, check that both domains are added, `www` is the main one, and both have valid SSL certificates.
 - [ ] Compare the website's DNS records with what Vercel currently asks for. **Don't change MX or other email records, or the Google verification record.**
 
