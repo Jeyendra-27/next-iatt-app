@@ -1,7 +1,11 @@
 {
-  "name": "iat-technologies",
+  "name": "iat-solutions",
+  "description": "Website for IAT Solutions, a software development company and child company of IAT Technologies.",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+    "node": "24.x"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
