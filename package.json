@@ -1,16 +1,24 @@
 {
-  "name": "iat-technologies",
+  "name": "iat-solutions",
+  "description": "Website for IAT Solutions, a software development company and child company of IAT Technologies.",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+    "node": "24.x"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "eslint ."
   },
   "dependencies": {
-    "next": "^14.2.5",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "eslint": "10.16.0",
+    "eslint-config-next": "16.4.6"
   }
 }

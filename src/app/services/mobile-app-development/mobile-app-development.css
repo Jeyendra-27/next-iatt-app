@@ -51,7 +51,7 @@ html.route-mobile-apps body{
 /* three systems */
 .route-mobile-apps .systems{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:70px}
 .route-mobile-apps .card{background:rgba(255,255,255,.72);border:1px solid rgba(13,27,51,.09);border-radius:18px;
-  padding:28px 26px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  padding:28px 26px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
   box-shadow:0 14px 34px rgba(13,27,51,.07);transition:transform .35s,box-shadow .35s,border-color .35s}
 .route-mobile-apps .card:hover{transform:translateY(-6px);box-shadow:0 22px 48px rgba(13,27,51,.13);border-color:rgba(39,66,245,.3)}
 .route-mobile-apps .svc-ico{width:56px;height:56px;border-radius:13px;display:flex;align-items:center;justify-content:center;
