@@ -51,6 +51,7 @@ export default function SolutionsPage() {
   useRouteClass("solutions");
   return (
     <div className="route-solutions">
+      <main id="main" tabIndex={-1}>
       <h1 className="sr-only">Our Work</h1>
       <SlideDeck
         slides={slides}
@@ -69,6 +70,7 @@ export default function SolutionsPage() {
         dotAria="Go to project"
         hintLabel="Scroll to explore"
       />
+      </main>
     </div>
   );
 }

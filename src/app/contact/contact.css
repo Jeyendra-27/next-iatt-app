@@ -35,12 +35,17 @@ html.route-contact body{font-family:'Inter',sans-serif;background:var(--paper);c
 .route-contact .field textarea{min-height:120px;resize:vertical}
 .route-contact .field label{position:absolute;left:13px;top:15px;color:var(--muted);font-size:.95rem;pointer-events:none;
   transition:all .22s cubic-bezier(.22,1,.36,1);padding:0 5px;background:transparent}
-.route-contact .field input:focus, .route-contact .field textarea:focus, .route-contact .field select:focus{outline:none;border-color:var(--blue);background:#fff;box-shadow:0 0 0 4px rgba(39,66,245,.1)}
+.route-contact .field input:focus, .route-contact .field textarea:focus, .route-contact .field select:focus{outline:none;border-color:var(--blue);background:#fff;box-shadow:0 0 0 4px rgba(39,66,245,.28)}
 .route-contact .field input:focus+label, .route-contact .field input:not(:placeholder-shown)+label, .route-contact .field textarea:focus+label, .route-contact .field textarea:not(:placeholder-shown)+label{
   top:-9px;left:11px;font-size:.7rem;color:var(--blue);background:var(--card);font-family:'IBM Plex Mono',monospace;letter-spacing:.06em}
 .route-contact .field select{appearance:none;color:var(--muted)}
 .route-contact .field select.filled{color:var(--ink)}
 .route-contact .field .chev{position:absolute;right:16px;top:50%;transform:translateY(-50%);pointer-events:none;color:var(--muted)}
+/* validation: required marker, field-level errors (shown only after a submit attempt) */
+.route-contact .field .req{color:#B42318}
+.route-contact .field [aria-invalid="true"]{border-color:#B42318}
+.route-contact .ferr{margin-top:6px;font-size:.82rem;line-height:1.4;font-weight:500;color:#B42318}
+.route-contact .field:has(.ferr) .chev{top:26px}
 .route-contact .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .route-contact .submit{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:'Space Grotesk';font-weight:600;font-size:1rem;
   padding:16px;border-radius:10px;background:var(--ink);color:#fff;border:none;cursor:pointer;transition:all .35s;position:relative;overflow:hidden}

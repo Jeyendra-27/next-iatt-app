@@ -72,7 +72,7 @@ nav::before{
 @keyframes sheen{0%,55%{left:-60%}80%,100%{left:130%}}
 
 .logo{display:flex;align-items:center;gap:10px;font-family:'Space Grotesk';font-weight:700;font-size:1.1rem;color:#0D1B33;position:relative;z-index:1}
-.logo-mark,.logo svg,.logo img{width:26px;height:26px}
+.logo-mark,.logo svg,.logo img{width:26px;height:26px;object-fit:contain}
 .logo svg path{stroke:#2742F5;stroke-width:2;fill:none}
 
 .nav-links{display:flex;gap:2px;font-size:.86rem;font-weight:500;position:relative;z-index:1}
@@ -262,6 +262,24 @@ nav a.nav-cta:hover .arr{transform:translateX(4px)}
 
 /* visually-hidden heading (kept for screen readers + SEO structure) */
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* ---------- keyboard accessibility ---------- */
+/* "Skip to main content": off-screen until focused with the keyboard.
+   Selectors are deliberately specific: each route adds its class to <html>,
+   so route rules like ".route-about a{color:inherit}" also match this link. */
+body > a.skip-link,body > a.skip-link:hover,body > a.skip-link:focus{
+  position:fixed;left:16px;top:-80px;z-index:1100;
+  padding:12px 18px;border-radius:10px;
+  background:#0D1B33;color:#fff;font-weight:600;font-size:.95rem;text-decoration:none;
+  transition:top .2s;
+}
+body > a.skip-link:focus{top:16px}
+/* visible focus ring for keyboard users; colour adapts to dark areas */
+:focus-visible{outline:2px solid var(--focus-ring,#2742F5);outline-offset:3px}
+html.route-services,html.route-solutions,html.route-ai-solutions{--focus-ring:var(--fg)}
+.route-contact .panel.right{--focus-ring:#fff}
+/* <main> only receives focus from the skip link; no ring needed there */
+main:focus{outline:none}
 
 /* ============================================================
    EXPLORE SERVICES DROPDOWN — paste into src/app/globals.css

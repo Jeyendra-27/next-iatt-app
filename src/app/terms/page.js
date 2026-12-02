@@ -109,6 +109,7 @@ export default function TermsPage() {
 
   return (
     <div className="route-legal">
+      <main id="main" tabIndex={-1}>
       <GridCanvas
         gap={48}
         radius={190}
@@ -186,6 +187,7 @@ export default function TermsPage() {
         </div>
       </div>
 
+      </main>
       <Footer />
     </div>
   );

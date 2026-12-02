@@ -19,6 +19,7 @@ export default function AboutPage() {
 
   return (
     <div className="route-about">
+      <main id="main" tabIndex={-1}>
       <GridCanvas
         gap={48}
         radius={190}
@@ -219,6 +220,7 @@ export default function AboutPage() {
           </Link>
         </div>
       </div>
+      </main>
       <Footer />
     </div>
   );

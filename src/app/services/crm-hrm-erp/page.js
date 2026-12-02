@@ -106,6 +106,7 @@ export default function CrmHrmsErpPage() {
 
   return (
     <div className="route-crm-erp">
+      <main id="main" tabIndex={-1}>
       <div id="gridbg" />
       <GridCanvas
         gap={48}
@@ -221,6 +222,7 @@ export default function CrmHrmsErpPage() {
           </Link>
         </section>
       </div>
+      </main>
       <Footer />
     </div>
   );

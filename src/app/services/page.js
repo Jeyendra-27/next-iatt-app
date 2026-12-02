@@ -28,6 +28,7 @@ export default function ServicesPage() {
   useRouteClass("services");
   return (
     <div className="route-services">
+      <main id="main" tabIndex={-1}>
       <h1 className="sr-only">Our Services</h1>
       <SlideDeck
         slides={slides}
@@ -44,6 +45,7 @@ export default function ServicesPage() {
         dotAria="Go to slide"
         hintLabel="Scroll to explore"
       />
+      </main>
     </div>
   );
 }

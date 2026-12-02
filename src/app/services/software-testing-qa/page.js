@@ -63,6 +63,7 @@ export default function SoftwareTestingQaPage() {
 
   return (
     <div className="route-qa">
+      <main id="main" tabIndex={-1}>
       <div id="gridbg" />
       <GridCanvas
         gap={48}
@@ -166,6 +167,7 @@ export default function SoftwareTestingQaPage() {
           </Link>
         </section>
       </div>
+      </main>
       <Footer />
     </div>
   );

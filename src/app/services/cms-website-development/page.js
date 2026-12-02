@@ -67,6 +67,7 @@ export default function CmsWebsiteDevelopmentPage() {
 
   return (
     <div className="route-cms-web">
+      <main id="main" tabIndex={-1}>
       <div id="gridbg" />
       <GridCanvas
         gap={48}
@@ -162,6 +163,7 @@ export default function CmsWebsiteDevelopmentPage() {
           </Link>
         </section>
       </div>
+      </main>
       <Footer />
     </div>
   );

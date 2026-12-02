@@ -38,6 +38,9 @@ export default function Navbar() {
   const servicesTriggerRef = useRef(null);
   const worksTriggerRef = useRef(null);
   const menuRef = useRef(null);
+  const burgerRef = useRef(null); // mobile menu button (focus returns here)
+  const drawerRef = useRef(null);
+  const drawerWasOpen = useRef(false);
 
   const onServicePage = pathname.startsWith("/services/");
   const onWorksPage = WORKS_PAGES.some((w) => pathname === w.href);
@@ -55,6 +58,45 @@ export default function Navbar() {
     return () => {
       document.body.style.overflow = "";
     };
+  }, [open]);
+
+  // Mobile drawer keyboard support: focus moves in on open, Escape closes,
+  // Tab stays inside while open, and focus returns to the menu button on close.
+  useEffect(() => {
+    const drawer = drawerRef.current;
+    if (open) {
+      drawerWasOpen.current = true;
+      drawer?.querySelector(".nav-drawer-close")?.focus();
+      const onKey = (e) => {
+        if (e.key === "Escape") {
+          setOpen(false);
+          return;
+        }
+        if (e.key !== "Tab" || !drawer) return;
+        const items = [...drawer.querySelectorAll("a[href], button:not([disabled])")].filter(
+          (el) => !el.closest("[inert]")
+        );
+        if (!items.length) return;
+        const first = items[0];
+        const last = items[items.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      };
+      document.addEventListener("keydown", onKey);
+      return () => document.removeEventListener("keydown", onKey);
+    }
+    if (drawerWasOpen.current) {
+      drawerWasOpen.current = false;
+      const active = document.activeElement;
+      if (!active || active === document.body || drawer?.contains(active)) {
+        burgerRef.current?.focus();
+      }
+    }
   }, [open]);
 
   // Desktop dropdown: outside-click + Escape + close on resize
@@ -149,10 +191,12 @@ export default function Navbar() {
 
         {/* Hamburger button — mobile/tablet only */}
         <button
+          ref={burgerRef}
           className={`nav-burger${open ? " open" : ""}`}
           onClick={() => setOpen((v) => !v)}
           aria-label={open ? "Close menu" : "Open menu"}
           aria-expanded={open}
+          aria-controls="nav-drawer"
         >
           <span />
           <span />
@@ -190,7 +234,15 @@ export default function Navbar() {
       />
 
       {/* Mobile drawer */}
-      <div className={`nav-drawer${open ? " active" : ""}`} role="dialog" aria-modal="true">
+      <div
+        ref={drawerRef}
+        id="nav-drawer"
+        className={`nav-drawer${open ? " active" : ""}`}
+        role="dialog"
+        aria-modal="true"
+        aria-label="Site menu"
+        inert={!open}
+      >
         <div className="nav-drawer-header">
           <Link href="/" className="logo" onClick={() => setOpen(false)}>
             <img
@@ -235,7 +287,10 @@ export default function Navbar() {
                   >
                     Our Services <span className="chev">▾</span>
                   </button>
-                  <div className={`nav-drawer-sub${drawerSub === "services" ? " open" : ""}`}>
+                  <div
+                    className={`nav-drawer-sub${drawerSub === "services" ? " open" : ""}`}
+                    inert={drawerSub !== "services"}
+                  >
                     {SERVICE_PAGES.map((s) => (
                       <Link
                         key={s.href}
@@ -258,7 +313,10 @@ export default function Navbar() {
                   >
                     Our Works <span className="chev">▾</span>
                   </button>
-                  <div className={`nav-drawer-sub${drawerSub === "works" ? " open" : ""}`}>
+                  <div
+                    className={`nav-drawer-sub${drawerSub === "works" ? " open" : ""}`}
+                    inert={drawerSub !== "works"}
+                  >
                     {WORKS_PAGES.map((s) => (
                       <Link
                         key={s.href}

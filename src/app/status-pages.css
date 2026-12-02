@@ -1,0 +1,23 @@
+/* 404 and error pages: shared, scoped under .status-page */
+.status-page .sp-wrap{
+  max-width:720px;margin:0 auto;padding:160px 24px 96px;
+  min-height:70vh;display:flex;flex-direction:column;justify-content:center;
+}
+.status-page .sp-code{
+  font-family:'IBM Plex Mono',monospace;font-size:.78rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--blue);
+}
+.status-page h1{
+  margin-top:14px;font-size:clamp(2.1rem,6vw,3.4rem);line-height:1.08;letter-spacing:-.02em;color:var(--ink);
+}
+.status-page .sp-lead{margin-top:18px;font-size:1.05rem;line-height:1.7;color:var(--muted);max-width:520px}
+.status-page .sp-links{list-style:none;display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.status-page .sp-links a,.status-page .sp-btn{
+  display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:99px;
+  font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:.95rem;
+  border:1.5px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;
+  transition:background .25s,color .25s;
+}
+.status-page .sp-links a:hover,.status-page .sp-btn:hover{background:var(--ink);color:#fff}
+.status-page .sp-links li:first-child a,.status-page .sp-btn.primary{background:var(--ink);color:#fff}
+.status-page .sp-links li:first-child a:hover,.status-page .sp-btn.primary:hover{background:var(--blue);border-color:var(--blue)}

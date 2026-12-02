@@ -66,6 +66,7 @@ export default function AiMlSolutionsPage() {
 
   return (
     <div className="route-ai-ml">
+      <main id="main" tabIndex={-1}>
       <div id="gridbg" />
       <GridCanvas
         gap={48}
@@ -169,6 +170,7 @@ export default function AiMlSolutionsPage() {
           </Link>
         </section>
       </div>
+      </main>
       <Footer />
     </div>
   );

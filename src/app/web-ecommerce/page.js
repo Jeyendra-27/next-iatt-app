@@ -43,6 +43,7 @@ export default function WebEcommercePage() {
 
   return (
     <div className="route-web-ecommerce">
+      <main id="main" tabIndex={-1}>
       <div id="gridbg" />
       <GridCanvas
         gap={48}
@@ -90,6 +91,7 @@ export default function WebEcommercePage() {
           </Link>
         </div>
       </div>
+      </main>
     </div>
   );
 }

@@ -69,6 +69,7 @@ export default function CustomWebApplicationsPage() {
 
   return (
     <div className="route-web-apps">
+      <main id="main" tabIndex={-1}>
       <div id="gridbg" />
       <GridCanvas
         gap={48}
@@ -167,6 +168,7 @@ export default function CustomWebApplicationsPage() {
           </Link>
         </section>
       </div>
+      </main>
       <Footer />
     </div>
   );

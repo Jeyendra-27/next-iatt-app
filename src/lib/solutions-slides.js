@@ -9,7 +9,7 @@ const slides = [
     <div class="inner">
       <div class="devwrap"><div class="devfloat">
         <div class="laptop"><div class="lap-screen"><div class="lap-cam"></div><div class="lap-view">
-          <img class="lap-img" src="/images/crm.png" alt="Project screenshot">
+          <img class="lap-img" src="/images/crm.png" alt="Customer relationship management (CRM) app screenshot">
         </div></div><div class="lap-base"></div></div>
       </div></div>
       <div>
@@ -31,7 +31,7 @@ const slides = [
     <div class="inner">
       <div class="devwrap"><div class="devfloat">
         <div class="laptop"><div class="lap-screen"><div class="lap-cam"></div><div class="lap-view">
-          <img class="lap-img" src="/images/hrms.png" alt="Project screenshot">
+          <img class="lap-img" src="/images/hrms.png" alt="Human resource management (HRMS) app screenshot">
         </div></div><div class="lap-base"></div></div>
       </div></div>
       <div>
@@ -53,7 +53,7 @@ const slides = [
     <div class="inner">
       <div class="devwrap"><div class="devfloat">
         <div class="laptop"><div class="lap-screen"><div class="lap-cam"></div><div class="lap-view">
-          <img class="lap-img" src="/images/lms.png" alt="Project screenshot">
+          <img class="lap-img" src="/images/lms.png" alt="Tutor management system screenshot">
         </div></div><div class="lap-base"></div></div>
       </div></div>
       <div>
@@ -75,7 +75,7 @@ const slides = [
     <div class="inner">
       <div class="devwrap"><div class="devfloat">
         <div class="phone"><div class="ph-view"><div class="ph-notch"></div>
-          <img class="ph-img" src="/images/pos.jpeg" alt="Project screenshot">
+          <img class="ph-img" src="/images/pos.jpeg" alt="POS application screenshot">
         </div></div>
       </div></div>
       <div>
@@ -97,7 +97,7 @@ const slides = [
     <div class="inner">
       <div class="devwrap"><div class="devfloat">
         <div class="laptop"><div class="lap-screen"><div class="lap-cam"></div><div class="lap-view">
-          <img class="lap-img" src="/images/bulk email.png" alt="Project screenshot">
+          <img class="lap-img" src="/images/bulk email.png" alt="Bulk email app screenshot">
         </div></div><div class="lap-base"></div></div>
       </div></div>
       <div>
@@ -119,7 +119,7 @@ const slides = [
     <div class="inner">
       <div class="devwrap"><div class="devfloat">
         <div class="laptop"><div class="lap-screen"><div class="lap-cam"></div><div class="lap-view">
-          <img class="lap-img" src="/images/st.png" alt="Project screenshot">
+          <img class="lap-img" src="/images/st.png" alt="Safety issue tracker screenshot">
         </div></div><div class="lap-base"></div></div>
       </div></div>
       <div>
@@ -141,7 +141,7 @@ const slides = [
     <div class="inner">
       <div class="devwrap"><div class="devfloat">
         <div class="phone"><div class="ph-view"><div class="ph-notch"></div>
-          <img class="ph-img" src="/images/smakly.png" alt="Project screenshot">
+          <img class="ph-img" src="/images/smakly.png" alt="SMAKLY app screenshot">
         </div></div>
       </div></div>
       <div>
@@ -163,7 +163,7 @@ const slides = [
     <div class="inner">
       <div class="devwrap"><div class="devfloat">
         <div class="laptop"><div class="lap-screen"><div class="lap-cam"></div><div class="lap-view">
-          <img class="lap-img" src="/images/ims.png" alt="Project screenshot">
+          <img class="lap-img" src="/images/ims.png" alt="Inventory management system screenshot">
         </div></div><div class="lap-base"></div></div>
       </div></div>
       <div>

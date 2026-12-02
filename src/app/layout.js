@@ -59,6 +59,9 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body>
+        <a href="#main" className="skip-link">
+          Skip to main content
+        </a>
         {/* Globally shared, persists across routes (no re-animation on nav) */}
         <Navbar />
         {children}

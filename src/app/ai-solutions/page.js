@@ -40,6 +40,7 @@ export default function AiSolutionsPage() {
   useRouteClass("ai-solutions");
   return (
     <div className="route-ai-solutions">
+      <main id="main" tabIndex={-1}>
       <h1 className="sr-only">AI Solutions</h1>
       <SlideDeck
         slides={slides}
@@ -59,6 +60,7 @@ export default function AiSolutionsPage() {
         dotAria="Go to solution"
         hintLabel="Scroll to explore"
       />
+      </main>
     </div>
   );
 }

@@ -70,6 +70,7 @@ export default function HomePage() {
 
   return (
     <div className="route-home">
+      <main id="main" tabIndex={-1}>
       <ScrollProgress />
       <GridCanvas
         gap={48}
@@ -350,6 +351,7 @@ export default function HomePage() {
         </div>
       </section>
 
+      </main>
       <Footer />
     </div>
   );

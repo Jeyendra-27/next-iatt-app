@@ -102,6 +102,7 @@ export default function MobileAppDevelopmentPage() {
 
   return (
     <div className="route-mobile-apps">
+      <main id="main" tabIndex={-1}>
       <div id="gridbg" />
       <GridCanvas
         gap={48}
@@ -225,6 +226,7 @@ export default function MobileAppDevelopmentPage() {
           </Link>
         </section>
       </div>
+      </main>
       <Footer />
     </div>
   );
