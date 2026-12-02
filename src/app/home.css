@@ -229,13 +229,13 @@ html.route-home body{
 .route-home .plane{position:absolute;right:7%;top:20%;width:120px;pointer-events:none;animation:r_home_planeBob 5.5s ease-in-out infinite}
 @keyframes r_home_planeBob{0%,100%{transform:translate(0,0) rotate(0deg)}50%{transform:translate(-16px,-12px) rotate(-5deg)}}
 .route-home .trail{stroke-dasharray:7 8;animation:r_home_dashmove 1.2s linear infinite}
-.route-home .tech{background:rgba(255,255,255,.55);border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}
+.route-home .tech{background:rgba(255,255,255,.55);border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);overflow-x:clip}
 .route-home .tech-grid{display:grid;grid-template-columns:repeat(8,1fr);gap:30px 18px;margin-top:52px}
 .route-home .tcell{
   position:relative;display:flex;align-items:center;justify-content:center;height:74px;cursor:pointer;
 }
 .route-home .tcell img{
-  width:52px;height:52px;object-fit:contain;
+  width:52px;height:52px;max-width:100%;object-fit:contain;
   transition:transform .45s cubic-bezier(.34,1.56,.64,1),filter .4s;
   animation:r_home_sway var(--dur,4s) ease-in-out var(--del,0s) infinite;
   transform-origin:center bottom;
@@ -274,7 +274,7 @@ html.route-home body{
 .route-home .clogo svg{max-width:72%;max-height:56%}
 .route-home .clogo img{max-width:74%;max-height:60%;object-fit:contain;display:block}
 @media(max-width:920px){
-.route-home .tech-grid{grid-template-columns:repeat(5,1fr)}
+.route-home .tech-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
 .route-home .clients-grid{grid-template-columns:1fr;gap:40px}
 .route-home .carousel{height:440px}
 }
