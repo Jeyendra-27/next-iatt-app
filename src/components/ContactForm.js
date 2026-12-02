@@ -100,7 +100,7 @@ export default function ContactForm() {
       <input
         type="hidden"
         name="_subject"
-        value="New enquiry from iattechnologies.com"
+        value="New enquiry from iatsolutions.co"
       />
       {/* honeypot — bots fill this, humans never see it */}
       <input
