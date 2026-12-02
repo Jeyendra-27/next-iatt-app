@@ -1,0 +1,2515 @@
+{
+  "captured_at": "2026-12-02T09:06:59.578629+00:00",
+  "source": "live production site, GET only, server HTML (no JavaScript executed)",
+  "pages": [
+    {
+      "url": "https://www.iatsolutions.co/",
+      "status": 200,
+      "location": "",
+      "title": [
+        "Custom Software & AI Development Company in Chennai | IAT Solutions"
+      ],
+      "description": [
+        "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools."
+      ],
+      "canonical": [],
+      "robots_meta": [],
+      "x_robots_tag": "",
+      "html_lang": "en",
+      "h1": [
+        "Software built to your exact blueprint."
+      ],
+      "headings": [
+        [
+          "h1",
+          "Software built to your exact blueprint."
+        ],
+        [
+          "h2",
+          "Two disciplines. One team that ships."
+        ],
+        [
+          "h3",
+          "Custom business software"
+        ],
+        [
+          "h3",
+          "AI solutions"
+        ],
+        [
+          "h2",
+          "From first sketch to live system in four moves."
+        ],
+        [
+          "h3",
+          "Discover"
+        ],
+        [
+          "h3",
+          "Design"
+        ],
+        [
+          "h3",
+          "Build"
+        ],
+        [
+          "h3",
+          "Support"
+        ],
+        [
+          "h2",
+          "Your data already knows the answer. We build the AI that asks."
+        ],
+        [
+          "h2",
+          "Technologies we work with."
+        ],
+        [
+          "h2",
+          "Helping leading industries overcome their most complex operational problems with intelligent systems"
+        ],
+        [
+          "h2",
+          "Teams that build with us."
+        ],
+        [
+          "h2",
+          "Have a process worth automating?"
+        ]
+      ],
+      "og": {
+        "og:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "og:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "og:url": "https://www.iatsolutions.co",
+        "og:site_name": "IAT Solutions",
+        "og:locale": "en_US",
+        "og:image": "https://www.iatsolutions.co/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "IAT Solutions — Custom Software & AI Development in Chennai",
+        "og:type": "website"
+      },
+      "twitter": {
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "twitter:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "twitter:image": "https://www.iatsolutions.co/og-image.png"
+      },
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "jsonld_count": 0,
+      "in_sitemap": true,
+      "images": [
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/react/react-original.svg",
+          "alt": "React",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/nextjs/nextjs-original.svg",
+          "alt": "Next.js",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/angularjs/angularjs-original.svg",
+          "alt": "Angular",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/typescript/typescript-original.svg",
+          "alt": "TypeScript",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/java/java-original.svg",
+          "alt": "Java",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/python/python-original.svg",
+          "alt": "Python",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/php/php-original.svg",
+          "alt": "PHP",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/wordpress/wordpress-plain.svg",
+          "alt": "WordPress",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/fastapi/fastapi-original.svg",
+          "alt": "FastAPI",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/nodejs/nodejs-original.svg",
+          "alt": "Node.js",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/laravel/laravel-plain.svg",
+          "alt": "Laravel",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/spring/spring-original.svg",
+          "alt": "Spring",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/flutter/flutter-original.svg",
+          "alt": "Flutter",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/swift/swift-original.svg",
+          "alt": "Swift",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/postgresql/postgresql-original.svg",
+          "alt": "PostgreSQL",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/mysql/mysql-original.svg",
+          "alt": "MySQL",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/mongodb/mongodb-original.svg",
+          "alt": "MongoDB",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/redis/redis-original.svg",
+          "alt": "Redis",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/tensorflow/tensorflow-original.svg",
+          "alt": "TensorFlow",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/pytorch/pytorch-original.svg",
+          "alt": "PyTorch",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/docker/docker-original.svg",
+          "alt": "Docker",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/kubernetes/kubernetes-plain.svg",
+          "alt": "Kubernetes",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/azure/azure-original.svg",
+          "alt": "Azure",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/amazonwebservices/amazonwebservices-original-wordmark.svg",
+          "alt": "AWS",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/Clients/apex-logo.jpg",
+          "alt": "Client logo",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/Clients/Balckswan2.png",
+          "alt": "Client logo",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/Clients/donbasco.png",
+          "alt": "Client logo",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/Clients/e-royal.png",
+          "alt": "Client logo",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/Clients/Kingmakers-IAS-Academy-logo.webp",
+          "alt": "Client logo",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/Clients/sais.png",
+          "alt": "Client logo",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/Clients/Sanleva.png",
+          "alt": "Client logo",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/Clients/neopulse.avif",
+          "alt": "Client logo",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/Clients/Lom.avif",
+          "alt": "Client logo",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/Clients/TNQTech.png",
+          "alt": "Client logo",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/Clients/Vesa.png",
+          "alt": "Client logo",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/Clients/logo (1).png",
+          "alt": "Client logo",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/Clients/envisage-logo.jpg",
+          "alt": "Client logo",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/Clients/rapidbox.png",
+          "alt": "Client logo",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/Clients/mindmax.png",
+          "alt": "Client logo",
+          "loading": "lazy",
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "landmarks": [
+        "nav",
+        "footer"
+      ],
+      "word_count": 700,
+      "html_bytes": 46266,
+      "cache": "HIT",
+      "scripts": 8,
+      "linked_from": {
+        "footer": [
+          "/about",
+          "/contact",
+          "/privacy",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/terms"
+        ],
+        "nav": [
+          "/about",
+          "/ai-solutions",
+          "/contact",
+          "/privacy",
+          "/services",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/solutions",
+          "/terms",
+          "/web-ecommerce"
+        ],
+        "other": [
+          "/about",
+          "/ai-solutions",
+          "/contact",
+          "/privacy",
+          "/services",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/solutions",
+          "/terms",
+          "/web-ecommerce"
+        ]
+      }
+    },
+    {
+      "url": "https://www.iatsolutions.co/about",
+      "status": 200,
+      "location": "",
+      "title": [
+        "About — IAT Solutions"
+      ],
+      "description": [
+        "Meet IAT Solutions, a Chennai-based software team building custom web, mobile, and AI applications for companies ready to move beyond off-the-shelf tools."
+      ],
+      "canonical": [],
+      "robots_meta": [],
+      "x_robots_tag": "",
+      "html_lang": "en",
+      "h1": [
+        "We turn business problems into software."
+      ],
+      "headings": [
+        [
+          "h1",
+          "We turn business problems into software."
+        ],
+        [
+          "h2",
+          "A small team that ships serious software."
+        ],
+        [
+          "h2",
+          "Mission & Vision."
+        ],
+        [
+          "h3",
+          "Make great software accessible to every business."
+        ],
+        [
+          "h3",
+          "A world where software is built around people."
+        ],
+        [
+          "h2",
+          "The values behind every build."
+        ],
+        [
+          "h3",
+          "Built to fit"
+        ],
+        [
+          "h3",
+          "Ship fast, ship real"
+        ],
+        [
+          "h3",
+          "In it with you"
+        ],
+        [
+          "h2",
+          "Let's build something that lasts."
+        ]
+      ],
+      "og": {
+        "og:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "og:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "og:url": "https://www.iatsolutions.co",
+        "og:site_name": "IAT Solutions",
+        "og:locale": "en_US",
+        "og:image": "https://www.iatsolutions.co/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "IAT Solutions — Custom Software & AI Development in Chennai",
+        "og:type": "website"
+      },
+      "twitter": {
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "twitter:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "twitter:image": "https://www.iatsolutions.co/og-image.png"
+      },
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "jsonld_count": 0,
+      "in_sitemap": true,
+      "images": [
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "landmarks": [
+        "nav",
+        "footer"
+      ],
+      "word_count": 482,
+      "html_bytes": 26632,
+      "cache": "PRERENDER",
+      "scripts": 8,
+      "linked_from": {
+        "footer": [
+          "/",
+          "/contact",
+          "/privacy",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/terms"
+        ],
+        "nav": [
+          "/",
+          "/ai-solutions",
+          "/contact",
+          "/privacy",
+          "/services",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/solutions",
+          "/terms",
+          "/web-ecommerce"
+        ],
+        "other": [
+          "/",
+          "/ai-solutions",
+          "/contact",
+          "/privacy",
+          "/services",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/solutions",
+          "/terms",
+          "/web-ecommerce"
+        ]
+      }
+    },
+    {
+      "url": "https://www.iatsolutions.co/services",
+      "status": 200,
+      "location": "",
+      "title": [
+        "Services — IAT Solutions"
+      ],
+      "description": [
+        "Custom software development services from IAT Solutions: web applications, mobile apps, AI solutions, and e-commerce builds tailored to your business."
+      ],
+      "canonical": [],
+      "robots_meta": [],
+      "x_robots_tag": "",
+      "html_lang": "en",
+      "h1": [
+        "Our Services"
+      ],
+      "headings": [
+        [
+          "h1",
+          "Our Services"
+        ],
+        [
+          "h2",
+          "Custom CRMs, HRMs & ERPs"
+        ],
+        [
+          "h2",
+          "Mobile applications"
+        ],
+        [
+          "h2",
+          "AI / ML solutions"
+        ],
+        [
+          "h2",
+          "CMS & website development"
+        ],
+        [
+          "h2",
+          "Custom software"
+        ],
+        [
+          "h2",
+          "Software testing & QA"
+        ]
+      ],
+      "og": {
+        "og:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "og:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "og:url": "https://www.iatsolutions.co",
+        "og:site_name": "IAT Solutions",
+        "og:locale": "en_US",
+        "og:image": "https://www.iatsolutions.co/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "IAT Solutions — Custom Software & AI Development in Chennai",
+        "og:type": "website"
+      },
+      "twitter": {
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "twitter:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "twitter:image": "https://www.iatsolutions.co/og-image.png"
+      },
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "jsonld_count": 0,
+      "in_sitemap": true,
+      "images": [
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        }
+      ],
+      "landmarks": [
+        "nav"
+      ],
+      "word_count": 437,
+      "html_bytes": 34916,
+      "cache": "PRERENDER",
+      "scripts": 8,
+      "linked_from": {
+        "footer": [
+          "/",
+          "/about",
+          "/contact",
+          "/privacy",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/terms"
+        ],
+        "nav": [
+          "/",
+          "/about",
+          "/ai-solutions",
+          "/contact",
+          "/privacy",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/solutions",
+          "/terms",
+          "/web-ecommerce"
+        ],
+        "other": [
+          "/",
+          "/about",
+          "/ai-solutions",
+          "/contact",
+          "/privacy",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/solutions",
+          "/terms",
+          "/web-ecommerce"
+        ]
+      }
+    },
+    {
+      "url": "https://www.iatsolutions.co/contact",
+      "status": 200,
+      "location": "",
+      "title": [
+        "Contact — IAT Solutions"
+      ],
+      "description": [
+        "Get in touch with IAT Solutions to discuss your custom software, mobile app, or AI project. Based in Chennai, working with clients everywhere."
+      ],
+      "canonical": [],
+      "robots_meta": [],
+      "x_robots_tag": "",
+      "html_lang": "en",
+      "h1": [
+        "Let's build something together."
+      ],
+      "headings": [
+        [
+          "h1",
+          "Let's build something together."
+        ],
+        [
+          "h2",
+          "Send us a message"
+        ],
+        [
+          "h2",
+          "Reach us directly."
+        ]
+      ],
+      "og": {
+        "og:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "og:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "og:url": "https://www.iatsolutions.co",
+        "og:site_name": "IAT Solutions",
+        "og:locale": "en_US",
+        "og:image": "https://www.iatsolutions.co/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "IAT Solutions — Custom Software & AI Development in Chennai",
+        "og:type": "website"
+      },
+      "twitter": {
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "twitter:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "twitter:image": "https://www.iatsolutions.co/og-image.png"
+      },
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "jsonld_count": 0,
+      "in_sitemap": true,
+      "images": [
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "landmarks": [
+        "nav",
+        "header",
+        "main",
+        "footer"
+      ],
+      "word_count": 285,
+      "html_bytes": 24363,
+      "cache": "PRERENDER",
+      "scripts": 8,
+      "linked_from": {
+        "footer": [
+          "/",
+          "/about",
+          "/privacy",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/terms"
+        ],
+        "header": [
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa"
+        ],
+        "nav": [
+          "/",
+          "/about",
+          "/ai-solutions",
+          "/privacy",
+          "/services",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/solutions",
+          "/terms",
+          "/web-ecommerce"
+        ],
+        "other": [
+          "/",
+          "/about",
+          "/ai-solutions",
+          "/privacy",
+          "/services",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/solutions",
+          "/terms",
+          "/web-ecommerce"
+        ]
+      }
+    },
+    {
+      "url": "https://www.iatsolutions.co/solutions",
+      "status": 200,
+      "location": "",
+      "title": [
+        "Custom Solutions — IAT Solutions"
+      ],
+      "description": [
+        "Explore IAT Solutions' custom works: CRM, HRMS, POS apps, inventory and safety systems, and more custom software built for logistics, healthcare, retail, and beyond."
+      ],
+      "canonical": [],
+      "robots_meta": [],
+      "x_robots_tag": "",
+      "html_lang": "en",
+      "h1": [
+        "Our Work"
+      ],
+      "headings": [
+        [
+          "h1",
+          "Our Work"
+        ],
+        [
+          "h2",
+          "Customer Relationship Management"
+        ],
+        [
+          "h2",
+          "Human Resource Management"
+        ],
+        [
+          "h2",
+          "Tutor Management System"
+        ],
+        [
+          "h2",
+          "POS Application"
+        ],
+        [
+          "h2",
+          "Bulk Email"
+        ],
+        [
+          "h2",
+          "Safety Issue Tracker"
+        ],
+        [
+          "h2",
+          "SMAKLY"
+        ],
+        [
+          "h2",
+          "Inventory Management System"
+        ]
+      ],
+      "og": {
+        "og:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "og:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "og:url": "https://www.iatsolutions.co",
+        "og:site_name": "IAT Solutions",
+        "og:locale": "en_US",
+        "og:image": "https://www.iatsolutions.co/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "IAT Solutions — Custom Software & AI Development in Chennai",
+        "og:type": "website"
+      },
+      "twitter": {
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "twitter:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "twitter:image": "https://www.iatsolutions.co/og-image.png"
+      },
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "jsonld_count": 0,
+      "in_sitemap": true,
+      "images": [
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/crm.png",
+          "alt": "Project screenshot",
+          "loading": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/hrms.png",
+          "alt": "Project screenshot",
+          "loading": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/lms.png",
+          "alt": "Project screenshot",
+          "loading": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/pos.jpeg",
+          "alt": "Project screenshot",
+          "loading": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/bulk email.png",
+          "alt": "Project screenshot",
+          "loading": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/st.png",
+          "alt": "Project screenshot",
+          "loading": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/smakly.png",
+          "alt": "Project screenshot",
+          "loading": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/ims.png",
+          "alt": "Project screenshot",
+          "loading": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "landmarks": [
+        "nav"
+      ],
+      "word_count": 419,
+      "html_bytes": 24854,
+      "cache": "PRERENDER",
+      "scripts": 8,
+      "linked_from": {
+        "footer": [
+          "/",
+          "/about",
+          "/contact",
+          "/privacy",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/terms"
+        ],
+        "other": [
+          "/",
+          "/about",
+          "/ai-solutions",
+          "/contact",
+          "/privacy",
+          "/services",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/terms",
+          "/web-ecommerce"
+        ]
+      }
+    },
+    {
+      "url": "https://www.iatsolutions.co/ai-solutions",
+      "status": 200,
+      "location": "",
+      "title": [
+        "AI Solutions — IAT Solutions"
+      ],
+      "description": [
+        "Explore IAT Solutions' AI: OCR, NLP, computer vision, and more AI solutions built for logistics, healthcare, retail, and beyond."
+      ],
+      "canonical": [],
+      "robots_meta": [],
+      "x_robots_tag": "",
+      "html_lang": "en",
+      "h1": [
+        "AI Solutions"
+      ],
+      "headings": [
+        [
+          "h1",
+          "AI Solutions"
+        ],
+        [
+          "h2",
+          "LabFlow AI"
+        ],
+        [
+          "h2",
+          "Medical Coding"
+        ],
+        [
+          "h2",
+          "Radiology App"
+        ]
+      ],
+      "og": {
+        "og:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "og:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "og:url": "https://www.iatsolutions.co",
+        "og:site_name": "IAT Solutions",
+        "og:locale": "en_US",
+        "og:image": "https://www.iatsolutions.co/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "IAT Solutions — Custom Software & AI Development in Chennai",
+        "og:type": "website"
+      },
+      "twitter": {
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "twitter:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "twitter:image": "https://www.iatsolutions.co/og-image.png"
+      },
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "jsonld_count": 0,
+      "in_sitemap": true,
+      "images": [
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        }
+      ],
+      "landmarks": [
+        "nav"
+      ],
+      "word_count": 306,
+      "html_bytes": 23644,
+      "cache": "PRERENDER",
+      "scripts": 8,
+      "linked_from": {
+        "footer": [
+          "/",
+          "/about",
+          "/contact",
+          "/privacy",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/terms"
+        ],
+        "other": [
+          "/",
+          "/about",
+          "/contact",
+          "/privacy",
+          "/services",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/solutions",
+          "/terms",
+          "/web-ecommerce"
+        ]
+      }
+    },
+    {
+      "url": "https://www.iatsolutions.co/web-ecommerce",
+      "status": 200,
+      "location": "",
+      "title": [
+        "Web & E-commerce — IAT Solutions"
+      ],
+      "description": [
+        "Web and e-commerce development from IAT Solutions: fast, scalable online stores, checkout flows, and business websites built to convert."
+      ],
+      "canonical": [],
+      "robots_meta": [],
+      "x_robots_tag": "",
+      "html_lang": "en",
+      "h1": [
+        "Sites that look the part — and sell."
+      ],
+      "headings": [
+        [
+          "h1",
+          "Sites that look the part — and sell."
+        ]
+      ],
+      "og": {
+        "og:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "og:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "og:url": "https://www.iatsolutions.co",
+        "og:site_name": "IAT Solutions",
+        "og:locale": "en_US",
+        "og:image": "https://www.iatsolutions.co/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "IAT Solutions — Custom Software & AI Development in Chennai",
+        "og:type": "website"
+      },
+      "twitter": {
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "twitter:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "twitter:image": "https://www.iatsolutions.co/og-image.png"
+      },
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "jsonld_count": 0,
+      "in_sitemap": true,
+      "images": [
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/clinic.png",
+          "alt": "Website screenshot",
+          "loading": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/century tool.png",
+          "alt": "Website screenshot",
+          "loading": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/GCW.png",
+          "alt": "Website screenshot",
+          "loading": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/kingmakers.png",
+          "alt": "Website screenshot",
+          "loading": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/neotouch.png",
+          "alt": "Website screenshot",
+          "loading": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/serenity wellness.png",
+          "alt": "Website screenshot",
+          "loading": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/clinic.png",
+          "alt": "Website screenshot",
+          "loading": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/century tool.png",
+          "alt": "Website screenshot",
+          "loading": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/GCW.png",
+          "alt": "Website screenshot",
+          "loading": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/kingmakers.png",
+          "alt": "Website screenshot",
+          "loading": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/neotouch.png",
+          "alt": "Website screenshot",
+          "loading": null,
+          "width": null,
+          "height": null
+        },
+        {
+          "src": "/images/serenity wellness.png",
+          "alt": "Website screenshot",
+          "loading": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "landmarks": [
+        "nav"
+      ],
+      "word_count": 157,
+      "html_bytes": 18108,
+      "cache": "PRERENDER",
+      "scripts": 8,
+      "linked_from": {
+        "footer": [
+          "/",
+          "/about",
+          "/contact",
+          "/privacy",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/terms"
+        ],
+        "other": [
+          "/",
+          "/about",
+          "/ai-solutions",
+          "/contact",
+          "/privacy",
+          "/services",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/solutions",
+          "/terms"
+        ]
+      }
+    },
+    {
+      "url": "https://www.iatsolutions.co/services/crm-hrm-erp",
+      "status": 200,
+      "location": "",
+      "title": [
+        "Custom CRM, HRMS & ERP Development in Chennai | IAT Solutions"
+      ],
+      "description": [
+        "Custom CRM, HRMS, and ERP development in Chennai. IAT Solutions builds business systems around your workflows — sales pipelines, payroll, inventory, and finance in one platform."
+      ],
+      "canonical": [],
+      "robots_meta": [],
+      "x_robots_tag": "",
+      "html_lang": "en",
+      "h1": [
+        "Custom CRM, HRMS & ERP Development"
+      ],
+      "headings": [
+        [
+          "h1",
+          "Custom CRM, HRMS & ERP Development"
+        ],
+        [
+          "h2",
+          "Custom CRM"
+        ],
+        [
+          "h2",
+          "HRMS"
+        ],
+        [
+          "h2",
+          "ERP"
+        ],
+        [
+          "h2",
+          "Why build it custom?"
+        ],
+        [
+          "h3",
+          "Fits your workflow"
+        ],
+        [
+          "h3",
+          "One connected system"
+        ],
+        [
+          "h3",
+          "Scales with you"
+        ],
+        [
+          "h3",
+          "You own it"
+        ],
+        [
+          "h2",
+          "Ready to replace the spreadsheets?"
+        ]
+      ],
+      "og": {
+        "og:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "og:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "og:url": "https://www.iatsolutions.co",
+        "og:site_name": "IAT Solutions",
+        "og:locale": "en_US",
+        "og:image": "https://www.iatsolutions.co/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "IAT Solutions — Custom Software & AI Development in Chennai",
+        "og:type": "website"
+      },
+      "twitter": {
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "twitter:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "twitter:image": "https://www.iatsolutions.co/og-image.png"
+      },
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "jsonld_count": 0,
+      "in_sitemap": true,
+      "images": [
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "landmarks": [
+        "nav",
+        "header",
+        "footer"
+      ],
+      "word_count": 465,
+      "html_bytes": 24503,
+      "cache": "HIT",
+      "scripts": 8,
+      "linked_from": {
+        "footer": [
+          "/",
+          "/about",
+          "/contact",
+          "/privacy",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/terms"
+        ],
+        "other": [
+          "/",
+          "/about",
+          "/ai-solutions",
+          "/contact",
+          "/privacy",
+          "/services",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/solutions",
+          "/terms",
+          "/web-ecommerce"
+        ]
+      }
+    },
+    {
+      "url": "https://www.iatsolutions.co/services/mobile-app-development",
+      "status": 200,
+      "location": "",
+      "title": [
+        "Mobile App Development Company in Chennai | IAT Solutions"
+      ],
+      "description": [
+        "Mobile app development company in Chennai. IAT Solutions builds iOS, Android, and cross-platform apps (Flutter, React Native) — designed, developed, and deployed end to end."
+      ],
+      "canonical": [],
+      "robots_meta": [],
+      "x_robots_tag": "",
+      "html_lang": "en",
+      "h1": [
+        "Custom Mobile App Development"
+      ],
+      "headings": [
+        [
+          "h1",
+          "Custom Mobile App Development"
+        ],
+        [
+          "h2",
+          "iOS Apps"
+        ],
+        [
+          "h2",
+          "Android Apps"
+        ],
+        [
+          "h2",
+          "Cross-Platform"
+        ],
+        [
+          "h2",
+          "Why build a custom app?"
+        ],
+        [
+          "h3",
+          "Native-quality experience"
+        ],
+        [
+          "h3",
+          "Works offline"
+        ],
+        [
+          "h3",
+          "End to end, one team"
+        ],
+        [
+          "h3",
+          "Yours to scale"
+        ],
+        [
+          "h2",
+          "Got an app idea?"
+        ]
+      ],
+      "og": {
+        "og:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "og:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "og:url": "https://www.iatsolutions.co",
+        "og:site_name": "IAT Solutions",
+        "og:locale": "en_US",
+        "og:image": "https://www.iatsolutions.co/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "IAT Solutions — Custom Software & AI Development in Chennai",
+        "og:type": "website"
+      },
+      "twitter": {
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "twitter:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "twitter:image": "https://www.iatsolutions.co/og-image.png"
+      },
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "jsonld_count": 0,
+      "in_sitemap": true,
+      "images": [
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apple/apple-original.svg",
+          "alt": "Apple iOS logo",
+          "loading": null,
+          "width": "32",
+          "height": "32"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg",
+          "alt": "Android logo",
+          "loading": null,
+          "width": "32",
+          "height": "32"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "landmarks": [
+        "nav",
+        "header",
+        "footer"
+      ],
+      "word_count": 451,
+      "html_bytes": 24130,
+      "cache": "PRERENDER",
+      "scripts": 8,
+      "linked_from": {
+        "footer": [
+          "/",
+          "/about",
+          "/contact",
+          "/privacy",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/software-testing-qa",
+          "/terms"
+        ],
+        "other": [
+          "/",
+          "/about",
+          "/ai-solutions",
+          "/contact",
+          "/privacy",
+          "/services",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/software-testing-qa",
+          "/solutions",
+          "/terms",
+          "/web-ecommerce"
+        ]
+      }
+    },
+    {
+      "url": "https://www.iatsolutions.co/services/custom-web-applications",
+      "status": 200,
+      "location": "",
+      "title": [
+        "Custom Web Application Development in Chennai | IAT Solutions"
+      ],
+      "description": [
+        "Custom web application development in Chennai. IAT Solutions builds dashboards, portals, and internal tools tailored to your workflows with React, Node.js, and modern stacks."
+      ],
+      "canonical": [],
+      "robots_meta": [],
+      "x_robots_tag": "",
+      "html_lang": "en",
+      "h1": [
+        "Custom Web Application Development"
+      ],
+      "headings": [
+        [
+          "h1",
+          "Custom Web Application Development"
+        ],
+        [
+          "h2",
+          "Dashboards & Portals"
+        ],
+        [
+          "h2",
+          "Internal Tools"
+        ],
+        [
+          "h2",
+          "Customer Platforms"
+        ],
+        [
+          "h2",
+          "Why build a custom web app?"
+        ],
+        [
+          "h3",
+          "Built for your workflow"
+        ],
+        [
+          "h3",
+          "Fast & secure"
+        ],
+        [
+          "h3",
+          "Integrated"
+        ],
+        [
+          "h3",
+          "Yours to grow"
+        ],
+        [
+          "h2",
+          "Outgrown your spreadsheets?"
+        ]
+      ],
+      "og": {
+        "og:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "og:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "og:url": "https://www.iatsolutions.co",
+        "og:site_name": "IAT Solutions",
+        "og:locale": "en_US",
+        "og:image": "https://www.iatsolutions.co/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "IAT Solutions — Custom Software & AI Development in Chennai",
+        "og:type": "website"
+      },
+      "twitter": {
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "twitter:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "twitter:image": "https://www.iatsolutions.co/og-image.png"
+      },
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "jsonld_count": 0,
+      "in_sitemap": true,
+      "images": [
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "landmarks": [
+        "nav",
+        "header",
+        "footer"
+      ],
+      "word_count": 406,
+      "html_bytes": 24074,
+      "cache": "PRERENDER",
+      "scripts": 8,
+      "linked_from": {
+        "footer": [
+          "/",
+          "/about",
+          "/contact",
+          "/privacy",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/terms"
+        ],
+        "other": [
+          "/",
+          "/about",
+          "/ai-solutions",
+          "/contact",
+          "/privacy",
+          "/services",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/solutions",
+          "/terms",
+          "/web-ecommerce"
+        ]
+      }
+    },
+    {
+      "url": "https://www.iatsolutions.co/services/cms-website-development",
+      "status": 200,
+      "location": "",
+      "title": [
+        "Website & CMS Development Company in Chennai | IAT Solutions"
+      ],
+      "description": [
+        "Website and CMS development company in Chennai. IAT Solutions builds fast, SEO-ready business websites and content-managed platforms your team can update without code."
+      ],
+      "canonical": [],
+      "robots_meta": [],
+      "x_robots_tag": "",
+      "html_lang": "en",
+      "h1": [
+        "CMS & Website Development"
+      ],
+      "headings": [
+        [
+          "h1",
+          "CMS & Website Development"
+        ],
+        [
+          "h2",
+          "Business Websites"
+        ],
+        [
+          "h2",
+          "CMS Platforms"
+        ],
+        [
+          "h2",
+          "Landing Pages"
+        ],
+        [
+          "h2",
+          "Why build with us?"
+        ],
+        [
+          "h3",
+          "Fast by default"
+        ],
+        [
+          "h3",
+          "You control the content"
+        ],
+        [
+          "h3",
+          "Built to be found"
+        ],
+        [
+          "h3",
+          "Works everywhere"
+        ],
+        [
+          "h2",
+          "Need a website that works as hard as you do?"
+        ]
+      ],
+      "og": {
+        "og:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "og:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "og:url": "https://www.iatsolutions.co",
+        "og:site_name": "IAT Solutions",
+        "og:locale": "en_US",
+        "og:image": "https://www.iatsolutions.co/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "IAT Solutions — Custom Software & AI Development in Chennai",
+        "og:type": "website"
+      },
+      "twitter": {
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "twitter:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "twitter:image": "https://www.iatsolutions.co/og-image.png"
+      },
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "jsonld_count": 0,
+      "in_sitemap": true,
+      "images": [
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "landmarks": [
+        "nav",
+        "header",
+        "footer"
+      ],
+      "word_count": 408,
+      "html_bytes": 23534,
+      "cache": "PRERENDER",
+      "scripts": 8,
+      "linked_from": {
+        "footer": [
+          "/",
+          "/about",
+          "/contact",
+          "/privacy",
+          "/services/ai-ml-solutions",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/terms"
+        ],
+        "other": [
+          "/",
+          "/about",
+          "/ai-solutions",
+          "/contact",
+          "/privacy",
+          "/services",
+          "/services/ai-ml-solutions",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/solutions",
+          "/terms",
+          "/web-ecommerce"
+        ]
+      }
+    },
+    {
+      "url": "https://www.iatsolutions.co/services/ai-ml-solutions",
+      "status": 200,
+      "location": "",
+      "title": [
+        "AI & Machine Learning Development in Chennai | IAT Solutions"
+      ],
+      "description": [
+        "AI and machine learning development in Chennai. IAT Solutions builds document automation, computer vision, NLP, and predictive models with Python, PyTorch, and TensorFlow."
+      ],
+      "canonical": [],
+      "robots_meta": [],
+      "x_robots_tag": "",
+      "html_lang": "en",
+      "h1": [
+        "AI & Machine Learning Solutions"
+      ],
+      "headings": [
+        [
+          "h1",
+          "AI & Machine Learning Solutions"
+        ],
+        [
+          "h2",
+          "Document Automation"
+        ],
+        [
+          "h2",
+          "Computer Vision"
+        ],
+        [
+          "h2",
+          "NLP & Predictive"
+        ],
+        [
+          "h2",
+          "Why work with us on AI?"
+        ],
+        [
+          "h3",
+          "Trained on your data"
+        ],
+        [
+          "h3",
+          "Built to integrate"
+        ],
+        [
+          "h3",
+          "Measured & reliable"
+        ],
+        [
+          "h3",
+          "Yours to own"
+        ],
+        [
+          "h2",
+          "Have a problem AI could solve?"
+        ]
+      ],
+      "og": {
+        "og:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "og:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "og:url": "https://www.iatsolutions.co",
+        "og:site_name": "IAT Solutions",
+        "og:locale": "en_US",
+        "og:image": "https://www.iatsolutions.co/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "IAT Solutions — Custom Software & AI Development in Chennai",
+        "og:type": "website"
+      },
+      "twitter": {
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "twitter:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "twitter:image": "https://www.iatsolutions.co/og-image.png"
+      },
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "jsonld_count": 0,
+      "in_sitemap": true,
+      "images": [
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "landmarks": [
+        "nav",
+        "header",
+        "footer"
+      ],
+      "word_count": 421,
+      "html_bytes": 24181,
+      "cache": "PRERENDER",
+      "scripts": 8,
+      "linked_from": {
+        "footer": [
+          "/",
+          "/about",
+          "/contact",
+          "/privacy",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/terms"
+        ],
+        "other": [
+          "/",
+          "/about",
+          "/ai-solutions",
+          "/contact",
+          "/privacy",
+          "/services",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/solutions",
+          "/terms",
+          "/web-ecommerce"
+        ]
+      }
+    },
+    {
+      "url": "https://www.iatsolutions.co/services/software-testing-qa",
+      "status": 200,
+      "location": "",
+      "title": [
+        "Software Testing & QA Services in Chennai | IAT Solutions"
+      ],
+      "description": [
+        "Software testing and QA services in Chennai. IAT Solutions delivers manual testing, test automation (Selenium, Cypress, Playwright), and QA processes for reliable releases."
+      ],
+      "canonical": [],
+      "robots_meta": [],
+      "x_robots_tag": "",
+      "html_lang": "en",
+      "h1": [
+        "Software Testing & QA"
+      ],
+      "headings": [
+        [
+          "h1",
+          "Software Testing & QA"
+        ],
+        [
+          "h2",
+          "Manual Testing"
+        ],
+        [
+          "h2",
+          "Test Automation"
+        ],
+        [
+          "h2",
+          "QA Process"
+        ],
+        [
+          "h2",
+          "Why invest in QA?"
+        ],
+        [
+          "h3",
+          "Catch bugs early"
+        ],
+        [
+          "h3",
+          "Ship with confidence"
+        ],
+        [
+          "h3",
+          "Faster releases"
+        ],
+        [
+          "h3",
+          "Built into your flow"
+        ],
+        [
+          "h2",
+          "Tired of bugs slipping through?"
+        ]
+      ],
+      "og": {
+        "og:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "og:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "og:url": "https://www.iatsolutions.co",
+        "og:site_name": "IAT Solutions",
+        "og:locale": "en_US",
+        "og:image": "https://www.iatsolutions.co/og-image.png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": "IAT Solutions — Custom Software & AI Development in Chennai",
+        "og:type": "website"
+      },
+      "twitter": {
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "twitter:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "twitter:image": "https://www.iatsolutions.co/og-image.png"
+      },
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "jsonld_count": 0,
+      "in_sitemap": true,
+      "images": [
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "landmarks": [
+        "nav",
+        "header",
+        "footer"
+      ],
+      "word_count": 401,
+      "html_bytes": 23607,
+      "cache": "PRERENDER",
+      "scripts": 8,
+      "linked_from": {
+        "footer": [
+          "/",
+          "/about",
+          "/contact",
+          "/privacy",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/terms"
+        ],
+        "other": [
+          "/",
+          "/about",
+          "/ai-solutions",
+          "/contact",
+          "/privacy",
+          "/services",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/solutions",
+          "/terms",
+          "/web-ecommerce"
+        ]
+      }
+    },
+    {
+      "url": "https://www.iatsolutions.co/terms",
+      "status": 200,
+      "location": "",
+      "title": [
+        "Terms & Conditions — IAT Solutions"
+      ],
+      "description": [
+        "The Terms & Conditions governing the use of the IAT Solutions website and services — covering acceptable use, intellectual property, engagements, liability, and governing law."
+      ],
+      "canonical": [
+        "https://www.iatsolutions.co/terms"
+      ],
+      "robots_meta": [],
+      "x_robots_tag": "",
+      "html_lang": "en",
+      "h1": [
+        "Terms & Conditions."
+      ],
+      "headings": [
+        [
+          "h1",
+          "Terms & Conditions."
+        ],
+        [
+          "h2",
+          "01 Acceptance of terms"
+        ],
+        [
+          "h2",
+          "02 Use of our services"
+        ],
+        [
+          "h2",
+          "03 Intellectual property"
+        ],
+        [
+          "h2",
+          "04 Payments and engagements"
+        ],
+        [
+          "h2",
+          "05 Limitation of liability"
+        ],
+        [
+          "h2",
+          "06 Termination"
+        ],
+        [
+          "h2",
+          "07 Governing law"
+        ],
+        [
+          "h2",
+          "08 Contact"
+        ],
+        [
+          "h2",
+          "Questions about these terms?"
+        ]
+      ],
+      "og": {
+        "og:title": "Terms & Conditions — IAT Solutions",
+        "og:description": "The Terms & Conditions governing the use of the IAT Solutions website and services.",
+        "og:url": "https://www.iatsolutions.co/terms"
+      },
+      "twitter": {
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "twitter:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "twitter:image": "https://www.iatsolutions.co/og-image.png"
+      },
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "jsonld_count": 0,
+      "in_sitemap": true,
+      "images": [
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "landmarks": [
+        "nav",
+        "footer"
+      ],
+      "word_count": 539,
+      "html_bytes": 21223,
+      "cache": "PRERENDER",
+      "scripts": 8,
+      "linked_from": {
+        "footer": [
+          "/",
+          "/about",
+          "/contact",
+          "/privacy",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa"
+        ]
+      }
+    },
+    {
+      "url": "https://www.iatsolutions.co/privacy",
+      "status": 200,
+      "location": "",
+      "title": [
+        "Privacy Policy — IAT Solutions"
+      ],
+      "description": [
+        "How IAT Solutions collects, uses, shares, and protects your personal information — covering the data we collect, cookies, your rights, and data security."
+      ],
+      "canonical": [
+        "https://www.iatsolutions.co/privacy"
+      ],
+      "robots_meta": [],
+      "x_robots_tag": "",
+      "html_lang": "en",
+      "h1": [
+        "Privacy Policy."
+      ],
+      "headings": [
+        [
+          "h1",
+          "Privacy Policy."
+        ],
+        [
+          "h2",
+          "01 Introduction"
+        ],
+        [
+          "h2",
+          "02 Information we collect"
+        ],
+        [
+          "h2",
+          "03 How we use your information"
+        ],
+        [
+          "h2",
+          "04 Cookies"
+        ],
+        [
+          "h2",
+          "05 Sharing of information"
+        ],
+        [
+          "h2",
+          "06 Data security"
+        ],
+        [
+          "h2",
+          "07 Your rights"
+        ],
+        [
+          "h2",
+          "08 Contact"
+        ],
+        [
+          "h2",
+          "Questions about your data?"
+        ]
+      ],
+      "og": {
+        "og:title": "Privacy Policy — IAT Solutions",
+        "og:description": "How IAT Solutions collects, uses, shares, and protects your personal information.",
+        "og:url": "https://www.iatsolutions.co/privacy"
+      },
+      "twitter": {
+        "twitter:card": "summary_large_image",
+        "twitter:title": "Custom Software & AI Development Company in Chennai | IAT Solutions",
+        "twitter:description": "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+        "twitter:image": "https://www.iatsolutions.co/og-image.png"
+      },
+      "viewport": [
+        "width=device-width, initial-scale=1"
+      ],
+      "jsonld_count": 0,
+      "in_sitemap": true,
+      "images": [
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": "26",
+          "height": "26"
+        },
+        {
+          "src": "/images/iatt-logo.png",
+          "alt": "IAT Solutions logo",
+          "loading": null,
+          "width": null,
+          "height": null
+        }
+      ],
+      "landmarks": [
+        "nav",
+        "footer"
+      ],
+      "word_count": 496,
+      "html_bytes": 20967,
+      "cache": "PRERENDER",
+      "scripts": 8,
+      "linked_from": {
+        "footer": [
+          "/",
+          "/about",
+          "/contact",
+          "/services/ai-ml-solutions",
+          "/services/cms-website-development",
+          "/services/crm-hrm-erp",
+          "/services/custom-web-applications",
+          "/services/mobile-app-development",
+          "/services/software-testing-qa",
+          "/terms"
+        ]
+      }
+    }
+  ]
+}

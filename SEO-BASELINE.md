@@ -1,7 +1,7 @@
 # SEO baseline: www.iatsolutions.co
 
-Captured 30 November 2026 from the live site; **updated 2 December 2026** with the owner's answers, exports and screenshots. **No page code, metadata, URLs, redirects or site config were changed.**
-Raw snapshot: [urls.csv](seo-baseline/urls.csv) and [urls.json](seo-baseline/urls.json) (captured 2026-11-30T09:39:51Z; server HTML, JavaScript not run). The JSON also holds full headings, OG/Twitter tags, images and the pages that link to each URL.
+Captured 30 November 2026 from the live site; **updated 2 December 2026** with the owner's answers, exports and screenshots. **Re-checked on the live site on 2 December 2026** after the Next.js 16 upgrade and the owner's content changes went live (see [Re-check after the upgrade](#re-check-after-the-upgrade-2-december-2026)). No SEO changes have been made yet.
+Raw snapshots: Phase 1 [urls.csv](seo-baseline/urls.csv) / [urls.json](seo-baseline/urls.json) (captured 2026-11-30T09:39:51Z), and the post-upgrade re-check [urls-2026-12-02.csv](seo-baseline/urls-2026-12-02.csv) / [urls-2026-12-02.json](seo-baseline/urls-2026-12-02.json) (captured 2026-12-02T09:06:59Z). Server HTML, JavaScript not run. **Compare Phase 3 changes against the 2 December snapshot.** The JSON also holds full headings, OG/Twitter tags, images and the pages that link to each URL.
 
 > **Private:** this file contains Search Console data. The owner has confirmed that the GitHub repo is private; keep it that way.
 
@@ -9,7 +9,7 @@ Raw snapshot: [urls.csv](seo-baseline/urls.csv) and [urls.json](seo-baseline/url
 
 | # | Finding | Impact | Phase 2 batch |
 |---|---|---|---|
-| 1 | Next.js 14.2.35 is unsupported and has published security advisories (`npm audit`: 1 critical, 3 high). See [NEXTJS-UPGRADE-PLAN.md](NEXTJS-UPGRADE-PLAN.md) | Security | Separate branch, **before** SEO changes; needs approval |
+| 1 | ~~Next.js 14.2.35 is unsupported and has published security advisories~~ **Resolved:** Next.js 16.4.6 is live (0 audit issues). See [NEXTJS-UPGRADE-PLAN.md](NEXTJS-UPGRADE-PLAN.md) | Security | Done |
 | 2 | 13 of 15 pages have no canonical. `/index` returns 200 with the same HTML as `/` | Duplicate URLs | 2; an `/index` redirect would be batch 4 |
 | 3 | IAT Solutions is a child company of IAT Technologies, which has its own training site. The form subject names the parent's domain. (The "IATT" logo is confirmed as IAT Solutions' logo) | Brand confusion | Schema: batch 1. Form subject: needs approval |
 | 4 | Google reports the home page under three addresses. All three now lead to `https://www.iatsolutions.co/` | Data is split; keep the redirects | Monitor |
@@ -22,17 +22,36 @@ Raw snapshot: [urls.csv](seo-baseline/urls.csv) and [urls.json](seo-baseline/url
 
 **Working well:** all 15 pages return 200, are in the sitemap, are linked internally, have one H1 and have a unique title and description. No heading levels are skipped. None has a `noindex`. Unknown URLs return a real 404.
 
+## Re-check after the upgrade (2 December 2026)
+
+Live site re-crawled after PR #1 (Next.js 16.4.6, React 19.3.1) and the owner's content commits went live.
+
+| Check | Result vs Phase 1 |
+|---|---|
+| Status, title, description, canonical, robots meta, `X-Robots-Tag`, `lang`, H1, OG, Twitter, JSON-LD, sitemap membership (15 pages) | **No change on any page** |
+| `/solutions` | **Approved content change:** the "Provider Management System" and "DocSync" H2s and their screenshots (`/images/pms.png`, `/images/docsync.png`) are gone. 9 headings (was 11), 10 images (was 12), 419 words (was 495) |
+| Home client conveyor | **Approved content change:** `PBIS.png` and `Solara.png.webp` replaced by `neopulse.avif` and `Lom.avif` (still 42 images). The removed image files still return 200 |
+| HTML size and scripts | Every page about 1.6–1.8 KB larger; 8 scripts (was 9). Framework change only |
+| Host redirects, trailing slash, `/index` (200), `?ref=` (200), `/About` (404), unknown pages and slugs (404), `/index.php` (403) | Same |
+| Old WordPress URLs with a trailing slash (e.g. `/home/`, `/about-us/`) | 308 to the slashless path, which returns 404. **A redirect must be single-hop from the trailing-slash URL** (see SEO-PLAN Batch 5) |
+| `robots.txt` | Same (allow all, `www` sitemap) |
+| `sitemap.xml` | Same 15 URLs; `lastmod` is now the new build time (2026-12-02T08:49:31Z) for every URL |
+| `sitemap_index.xml` | Non-`www` still 308 → `www`, which is 404 |
+| Security headers | Same: only HSTS. No CSP, `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`, `X-Frame-Options` |
+| Docs and `seo-data/` | Not served: `/SEO-BASELINE.md`, `/CLAUDE.md`, `/seo-baseline/urls.json`, `/DEPLOY-CHECKLIST.md`, `/NEXTJS-UPGRADE-PLAN.md`, `/seo-data/…` all 404. Nothing in `public/` |
+| Crawl | Internal page links all 200. Only broken anchors are the `#` social placeholders (LinkedIn/Facebook, contact page and footer) |
+
 ## 2. Stack and rendering
 
 | Item | Current state |
 |---|---|
-| Framework | Next.js 14.2.35, App Router, JavaScript; React `^18.3.1` |
+| Framework | **Next.js 16.4.6 (Turbopack), React 19.3.1** since 2 Dec 2026 (was 14.2.35 / 18.3.1). App Router, JavaScript |
 | Rendering | All 15 pages are static (build output). There are no dynamic routes, so no slug data source |
 | Client code | All 15 `page.js` files are client components. The crawl found headings, text and links in the server HTML. Animation, JavaScript-only states and visual rendering were not tested |
-| JavaScript | First load is 93.4–109 kB per page, including 87.4 kB shared (`main` build) |
+| JavaScript | Home page executes about 148 KB gzip on Next.js 16 (109 KB on 14) |
 | Metadata | Native Metadata API in layouts. No SEO packages or duplicate title/description tags |
 | Hosting | Vercel; `output: 'standalone'` is set in `next.config.mjs`. Confirm whether it is needed |
-| Config | React Strict Mode is off, and linting is skipped during builds |
+| Config | React Strict Mode is off. Lint runs with the ESLint CLI (`npm run lint`), not during builds |
 | Third parties | Google Fonts, jsDelivr (Devicon icons) and Formspree. No analytics or tag manager found |
 | Image and script tools | `next/image`, `next/font`, `next/script` and `next/dynamic` are not used |
 | Blog | None |
@@ -288,8 +307,8 @@ Both point to `75.119.152.53`. On 2 December, connections to ports 80 and 443 fa
 |---|---|---|---|---|
 | Name | IAT Solutions | IAT Solutions | IAT Solutions | None |
 | Primary category | Software company | "Software development company" in copy | n/a | None that matters |
-| Address | RV Towers, 10, Grand Southern Trunk Rd, opp. to HTC Global, Guindy Industrial Estate, SIDCO Industrial Estate, Guindy, Chennai, Tamil Nadu 600032, Guindy, CHENNAI, Tamil Nadu 600032 | RV Towers, 12-10, NH 45, Ramapuram, Guindy Industrial Estate, SIDCO Industrial Estate, Guindy, Chennai, Tamil Nadu 600032 | RV Towers, 10, Grand Southern Trunk Road, Opp. HTC Global, Guindy Industrial Estate, Guindy, Chennai, Tamil Nadu 600032, India | **Profile:** not public yet; adds "SIDCO Industrial Estate"; repeats "Guindy, CHENNAI, Tamil Nadu 600032" at the end; "Rd" and "opp. to" spellings. **Website:** "12-10, NH 45, Ramapuram" is wrong |
-| Phone | 089256 71055 | +91 8925671055 | TODO | Same number, different format. Use `+91 89256 71055` style consistently once confirmed |
+| Address | RV Towers, 10, Grand Southern Trunk Rd, opp. to HTC Global, Guindy Industrial Estate, SIDCO Industrial Estate, Guindy, Chennai, Tamil Nadu 600032, Guindy, CHENNAI, Tamil Nadu 600032 | RV Towers, 12-10, NH 45, Ramapuram, Guindy Industrial Estate, SIDCO Industrial Estate, Guindy, Chennai, Tamil Nadu 600032 | **RV Towers, 10, Grand Southern Trunk Road, Opp. HTC Global, SIDCO Industrial Estate, Guindy, Chennai, Tamil Nadu 600032, India** (owner, 2 Dec 2026) | **Profile:** not public yet; adds "SIDCO Industrial Estate"; repeats "Guindy, CHENNAI, Tamil Nadu 600032" at the end; "Rd" and "opp. to" spellings. **Website:** "12-10, NH 45, Ramapuram" is wrong |
+| Phone | 089256 71055 | +91 8925671055 | **+91 89256 71055** with a `tel:` link (owner, 2 Dec 2026) | Same number; website format to change in Phase 3 |
 | Hours | Mon–Sat 09:30–18:30; Sunday closed | Mon–Fri, 9:30am–6:30pm IST | **Mon–Sat 09:30–18:30, Sunday closed** (owner, 2 Dec 2026) | **Website** is missing Saturday; fix in Phase 2 |
 | Website field | `https://iatsolutions.co/` | n/a | `https://www.iatsolutions.co/` | Works through a 308 redirect; better to use the `www` URL |
 | Service area | Washermanpet, Pudupakkam (Royapettah), Marina Beach (Triplicane), Mannadi (George Town), and more below the screenshot | n/a | Chennai/Tamil Nadu, plus international | Small, scattered North/Central Chennai areas. Consider a broader area such as Chennai and Tamil Nadu |
@@ -378,9 +397,9 @@ These simulated tests ran on the live site from one computer. They don't measure
 | `main` build (Node 26.10.0, separate copy) | Passed; 20 of 20 static pages generated (includes non-page routes) |
 | Branch build with the new Node setting (Node 24.22.3, separate copy) | Passed. Both new logos were later checked in that build |
 | Lock file | Synced with the new name and Node setting; no dependency versions changed. `npm ci` passed on Node 24 |
-| Lint | **Not run:** ESLint isn't set up, so `next lint` only opened its setup prompt |
+| Lint | **Now set up (ESLint 10, `eslint-config-next` 16.4.6): 9 errors, 10 warnings in existing code** (SEO-PLAN Batch 1E) |
 | Type-check | No separate check was run; this is a JavaScript project with no TypeScript setup |
-| `npm audit` | **1 critical:** `next` (direct). **3 high:** `nanoid`, `postcss` and `source-map-js` (transitive). No fixes were run |
+| `npm audit` | Phase 1: 1 critical, 3 high. **After the upgrade: 0 vulnerabilities** |
 
 `npm audit` offers non-breaking fixes for `nanoid` and `source-map-js`. Its fix for `next` and `postcss` is Next.js 16.4.6, a major upgrade. **The upgrade plan is in [NEXTJS-UPGRADE-PLAN.md](NEXTJS-UPGRADE-PLAN.md), and the work should happen before the SEO changes.** Some Next.js advisories don't apply to every setup (for example, some are for Windows-hosted or self-hosted sites), and this review didn't test whether the live site is exploitable.
 
@@ -392,7 +411,7 @@ Two critical advisories affect image optimisation with AVIF or SVG files. **Don'
 - Why 7 live pages aren't indexed, and which sites link to this one
 - Which home-page address Google has chosen (URL Inspection not done). The owner checked Security issues and Manual actions: none reported
 - Form delivery (left for the owner to test), preview deployment access and indexing, and Vercel dashboard settings
-- Layout at 320–1440px, keyboard use and screen readers
+- Screen readers, and keyboard use beyond the menus (layout at 320–1440px was tested in Chrome during the upgrade: the home page scrolls sideways at 320 and 375px)
 - Every possible URL variant, deeper checks of subdomains or the training site, and secrets inside files in Git history
 
 ## 13. Status after Phase 1 (2 December 2026)
@@ -405,7 +424,7 @@ Two critical advisories affect image optimisation with AVIF or SVG files. **Don'
 | `4bd4d59` | `/solutions` slides (Provider Management System and DocSync removed) and client conveyor | cherry-pick of `32caea7` on this branch |
 | `a719bb4` | `Lom.avif` and `neopulse.avif` client logos | cherry-pick of `58c3baf` on this branch |
 
-Before Phase 2 work starts, **merge `main` into the SEO branch** (not cherry-pick), so the branch has the upgrade. Git recognises the content changes as identical. Then take a new technical snapshot on Next.js 16; keep this Phase 1 snapshot for SEO comparisons. The live `/solutions` page now matches the approved content change, so Phase 2 comparisons with the Phase 1 live snapshot should expect those two projects to be gone.
+**Work now happens directly on `main`** (owner, 2 Dec 2026). The Phase 1 docs were copied onto `main` (`1305306`), and the re-check snapshot above is the new comparison point. `seo/baseline-audit` is no longer needed; its only change not on `main` is a README wording fix (planned in SEO-PLAN Batch 1). The live `/solutions` page now matches the approved content change, so Phase 2 comparisons with the Phase 1 live snapshot should expect those two projects to be gone.
 
 **Owner decisions for the Phase 2 plan:**
 - **Hours:** Mon–Sat 09:30–18:30, Sunday closed. Propose updating the contact page (currently Mon–Fri). The owner will make the Business Profile match.
@@ -418,7 +437,7 @@ Before Phase 2 work starts, **merge `main` into the SEO branch** (not cherry-pic
 
 Answered on 2 December 2026: the upgrade plan is approved; `legalName` is "IAT Solutions"; the owner will update the existing profile (option A); the share link opens the website; the "IATT" logo is correct; Saturday is open 09:30–18:30; the owner will request indexing for the 7 pages; redirects will be confirmed in the Phase 2 plan.
 
-1. Confirm the phone number for schema.
+1. ~~Confirm the phone number~~ Done: +91 89256 71055 (2 Dec 2026).
 2. Send the **Google Maps link** for the profile, and confirm when the Guindy address and hours are public.
 3. Use URL Inspection on the three home-page addresses and the 7 non-indexed pages (`DEPLOY-CHECKLIST.md`).
 4. Complete the `ogd` and `mis-demo` checks (`DEPLOY-CHECKLIST.md`).
