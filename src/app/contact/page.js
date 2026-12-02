@@ -79,7 +79,7 @@ export default function ContactPage() {
                 <div>
                   <div className="ilab">Email</div>
                   <div className="ival">
-                    contact@iatsolutions.co
+                    <a href="mailto:contact@iatsolutions.co">contact@iatsolutions.co</a>
                   </div>
                 </div>
               </div>
@@ -92,7 +92,8 @@ export default function ContactPage() {
                 <div>
                   <div className="ilab">Phone</div>
                   <div className="ival">
-                    +91 8925671055<span>Mon–Fri, 9:30am–6:30pm IST</span>
+                    <a href="tel:+918925671055">+91 89256 71055</a>
+                    <span>Mon–Sat 09:30–18:30, Sunday closed</span>
                   </div>
                 </div>
               </div>
@@ -106,7 +107,8 @@ export default function ContactPage() {
                 <div>
                   <div className="ilab">Office</div>
                   <div className="ival">
-                    RV Towers<span>12-10, NH 45, Ramapuram, Guindy Industrial Estate, SIDCO Industrial Estate, Guindy, Chennai, Tamil Nadu 600032</span>
+                    RV Towers,
+                    <span>10, Grand Southern Trunk Road, Opp. HTC Global, SIDCO Industrial Estate, Guindy, Chennai, Tamil Nadu 600032, India</span>
                   </div>
                 </div>
               </div>
