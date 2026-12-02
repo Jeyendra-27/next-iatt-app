@@ -28,7 +28,7 @@ Use these values everywhere (metadata, schema, sitemap, robots). **If a value is
 | Existing SEO packages | None (from `package.json`). Uses the native Next.js Metadata API, `src/app/sitemap.js` and a static `src/app/robots.txt` |
 | Primary language & locale | Use `<html lang="en">` (no region) and `og:locale` `en_IN`. No hreflang (one language) (confirmed by site owner). The site currently outputs `en_US` (from `src/app/layout.js`); not changed yet |
 | Target audience & location | Businesses of any type in Chennai and Tamil Nadu (local SEO), **plus** international clients looking for custom software development. Content and metadata must work for both. Don't make every page "Chennai only" (confirmed by site owner) |
-| Is this a local business with a physical address? | Yes, customers can visit the office (confirmed by site owner). Address, use exactly this everywhere (site, schema, footer): **RV Towers, 10, Grand Southern Trunk Road, Opp. HTC Global, Guindy Industrial Estate, Guindy, Chennai, Tamil Nadu 600032, India**. Remove "Ramapuram" from the address wherever it appears (it is wrong). Google Business Profile: "IAT Solutions", category "Software company" (from owner's screenshots, 30 Nov 2026). The public listing still shows the old Nungambakkam office. The owner is updating the existing profile to the Guindy address; the profile also asks for re-verification before edits go live. **Hold `LocalBusiness` schema until the owner confirms the profile is updated.** Profile link (`hasMap`/`sameAs`): TODO, the owner will send the Google Maps link. Don't use `https://share.google/CrXEj3lxLlEpomJZ6`: it opens the website, not the profile. Phone: TODO, not yet confirmed for schema. The profile (089256 71055) and the site (+91 8925671055) show the same number. Opening hours: **Mon–Sat 09:30–18:30, Sunday closed** (confirmed by site owner, 2 Dec 2026; the profile already shows this). The website says Mon–Fri, so update it in Phase 2 (proposal). Use in schema only once `LocalBusiness` is released. Profile website field is `https://iatsolutions.co/` (redirects); the preferred URL is `https://www.iatsolutions.co/`. Full comparison in `SEO-BASELINE.md`. Address, phone and hours must match the Google Business Profile exactly. Planned schema: `LocalBusiness` (most specific subtype that fits a software development company), linked to `Organization` by `@id`, confirmed details only, `areaServed` Chennai/Tamil Nadu; keep `Organization` general enough for international clients. In the audit, flag any mismatch between the website and the profile's name or primary category |
+| Is this a local business with a physical address? | Yes, customers can visit the office (confirmed by site owner). Address, use exactly this everywhere (site, schema, footer): **RV Towers, 10, Grand Southern Trunk Road, Opp. HTC Global, SIDCO Industrial Estate, Guindy, Chennai, Tamil Nadu 600032, India** (owner, 2 Dec 2026; must match the Google Business Profile). Remove "Ramapuram" from the address wherever it appears (it is wrong). Google Business Profile: "IAT Solutions", category "Software company" (from owner's screenshots, 30 Nov 2026). The public listing still shows the old Nungambakkam office. The owner is updating the existing profile to the Guindy address; the profile also asks for re-verification before edits go live. **Hold `LocalBusiness` schema until the owner confirms the profile is updated.** Profile link (`hasMap`/`sameAs`): TODO, the owner will send the Google Maps link. Don't use `https://share.google/CrXEj3lxLlEpomJZ6`: it opens the website, not the profile. Phone: **+91 89256 71055**, shown in this format everywhere on the site with a `tel:+918925671055` link (owner, 2 Dec 2026; same number as the profile's 089256 71055). Opening hours: **Mon–Sat 09:30–18:30, Sunday closed** (confirmed by site owner, 2 Dec 2026; the profile already shows this). The website says Mon–Fri, so update it in Phase 2 (proposal). Use in schema only once `LocalBusiness` is released. Profile website field is `https://iatsolutions.co/` (redirects); the preferred URL is `https://www.iatsolutions.co/`. Full comparison in `SEO-BASELINE.md`. Address, phone and hours must match the Google Business Profile exactly. Planned schema: `LocalBusiness` (most specific subtype that fits a software development company), linked to `Organization` by `@id`, confirmed details only, `areaServed` Chennai/Tamil Nadu; keep `Organization` general enough for international clients. In the audit, flag any mismatch between the website and the profile's name or primary category |
 | Logo file | `public/images/iatt-logo.png`, 179×198 px (used in `src/components/Navbar.js` and `src/components/Footer.js`; returns 200 on live site). Confirmed for `Organization` schema `logo` (the image says "IATT"; this is the correct IAT Solutions logo, confirmed by site owner) |
 | Social profile URLs (for `sameAs`) | Only `https://www.instagram.com/iat_solutions/` (confirmed by site owner). No LinkedIn or Facebook yet; don't add any other profiles |
 | Most important pages (by traffic / leads) | Protected (title, H1 and content changes are high risk): the home page and the services pages, especially `/services/crm-hrm-erp` and `/services/custom-web-applications` (confirmed by site owner). See `SEO-BASELINE.md` for pages also protected because of Search Console data. If a key service has no page of its own, flag it in Phase 2; don't create it yet |
@@ -46,7 +46,16 @@ Use these values everywhere (metadata, schema, sitemap, robots). **If a value is
 - **Inspect before changing.** Read the codebase and check the live site before writing code.
 - **Snapshot before changing.** Record the current state of every indexable URL (Phase 1) so every later change can be compared and reversed.
 - Work in the phases below and **stop for my approval** at each checkpoint.
-- Work on a separate git branch. Make changes in **small, reviewable commits grouped by risk**, so any single change can be rolled back without reverting everything.
+- **Work directly on `main`.** Don't create a branch unless it's absolutely necessary (e.g. a risky change that's hard to undo); ask me first and explain why.
+- **One commit per batch** (or approved sub-batch), staged with specific file names (never `git add .` or `git commit -a`), so any batch can be reverted on its own. Run `git status` before each commit and confirm `seo-data/` isn't included.
+- **Never push.** I push myself. Every push to `main` goes live on Vercel immediately, and I don't check previews.
+- **Before telling me a batch is ready to push**, all of these must pass, and the results must be reported:
+  - `npm run build`, `npm run lint` and `npx tsc --noEmit` (with `jsconfig.json`)
+  - start the production build locally and check every page against `SEO-BASELINE.md`: status codes, titles, descriptions, canonicals, robots meta, H1 and JSON-LD (only approved differences allowed)
+  - confirm there is **no** `noindex` anywhere (HTML or headers) and `robots.txt` doesn't block the site in production mode
+  - internal links, images, console/hydration errors, and layout at 320, 375, 768, 1024 and 1440px
+  - list anything that couldn't be verified
+- **Only stop servers you started yourself** (track their process IDs; never kill by name or pattern).
 - **Never change a live URL** (path, slug, casing, trailing slash, host) without my explicit approval **and** a 301 redirect straight to the new URL in the same change.
 - **Never change the title, H1, meta description or main content of a page that already ranks** without showing me the old vs new version and getting approval. Rewrites are proposals, not automatic.
 - Do not remove, redesign or rewrite any section, feature or business content without telling me why.
@@ -131,7 +140,7 @@ seo-data/
 - **Commit** `package.json` and the lock file (`package-lock.json`, `yarn.lock` or `pnpm-lock.yaml`). Keep only one lock file, matching the package manager.
 - **Never commit** `node_modules`, `.next`, `.vercel`, or any `.env*` file except `.env.example`.
 - If any of these are already tracked, untrack them without deleting the local copies (`git rm -r --cached <path>`), commit, and tell me. If a secret was ever committed, flag it so I can rotate that key, since removing it from the latest commit doesn't remove it from Git history.
-- Use a separate branch for SEO work. Vercel creates a preview deployment for each branch/PR, so test there before merging to the production branch.
+- Work on `main` (see Working rules). Every push to `main` deploys to production immediately, so everything is tested locally on a production build before I push. Branches only with my approval.
 
 ---
 
@@ -166,7 +175,7 @@ A prioritised list of changes. For each item give: what changes, which URLs it a
 Wait for my approval of each batch before implementing it.
 
 ### Phase 3: Implement in batches
-Implement approved batches in order, one branch/PR (or clearly separated commits) per batch. After each batch: build, lint, type-check, and diff against the baseline to confirm nothing unintended changed (status codes, canonicals, robots, titles).
+Implement approved batches in order on `main`, one commit per batch. After each batch: build, lint, type-check, and run the local pre-push checks in Working rules to confirm nothing unintended changed (status codes, canonicals, robots, titles). Don't push.
 
 ### Phase 4: Audit → write `SEO-AUDIT.md` and `DEPLOY-CHECKLIST.md`, then STOP
 Report results honestly against the baseline, including anything not verified.
@@ -390,11 +399,11 @@ Run and report actual output, compared with the baseline:
 - No console errors or hydration warnings.
 - Responsiveness at 320, 375, 768, 1024 and 1440px, and keyboard-only navigation.
 - Lighthouse (mobile and desktop) on key pages, before vs after, reported as lab data, or state clearly that it couldn't be run.
-- Contact form tested end to end on a preview deployment.
+- Contact form fields and messages checked locally without submitting; the owner tests delivery on the live site after pushing.
 
 ## Deliverables
 
-1. Updated codebase on a branch, with changes in batched, revertable commits/PRs.
+1. Updated codebase on `main`, with one revertable commit per batch (pushed by the owner).
 2. `SEO-BASELINE.md` + raw snapshot (Phase 1).
 3. `SEO-PLAN.md` with risk levels and old vs new proposals (Phase 2).
 4. `SEO-AUDIT.md`: page-by-page checklist (status, title, description, canonical, robots, OG, Twitter, H1/hierarchy, alt text, schema, internal links, in sitemap) with pass/fail, how each was verified, and what changed vs the baseline; plus remaining issues and build/test/Lighthouse results.
@@ -408,7 +417,7 @@ Run and report actual output, compared with the baseline:
 - [ ] `.gitignore` is correct; no `node_modules`, `.next`, `.vercel` or `.env*` files (except `.env.example`) are tracked in Git.
 - [ ] Lock file is committed, and a fresh clone runs with `npm install && npm run build`.
 - [ ] Env vars that control indexing are set on production **before** the deploy.
-- [ ] Changes tested on a preview deployment (which is itself noindexed or password-protected).
+- [ ] Changes tested on a local production build with the pre-push checks in Working rules (the owner doesn't use previews; previews must still be noindexed).
 - [ ] Rollback plan ready (previous deployment can be restored in one step).
 
 **Domain (GreenGeeks DNS → Vercel)**
