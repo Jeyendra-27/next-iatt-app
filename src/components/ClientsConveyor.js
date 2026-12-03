@@ -1,25 +1,28 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import Image from "next/image";
 
 // Client logos — place these files in /public/images/Clients/ (exact names).
-// [file, client name used for the alt text]
+// [file, client name used for the alt text, display width, display height]
+// Display size = the file's natural size fitted inside the logo box
+// (max 74% x 60% of 240x150, never enlarged), as the CSS showed it before.
 const CLIENTS = [
-  ["apex-logo.jpg", "Apex"],
-  ["Balckswan2.png", "Blackswan"],
-  ["donbasco.png", "Don Bosco"],
-  ["e-royal.png", "E-Royal"],
-  ["Kingmakers-IAS-Academy-logo.webp", "Kingmakers IAS Academy"],
-  ["sais.png", "SAIS"],
-  ["Sanleva.png", "Sanleva"],
-  ["neopulse.avif", "NeoPulse"],
-  ["Lom.avif", "Lom"],
-  ["TNQTech.png", "TNQ Tech"],
-  ["Vesa.png", "Vesa"],
-  ["logo (1).png", "Neotouch"],
-  ["envisage-logo.jpg", "Envisage"],
-  ["rapidbox.png", "Rapidbox"],
-  ["mindmax.png", "Mindmax"],
+  ["apex-logo.jpg", "Apex", 159, 52],
+  ["Balckswan2.png", "Blackswan", 178, 89],
+  ["donbasco.png", "Don Bosco", 178, 68],
+  ["e-royal.png", "E-Royal", 111, 90],
+  ["Kingmakers-IAS-Academy-logo.webp", "Kingmakers IAS Academy", 178, 47],
+  ["sais.png", "SAIS", 149, 90],
+  ["Sanleva.png", "Sanleva", 178, 83],
+  ["neopulse.avif", "NeoPulse", 178, 34],
+  ["Lom.avif", "Lom", 178, 83],
+  ["TNQTech.png", "TNQ Tech", 178, 53],
+  ["Vesa.png", "Vesa", 178, 34],
+  ["logo (1).png", "Neotouch", 178, 61],
+  ["envisage-logo.jpg", "Envisage", 178, 56],
+  ["rapidbox.png", "Rapidbox", 100, 90],
+  ["mindmax.png", "Mindmax", 118, 90],
 ];
 
 const LOGO_W = 240;
@@ -96,13 +99,13 @@ export default function ClientsConveyor() {
   return (
     <div className="carousel" ref={carouselRef}>
       <div className="cstage" id="cstage" ref={stageRef}>
-        {CLIENTS.map(([file, name], i) => (
+        {CLIENTS.map(([file, name, w, h], i) => (
           <div
             className="clogo"
             key={file}
             ref={(el) => (nodeRefs.current[i] = el)}
           >
-            <img src={`/images/Clients/${file}`} alt={`${name} logo`} loading="lazy" />
+            <Image src={`/images/Clients/${file}`} alt={`${name} logo`} width={w} height={h} />
           </div>
         ))}
       </div>

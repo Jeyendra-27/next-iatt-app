@@ -39,6 +39,12 @@ const nextConfig = {
   // replayed animations). Turning it off makes dev match the original behaviour.
   reactStrictMode: false,
   output: 'standalone',
+  images: {
+    // next/image serves resized AVIF/WebP copies; the original files in
+    // public/ are untouched and keep their URLs.
+    formats: ['image/avif', 'image/webp'],
+    qualities: [75],
+  },
   async headers() {
     return [{ source: '/:path*', headers: securityHeaders }];
   },

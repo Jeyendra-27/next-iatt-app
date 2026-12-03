@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useState, useEffect, useRef, Fragment } from "react";
 
@@ -138,12 +139,13 @@ export default function Navbar() {
     <>
       <nav>
         <Link href="/" className="logo">
-          <img
+          <Image
             src="/images/iatt-logo.png"
             className="logo-mark"
             alt="IAT Solutions logo"
             width={26}
             height={26}
+            loading="eager"
           />
           IAT Solutions
         </Link>
@@ -248,7 +250,7 @@ export default function Navbar() {
       >
         <div className="nav-drawer-header">
           <Link href="/" className="logo" onClick={() => setOpen(false)}>
-            <img
+            <Image
               src="/images/iatt-logo.png"
               className="logo-mark"
               alt="IAT Solutions logo"

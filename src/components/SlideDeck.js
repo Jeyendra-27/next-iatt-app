@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useRef } from "react";
 import { useRouter } from "next/navigation";
 import GridCanvas from "@/components/GridCanvas";
 import useSlideDeck from "@/hooks/useSlideDeck";
+import { optimiseSlideImages } from "@/lib/slide-images";
 
 const DEVICON = "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/";
 
@@ -93,7 +94,7 @@ export default function SlideDeck({
           key={i}
           ref={(el) => (slideRefs.current[i] = el)}
           className={["slide", s.extra, i === 0 && "active intro"].filter(Boolean).join(" ")}
-          dangerouslySetInnerHTML={{ __html: s.html }}
+          dangerouslySetInnerHTML={{ __html: optimiseSlideImages(s.html, { eager: i === 0 }) }}
         />
       )),
     [slides, slideRefs]

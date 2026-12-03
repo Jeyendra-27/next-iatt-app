@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import useRouteClass from "@/hooks/useRouteClass";
 import GridCanvas from "@/components/GridCanvas";
 import "./web-ecommerce.css";
@@ -11,12 +12,12 @@ const BLUE = [39, 66, 245];
 // List your screenshots here — one entry per image.
 // Put the files in /public/images/ and reference them with a leading slash.
 const CARDS = [
-  { src: "/images/clinic.png", name: "Clinic" },
-  { src: "/images/century tool.png", name: "Century Tool" },
-  { src: "/images/GCW.png", name: "GCW" },
-  { src: "/images/kingmakers.png", name: "Kingmakers IAS Academy" },
-  { src: "/images/neotouch.png", name: "Neotouch" },
-  { src: "/images/serenity wellness.png", name: "Serenity Wellness" },
+  { src: "/images/clinic.png", name: "Clinic", w: 3456, h: 1926 },
+  { src: "/images/century tool.png", name: "Century Tool", w: 3456, h: 1979 },
+  { src: "/images/GCW.png", name: "GCW", w: 3456, h: 1989 },
+  { src: "/images/kingmakers.png", name: "Kingmakers IAS Academy", w: 3456, h: 1987 },
+  { src: "/images/neotouch.png", name: "Neotouch", w: 3456, h: 1990 },
+  { src: "/images/serenity wellness.png", name: "Serenity Wellness", w: 3456, h: 1985 },
 ];
 
 // `copy` marks the second, duplicated set in the loop: hidden from screen
@@ -31,7 +32,15 @@ function Card({ card, copy }) {
         <span className="url" />
       </div>
       <div className="site-body">
-        <img className="site-img" src={card.src} alt={`${card.name} website screenshot`} />
+        <Image
+          className="site-img"
+          src={card.src}
+          alt={`${card.name} website screenshot`}
+          width={card.w}
+          height={card.h}
+          sizes="(max-width: 640px) 260px, 360px"
+          loading={copy ? "lazy" : "eager"}
+        />
       </div>
     </div>
   );

@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 
 const SERVICE_LINKS = [
   { href: "/services/crm-hrm-erp", label: "CRM, HRMS & ERP" },
@@ -65,10 +66,13 @@ export default function Footer() {
 
         {/* giant brand signature */}
         <Link href="/" className="sf-brand" aria-label="IAT Solutions — home">
-          <img
+          <Image
             src="/images/iatt-logo.png"
             alt="IAT Solutions logo"
             className="sf-brand-mark"
+            width={179}
+            height={198}
+            sizes="120px"
           />
           <svg
             className="sf-brand-word"
