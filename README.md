@@ -65,21 +65,31 @@ deploying.
 src/app/
   layout.js              root layout: <html lang="en">, site-wide metadata, fonts,
                          skip link, Navbar
-  page.js, home.css      home page
+  page.js                home page metadata + structured data; renders home-page.js
+  home-page.js, home.css home page content
   <route>/page.js        one folder per page ("use client" pages)
-  <route>/layout.js      that page's metadata (title, description)
+  <route>/layout.js      that page's metadata and structured data (buildMetadata)
+  services/page.js       /services metadata; renders services-page.js (no
+                         services/layout.js, because it would wrap /services/*)
   <route>/<route>.css    that page's styles, scoped under .route-<name>
   not-found.js           404 page (real 404 status, noindex)
   error.js               error page shown if a page crashes
   global-error.js        last-resort error page (replaces the whole layout)
-  sitemap.js             /sitemap.xml
-  robots.txt             /robots.txt
+  sitemap.js             /sitemap.xml, generated from src/lib/routes.js
+  robots.js              /robots.txt (blocks everything on Vercel previews only)
   globals.css            shared styles: reset, tokens, navbar, footer, focus, skip link
 src/components/          Navbar, Footer, ContactForm, SlideDeck, GridCanvas, home widgets
 src/hooks/               useRouteClass, useSlideDeck, useScrollReveal, useCountUp
-src/lib/                 slide content for /services, /solutions, /ai-solutions
+src/lib/site.js          site facts: name, URL, logo, contact details, social links
+src/lib/routes.js        every indexable page, with its last-modified date
+src/lib/seo.js           buildMetadata(): title, description, canonical, robots,
+                         Open Graph and Twitter tags for one page
+src/lib/schema.js        structured data (JSON-LD) builders
+src/components/seo/      JsonLd and PageJsonLd components
+src/lib/*-slides.js      slide content for /services, /solutions, /ai-solutions
 public/                  images, favicon, og-image.png
-next.config.mjs          security headers (CSP is Report-Only for now)
+next.config.mjs          security headers (CSP is Report-Only for now), and
+                         X-Robots-Tag: noindex on Vercel preview deployments
 ```
 
 Each page calls `useRouteClass("<name>")`, which adds `route-<name>` to `<html>`
@@ -114,17 +124,32 @@ host is `www.iatsolutions.co`.
 ## Adding a page
 
 1. Pick one clear topic that no existing page already targets.
-2. Create `src/app/<lowercase-hyphenated-name>/` with `page.js` and `layout.js`.
+2. Add the page to `src/lib/routes.js`: `path`, `name` (used in breadcrumbs),
+   `lastModified` (today), and `parent: "/services"` for a service page. This
+   puts it in the sitemap; the build fails if a page with metadata is missing.
+3. Create `src/app/<lowercase-hyphenated-name>/` with `page.js` and `layout.js`.
    Copy an existing service page as a starting point.
-3. In `layout.js`, export `metadata` with a unique `title` (the root layout adds
-   " — IAT Solutions") and a unique `description` (about 140–160 characters).
-4. In `page.js`: exactly one `<h1>`, then `<h2>`/`<h3>` in order; wrap the
+4. In `layout.js`, define the page once and use it for both metadata and
+   structured data:
+   ```js
+   const PAGE = {
+     path: "/new-page",
+     title: "New page",          // the template adds " — IAT Solutions"
+     description: "About 140–160 characters, unique to this page.",
+   };
+   export const metadata = buildMetadata(PAGE);
+   // the layout renders <PageJsonLd {...PAGE} /> before {children}
+   ```
+5. In `page.js`: exactly one `<h1>`, then `<h2>`/`<h3>` in order; wrap the
    content in `<main id="main" tabIndex={-1}>` with `<Footer />` after it; give
    meaningful images descriptive `alt` text and decorative ones `alt=""`.
-5. Add the URL to `src/app/sitemap.js`.
 6. Link to it from the navbar and/or footer (`src/components/Navbar.js` and
-   `Footer.js` each have their own link lists) and from at least one related page.
+   `Footer.js` each have their own link lists) and from at least one related
+   page. New service pages appear in every "Related services" row automatically.
 7. Run the checks in [Before you push](#before-you-push).
+
+When you change what a visitor reads on a page, update its `lastModified` date
+in `src/lib/routes.js`.
 
 ## Removing or renaming a page
 
@@ -135,7 +160,7 @@ default):
 1. Add the redirect to `redirects()` in `next.config.mjs` with
    `permanent: true`, pointing straight at the final URL.
 2. Record it in `REDIRECTS.md`.
-3. Remove the old URL from `sitemap.js`, the navbar, the footer and in-page links.
+3. Remove the old URL from `src/lib/routes.js`, the navbar, the footer and in-page links.
 4. Check that the old URL answers with one redirect to a page that returns 200.
 
 ## Images
