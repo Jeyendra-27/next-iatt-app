@@ -1,44 +1,26 @@
 # Deploy checklist: www.iatsolutions.co
 
-Updated 2 December 2026. Sections 1–4 are manual tasks for now. Sections 5–7 are for releases and will be updated in later phases. The Next.js upgrade goes first and has its own steps in [NEXTJS-UPGRADE-PLAN.md](NEXTJS-UPGRADE-PLAN.md).
+Updated 3 December 2026, after Phase 4 ([SEO-AUDIT.md](SEO-AUDIT.md)). Batches 1–5 are live. Sections 1–4 are one-off tasks for the owner; sections 5–7 apply to every future release.
 
-## 1. Search Console: do now
-
-### Inspect the three home-page addresses
-
-In Search Console, open the **`iatsolutions.co` Domain property**. Paste each full address into the search bar at the top:
-
-- [ ] `https://www.iatsolutions.co/`
-- [ ] `https://iatsolutions.co/`
-- [ ] `http://www.iatsolutions.co/`
-
-For each one, save a screenshot in `seo-data/` showing:
-- [ ] Whether it's on Google, and its indexing status
-- [ ] Last crawl date and whether the page could be fetched
-- [ ] **User-declared canonical** and **Google-selected canonical**, if shown
-
-**Expected:** the first address is indexed, with itself as Google's chosen canonical. The other two are redirects. The first address currently has no user-declared canonical, so "None" is expected there. Don't request indexing for the two redirects. If Google chose another address, don't change any redirects; share the screenshots first.
-
-`http://iatsolutions.co/` also appears in the redirect report. Inspecting it is optional.
-
-### Inspect the 7 live pages that aren't indexed
-
-- [ ] `https://www.iatsolutions.co/services/crm-hrm-erp` (**priority**)
-- [ ] `https://www.iatsolutions.co/services/mobile-app-development`
-- [ ] `https://www.iatsolutions.co/services/ai-ml-solutions`
-- [ ] `https://www.iatsolutions.co/services/cms-website-development`
-- [ ] `https://www.iatsolutions.co/contact`
-- [ ] `https://www.iatsolutions.co/ai-solutions`
-- [ ] `https://www.iatsolutions.co/terms`
-- [ ] Save each result in `seo-data/`. Run **Test live URL** to check Google can access the page. You can request indexing for important pages, but avoid repeated requests.
+## 1. Search Console and Bing: do now
 
 ### Sitemaps
+- [ ] In Search Console → **Sitemaps**, resubmit `https://www.iatsolutions.co/sitemap.xml` (it now has real `lastmod` dates).
+- [ ] Remove the old `https://iatsolutions.co/sitemap_index.xml`, which ends in 404. Optional: remove the duplicate non-`www` `sitemap.xml`. Removing a sitemap doesn't remove pages from Google.
+- [ ] In **Bing Webmaster Tools**, add the site if it isn't there (you can import it from Search Console) and submit the same sitemap.
 
-- [ ] Keep `https://www.iatsolutions.co/sitemap.xml`.
-- [ ] Remove the old `https://iatsolutions.co/sitemap_index.xml`, which now ends in 404.
-- [ ] Optional: remove the duplicate `https://iatsolutions.co/sitemap.xml`. Its redirect can stay.
+### Request indexing
+In Search Console, paste each address into the search bar at the top, run **Test live URL**, then **Request indexing**. Do each once; repeated requests don't help.
+- [ ] The 7 pages that weren't indexed: `/services/crm-hrm-erp` (**priority**), `/services/mobile-app-development`, `/services/ai-ml-solutions`, `/services/cms-website-development`, `/contact`, `/ai-solutions`, `/terms`.
+- [ ] Pages with new titles (Batch 4): `/about`, `/services`, `/solutions`, `/web-ecommerce`.
+- [ ] Save a screenshot of each result in `seo-data/`. On the inspected pages, **User-declared canonical** should now be the page's own address.
 
-Removing a sitemap here doesn't remove any pages from Google.
+### Check the home-page addresses
+- [ ] Inspect `https://www.iatsolutions.co/`. Expected: indexed, with itself as both the user-declared and Google-selected canonical. If Google picked a different address, share a screenshot before changing anything.
+
+### Rich results and social previews
+- [ ] Run the home page and `/services/crm-hrm-erp` through **Google's Rich Results Test** (search.google.com/test/rich-results). Breadcrumbs should be valid on the service page; Organization data shows in the "detected items".
+- [ ] Optional: check a shared link preview in LinkedIn's Post Inspector or by pasting a link into WhatsApp. It should show that page's own title and the IAT Solutions image.
 
 ## 2. Check the `ogd` subdomain: do now
 
@@ -155,18 +137,16 @@ GreenGeeks menu names may differ slightly.
 
 ## 3. Google Business Profile: do now
 
-The **IAT Solutions** profile (category: **Software company**) appears to show the old Nungambakkam office. The recommended option is to update this profile, not create another one. See the options in section 7 of [SEO-BASELINE.md](SEO-BASELINE.md).
+The **IAT Solutions** profile (category **Software company**) is being updated from the old Nungambakkam office to Guindy, and Google has asked for re-verification. Update this profile; don't create a second one.
 
-- [ ] Choose a profile option before making changes.
-- [ ] Open the share link `https://share.google/CrXEj3lxLlEpomJZ6`. Check whether it opens the **IAT Solutions** profile or an **IAT Technologies** one. If it's the wrong profile, send the correct link.
-- [ ] Save screenshots of the **Contact, Location and Hours** tabs in `seo-data/`. Record the current address, phone and hours before editing.
-- [ ] If you choose option A, update the address in the existing profile to:
-  **RV Towers, 10, Grand Southern Trunk Road, Opp. HTC Global, Guindy Industrial Estate, Guindy, Chennai, Tamil Nadu 600032, India**
-- [ ] Check the map pin. Be ready for Google to ask you to verify the new address. Don't create a second profile if that happens.
-- [ ] Confirm the phone number, opening hours and website (`https://www.iatsolutions.co/`). Send us the exact phone and hours; they're still `TODO`.
-- [ ] Check the description that Google didn't approve. If you edit it, keep it short and factual, and follow Google's current rules.
-- [ ] If IAT Technologies has its own profile, use its own name, category and website. Check Google's current rules for separate businesses at the same address. Don't present one business as two.
-- [ ] Send a final screenshot when the changes are live. `LocalBusiness` schema waits until the profile and website details match.
+- [ ] Make sure the profile shows exactly what the website shows:
+  - **Address:** RV Towers, 10, Grand Southern Trunk Road, Opp. HTC Global, SIDCO Industrial Estate, Guindy, Chennai, Tamil Nadu 600032, India
+  - **Phone:** +91 89256 71055
+  - **Hours:** Mon–Sat 09:30–18:30, Sunday closed
+  - **Website:** `https://www.iatsolutions.co/` (the profile currently has `https://iatsolutions.co/`, which redirects; changing it is optional but cleaner)
+- [ ] Check the map pin, and complete Google's verification if asked. Don't create a second profile if that happens.
+- [ ] When the public listing shows the Guindy address, send the **Google Maps link** to the profile (not the `share.google` link, which opens the website). Then `LocalBusiness` schema can be switched on: the confirmed details are already in `src/lib/site.js`.
+- [ ] If IAT Technologies has its own profile, keep its own name, category and website. Don't present one business as two.
 
 ## 4. Update old Nungambakkam listings
 
@@ -185,45 +165,52 @@ Update existing listings instead of creating new ones. Save each listing's link 
 
 - [ ] Search Google and Bing for `"IAT Solutions" Nungambakkam`, `"IAT Solutions" Chetpet`, and your phone numbers.
 - [ ] Try `"IAT Technologies" Nungambakkam` too, but **check which company each listing is for before changing it**. Don't turn a parent company or training listing into an IAT Solutions one.
-- [ ] Update IAT Solutions listings to the exact Guindy address in section 3. Only use a phone number and hours after you've confirmed them.
+- [ ] Update IAT Solutions listings to the exact Guindy address in section 3. Use the confirmed phone (+91 89256 71055) and hours (Mon–Sat 09:30–18:30, Sunday closed).
 - [ ] Claim a listing before editing it. Report duplicates instead of creating more, and don't delete one until you've checked its reviews and links.
 - [ ] Check email signatures, documents and company profiles for the old address.
 - [ ] Search again after 2–4 weeks.
 
-The website was checked too: there are no Nungambakkam or Chetpet references in the code or the text of the 15 live pages. Its incorrect Guindy address still needs an approved update.
+The website was checked too: there are no Nungambakkam or Chetpet references in the code or the text of the 15 live pages. The correct Guindy address, phone and hours have been on `/contact` since 3 December 2026.
 
 ## 5. Before each release
 
-- [x] Next.js 16 security upgrade published (PR #1, 2 Dec 2026).
-- [ ] Batch approved, committed on `main` (one commit per batch), and the local pre-push checks in CLAUDE.md passed. **Every push to `main` goes live immediately; previews aren't used.** Note the current live Vercel deployment in case you need to roll back.
-- [ ] Check that `.gitignore` is correct and Git isn't tracking `seo-data/`, `node_modules`, `.next`, `.vercel` or any `.env` files except `.env.example`.
-- [ ] Check that the lock file is committed, and that `npm ci`, `npm run build`, `npm run lint` and `npx tsc --noEmit -p jsconfig.json` pass on Node 24.
-- [ ] Set any environment variables that control indexing in Vercel Production **before** deploying code that uses them. There are none today.
-- [ ] Previews (if any are created) must stay protected: Vercel Deployment Protection on, and after SEO-PLAN Batch 2E they also send `X-Robots-Tag: noindex`. Production must **never** be noindexed: after each push, `curl` the live `robots.txt` and headers.
-- [ ] Compare pages with the baseline. Every URL, status code, redirect, canonical, robots setting, title or content change must be approved.
-- [x] **`/solutions`** (8 projects) and the **NeoPulse/Lom client logos** are live (2 Dec 2026).
-- [ ] In Vercel → Domains, check that both domains are added, `www` is the main one, and both have valid SSL certificates.
-- [ ] Compare the website's DNS records with what Vercel currently asks for. **Don't change MX or other email records, or the Google verification record.**
+- [ ] Change approved; committed on `main` (one commit per batch, files staged by name). **Every push to `main` goes live immediately; previews aren't used.** Note the current live Vercel deployment in case you need to roll back.
+- [ ] `npm run build`, `npm run lint` (0 errors and warnings) and `npx tsc --noEmit -p jsconfig.json` pass on Node 24.
+- [ ] Local production build (`npm run build && npm start`) checked: every page 200 with its approved title, description, canonical and one H1; no `noindex`; no console errors; no sideways scroll at 320, 375, 768, 1024 and 1440 px.
+- [ ] Git isn't tracking `seo-data/`, `node_modules`, `.next`, `.vercel` or any `.env` files.
+- [ ] Any new page is in `src/lib/routes.js` (so it's in the sitemap), uses `buildMetadata()`, and is linked from the navbar, footer or a related page (see README → Adding a page).
+- [ ] Any removed or renamed URL has a permanent redirect in `next.config.mjs` and a row in [REDIRECTS.md](REDIRECTS.md).
+- [ ] When you change what a page says, update its `lastModified` date in `src/lib/routes.js`.
+- [ ] No environment variables are needed. If one is ever added that affects indexing, set it in Vercel Production **before** deploying the code that reads it.
+- [ ] Vercel → Domains: both `iatsolutions.co` and `www.iatsolutions.co` are added, `www` is primary, both have valid SSL. Don't change MX, email or the `google-site-verification` DNS records at GreenGeeks.
 
 ## 6. Right after each release
 
-- [ ] Open all 15 pages. Check that they return 200, with the approved title, description and canonical. (Before the SEO changes, 13 pages are expected to have no canonical.)
-- [ ] Check that public pages have no `noindex` in the HTML or `X-Robots-Tag` header. `robots.txt` should allow crawling, and the sitemap should list the approved pages.
-- [ ] Check the HTTP, HTTPS, `www` and non-`www` versions. `http://iatsolutions.co/` currently takes two redirects. Don't weaken HTTPS to shorten this.
-- [ ] Check that unknown pages return 404. Any approved new redirect should reach its final page in one step, starting from the original old address.
-- [ ] Check the live `/solutions` page and client logos, if they were in the release.
-- [ ] **Owner only:** send a real test through the live contact form. Check the success message, and that it reaches `contact@iatsolutions.co`.
-- [ ] If schema or sharing tags changed, test them with Google's Rich Results Test, the Schema.org validator and social preview tools.
-- [ ] Check analytics, conversions and consent if they've been added. No analytics is installed today.
-- [ ] If there's a serious problem, roll back in Vercel. **After the Next.js upgrade, remember that rolling back to version 14 brings back its security issues.**
+Run these in Terminal (expected results in brackets):
 
-## 7. Search engines and monitoring
+```bash
+curl -s https://www.iatsolutions.co/robots.txt                         # [Allow: / and the sitemap line]
+curl -sI https://www.iatsolutions.co/ | grep -i x-robots-tag            # [prints nothing]
+curl -s https://www.iatsolutions.co/ | grep -o '<meta name="robots"[^>]*>'   # [index, follow]
+curl -sIL https://iatsolutions.co/ | grep -i "^HTTP\|^location"          # [308 -> https://www.iatsolutions.co/ -> 200]
+curl -s -o /dev/null -w "%{http_code}\n" https://www.iatsolutions.co/nope-xyz   # [404]
+```
 
-- [ ] If page URLs or sitemap details changed, resubmit `https://www.iatsolutions.co/sitemap.xml` in Search Console and Bing Webmaster Tools.
-- [ ] Inspect important changed pages, and request indexing if needed.
-- [ ] If URLs changed, keep their redirects permanently (at least a year).
-- [ ] **Week 1:** check Search Console for new 404s, `noindex`, canonical or crawling problems. Check the 7 non-indexed pages.
-- [ ] **Weeks 2–4:** compare protected pages with the baseline, especially `/solutions` and the services pages. Use matching date ranges, and don't compare the 126-day export with a full six months. Look into any big drops.
-- [ ] **Week 6:** review indexing, search performance and business listings again.
-- [ ] Check Core Web Vitals once there's enough data. Right now there isn't enough for mobile or desktop, so this is neither a pass nor a fail.
-- [ ] Check that the Business Profile and website details still match.
+- [ ] Open the pages you changed and the protected pages (home, `/services`, `/services/crm-hrm-erp`, `/services/custom-web-applications`): they load, look right, and show the approved title.
+- [ ] Any new redirect ends on a 200 page (`curl -sIL <old URL>`).
+- [ ] **Owner:** send one real message through the live contact form and check it reaches `contact@iatsolutions.co`.
+- [ ] If schema or sharing tags changed: Rich Results Test and a social preview check.
+- [ ] If something is wrong: Vercel → Deployments → previous **Ready** deployment → **⋯** → **Instant Rollback**. (Don't roll back past the Next.js 16 upgrade; older versions have security issues.)
+
+### Two weeks after this release: enforce the security policy
+- [ ] Open a few pages in Chrome → right-click → **Inspect** → **Console**. If there are no "Report Only" Content Security Policy messages, ask for the one-line change that renames the header in `next.config.mjs` from `Content-Security-Policy-Report-Only` to `Content-Security-Policy`, test it locally, and push.
+
+## 7. Monitoring
+
+- [ ] **Week 1:** Search Console → **Pages**: new 404s, "Excluded by noindex" (should be none), "Duplicate without user-selected canonical" (should fall), "Page with redirect" (expected for the old URLs in REDIRECTS.md). Check the 7 previously non-indexed pages.
+- [ ] **Weeks 2–4:** Search Console → **Performance**: compare clicks, impressions and average position for the protected pages with the same-length period before 3 December (see SEO-BASELINE). Pages with new titles (Batch 4) may fluctuate for a few weeks; if one drops sharply and stays down, its old title can be restored on its own.
+- [ ] **Week 6:** review indexing and queries again; decide whether CRM, HRMS and ERP need their own pages (SEO-PLAN Batch 4).
+- [ ] **Core Web Vitals:** check once Search Console has enough data (none yet for mobile or desktop).
+- [ ] **Vercel → Usage → Image Optimization:** check after a week that it's well within your plan.
+- [ ] **Business Profile:** after verification, confirm name, address, phone, hours and website still match the site, then switch on `LocalBusiness` schema.
+- [ ] Keep every redirect in REDIRECTS.md permanently (at least a year).

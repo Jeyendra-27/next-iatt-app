@@ -1,0 +1,1777 @@
+{
+ "captured_at": "2026-12-03T16:03:33.031982Z",
+ "source": "https://www.iatsolutions.co",
+ "pages": [
+  {
+   "path": "/",
+   "status": 200,
+   "title": [
+    "Custom Software & AI Development Company in Chennai | IAT Solutions"
+   ],
+   "description": [
+    "IAT Solutions builds custom software, web and mobile apps, CRM and ERP systems, and AI solutions for businesses in Chennai and worldwide."
+   ],
+   "canonical": [
+    "https://www.iatsolutions.co"
+   ],
+   "robots": [
+    "index, follow"
+   ],
+   "x_robots": [],
+   "viewport": [
+    "width=device-width, initial-scale=1"
+   ],
+   "lang": [
+    "en"
+   ],
+   "h1": [
+    "Software built to your exact blueprint."
+   ],
+   "heading_skips": [],
+   "headings": 14,
+   "og": {
+    "og:title": [
+     "Custom Software & AI Development Company in Chennai | IAT Solutions"
+    ],
+    "og:description": [
+     "IAT Solutions builds custom software, web and mobile apps, CRM and ERP systems, and AI solutions for businesses in Chennai and worldwide."
+    ],
+    "og:url": [
+     "https://www.iatsolutions.co"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "og:site_name": [
+     "IAT Solutions"
+    ],
+    "og:locale": [
+     "en_IN"
+    ],
+    "og:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ],
+    "og:image:alt": [
+     "IAT Solutions — Custom Software & AI Development in Chennai"
+    ]
+   },
+   "twitter": {
+    "twitter:card": [
+     "summary_large_image"
+    ],
+    "twitter:title": [
+     "Custom Software & AI Development Company in Chennai | IAT Solutions"
+    ],
+    "twitter:description": [
+     "IAT Solutions builds custom software, web and mobile apps, CRM and ERP systems, and AI solutions for businesses in Chennai and worldwide."
+    ],
+    "twitter:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ]
+   },
+   "jsonld_blocks": 1,
+   "jsonld_types": [
+    "Organization",
+    "WebSite",
+    "WebPage"
+   ],
+   "in_sitemap": true,
+   "lastmod": "2026-12-03",
+   "images": 42,
+   "images_no_alt": [],
+   "internal_links": [
+    "/",
+    "/about",
+    "/ai-solutions",
+    "/contact",
+    "/privacy",
+    "/services",
+    "/services/ai-ml-solutions",
+    "/services/cms-website-development",
+    "/services/crm-hrm-erp",
+    "/services/custom-web-applications",
+    "/services/mobile-app-development",
+    "/services/software-testing-qa",
+    "/solutions",
+    "/terms",
+    "/web-ecommerce"
+   ],
+   "security_headers": {
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+    "x-frame-options": "SAMEORIGIN",
+    "strict-transport-security": "max-age=63072000",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
+   },
+   "was": {
+    "title": [
+     "Custom Software & AI Development Company in Chennai | IAT Solutions"
+    ],
+    "description": [
+     "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools."
+    ],
+    "canonical": [],
+    "robots_meta": [],
+    "h1": [
+     "Software built to your exact blueprint."
+    ],
+    "jsonld_count": 0
+   }
+  },
+  {
+   "path": "/about",
+   "status": 200,
+   "title": [
+    "About IAT Solutions | Software Development Company in Chennai"
+   ],
+   "description": [
+    "Meet IAT Solutions, a software company in Guindy, Chennai, building custom web, mobile, CRM/ERP and AI software for businesses in India and worldwide."
+   ],
+   "canonical": [
+    "https://www.iatsolutions.co/about"
+   ],
+   "robots": [
+    "index, follow"
+   ],
+   "x_robots": [],
+   "viewport": [
+    "width=device-width, initial-scale=1"
+   ],
+   "lang": [
+    "en"
+   ],
+   "h1": [
+    "We turn business problems into software."
+   ],
+   "heading_skips": [],
+   "headings": 10,
+   "og": {
+    "og:title": [
+     "About IAT Solutions | Software Development Company in Chennai"
+    ],
+    "og:description": [
+     "Meet IAT Solutions, a software company in Guindy, Chennai, building custom web, mobile, CRM/ERP and AI software for businesses in India and worldwide."
+    ],
+    "og:url": [
+     "https://www.iatsolutions.co/about"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "og:site_name": [
+     "IAT Solutions"
+    ],
+    "og:locale": [
+     "en_IN"
+    ],
+    "og:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ],
+    "og:image:alt": [
+     "IAT Solutions — Custom Software & AI Development in Chennai"
+    ]
+   },
+   "twitter": {
+    "twitter:card": [
+     "summary_large_image"
+    ],
+    "twitter:title": [
+     "About IAT Solutions | Software Development Company in Chennai"
+    ],
+    "twitter:description": [
+     "Meet IAT Solutions, a software company in Guindy, Chennai, building custom web, mobile, CRM/ERP and AI software for businesses in India and worldwide."
+    ],
+    "twitter:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ]
+   },
+   "jsonld_blocks": 1,
+   "jsonld_types": [
+    "Organization",
+    "WebSite",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "in_sitemap": true,
+   "lastmod": "2026-12-03",
+   "images": 3,
+   "images_no_alt": [],
+   "internal_links": [
+    "/",
+    "/about",
+    "/ai-solutions",
+    "/contact",
+    "/privacy",
+    "/services",
+    "/services/ai-ml-solutions",
+    "/services/cms-website-development",
+    "/services/crm-hrm-erp",
+    "/services/custom-web-applications",
+    "/services/mobile-app-development",
+    "/services/software-testing-qa",
+    "/solutions",
+    "/terms",
+    "/web-ecommerce"
+   ],
+   "security_headers": {
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+    "x-frame-options": "SAMEORIGIN",
+    "strict-transport-security": "max-age=63072000",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
+   },
+   "was": {
+    "title": [
+     "About — IAT Solutions"
+    ],
+    "description": [
+     "Meet IAT Solutions, a Chennai-based software team building custom web, mobile, and AI applications for companies ready to move beyond off-the-shelf tools."
+    ],
+    "canonical": [],
+    "robots_meta": [],
+    "h1": [
+     "We turn business problems into software."
+    ],
+    "jsonld_count": 0
+   }
+  },
+  {
+   "path": "/services",
+   "status": 200,
+   "title": [
+    "Software Development Services in Chennai | IAT Solutions"
+   ],
+   "description": [
+    "Custom software development services: CRM, HRMS and ERP, web and mobile apps, AI/ML, CMS websites and software testing, for businesses in India and worldwide."
+   ],
+   "canonical": [
+    "https://www.iatsolutions.co/services"
+   ],
+   "robots": [
+    "index, follow"
+   ],
+   "x_robots": [],
+   "viewport": [
+    "width=device-width, initial-scale=1"
+   ],
+   "lang": [
+    "en"
+   ],
+   "h1": [
+    "Software Development Services"
+   ],
+   "heading_skips": [],
+   "headings": 7,
+   "og": {
+    "og:title": [
+     "Software Development Services in Chennai | IAT Solutions"
+    ],
+    "og:description": [
+     "Custom software development services: CRM, HRMS and ERP, web and mobile apps, AI/ML, CMS websites and software testing, for businesses in India and worldwide."
+    ],
+    "og:url": [
+     "https://www.iatsolutions.co/services"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "og:site_name": [
+     "IAT Solutions"
+    ],
+    "og:locale": [
+     "en_IN"
+    ],
+    "og:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ],
+    "og:image:alt": [
+     "IAT Solutions — Custom Software & AI Development in Chennai"
+    ]
+   },
+   "twitter": {
+    "twitter:card": [
+     "summary_large_image"
+    ],
+    "twitter:title": [
+     "Software Development Services in Chennai | IAT Solutions"
+    ],
+    "twitter:description": [
+     "Custom software development services: CRM, HRMS and ERP, web and mobile apps, AI/ML, CMS websites and software testing, for businesses in India and worldwide."
+    ],
+    "twitter:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ]
+   },
+   "jsonld_blocks": 1,
+   "jsonld_types": [
+    "Organization",
+    "WebSite",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "in_sitemap": true,
+   "lastmod": "2026-12-03",
+   "images": 2,
+   "images_no_alt": [],
+   "internal_links": [
+    "/",
+    "/about",
+    "/ai-solutions",
+    "/contact",
+    "/services",
+    "/services/ai-ml-solutions",
+    "/services/cms-website-development",
+    "/services/crm-hrm-erp",
+    "/services/custom-web-applications",
+    "/services/mobile-app-development",
+    "/services/software-testing-qa",
+    "/solutions",
+    "/web-ecommerce"
+   ],
+   "security_headers": {
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+    "x-frame-options": "SAMEORIGIN",
+    "strict-transport-security": "max-age=63072000",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
+   },
+   "was": {
+    "title": [
+     "Services — IAT Solutions"
+    ],
+    "description": [
+     "Custom software development services from IAT Solutions: web applications, mobile apps, AI solutions, and e-commerce builds tailored to your business."
+    ],
+    "canonical": [],
+    "robots_meta": [],
+    "h1": [
+     "Our Services"
+    ],
+    "jsonld_count": 0
+   }
+  },
+  {
+   "path": "/contact",
+   "status": 200,
+   "title": [
+    "Contact IAT Solutions | Software Company in Guindy, Chennai"
+   ],
+   "description": [
+    "Talk to IAT Solutions about custom software, mobile apps, CRM/ERP or AI. Visit our Guindy, Chennai office (Mon–Sat, 9:30–18:30) or work with us remotely."
+   ],
+   "canonical": [
+    "https://www.iatsolutions.co/contact"
+   ],
+   "robots": [
+    "index, follow"
+   ],
+   "x_robots": [],
+   "viewport": [
+    "width=device-width, initial-scale=1"
+   ],
+   "lang": [
+    "en"
+   ],
+   "h1": [
+    "Let's build something together."
+   ],
+   "heading_skips": [],
+   "headings": 3,
+   "og": {
+    "og:title": [
+     "Contact IAT Solutions | Software Company in Guindy, Chennai"
+    ],
+    "og:description": [
+     "Talk to IAT Solutions about custom software, mobile apps, CRM/ERP or AI. Visit our Guindy, Chennai office (Mon–Sat, 9:30–18:30) or work with us remotely."
+    ],
+    "og:url": [
+     "https://www.iatsolutions.co/contact"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "og:site_name": [
+     "IAT Solutions"
+    ],
+    "og:locale": [
+     "en_IN"
+    ],
+    "og:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ],
+    "og:image:alt": [
+     "IAT Solutions — Custom Software & AI Development in Chennai"
+    ]
+   },
+   "twitter": {
+    "twitter:card": [
+     "summary_large_image"
+    ],
+    "twitter:title": [
+     "Contact IAT Solutions | Software Company in Guindy, Chennai"
+    ],
+    "twitter:description": [
+     "Talk to IAT Solutions about custom software, mobile apps, CRM/ERP or AI. Visit our Guindy, Chennai office (Mon–Sat, 9:30–18:30) or work with us remotely."
+    ],
+    "twitter:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ]
+   },
+   "jsonld_blocks": 1,
+   "jsonld_types": [
+    "Organization",
+    "WebSite",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "in_sitemap": true,
+   "lastmod": "2026-12-02",
+   "images": 3,
+   "images_no_alt": [],
+   "internal_links": [
+    "/",
+    "/about",
+    "/ai-solutions",
+    "/contact",
+    "/privacy",
+    "/services",
+    "/services/ai-ml-solutions",
+    "/services/cms-website-development",
+    "/services/crm-hrm-erp",
+    "/services/custom-web-applications",
+    "/services/mobile-app-development",
+    "/services/software-testing-qa",
+    "/solutions",
+    "/terms",
+    "/web-ecommerce"
+   ],
+   "security_headers": {
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+    "x-frame-options": "SAMEORIGIN",
+    "strict-transport-security": "max-age=63072000",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
+   },
+   "was": {
+    "title": [
+     "Contact — IAT Solutions"
+    ],
+    "description": [
+     "Get in touch with IAT Solutions to discuss your custom software, mobile app, or AI project. Based in Chennai, working with clients everywhere."
+    ],
+    "canonical": [],
+    "robots_meta": [],
+    "h1": [
+     "Let's build something together."
+    ],
+    "jsonld_count": 0
+   }
+  },
+  {
+   "path": "/solutions",
+   "status": 200,
+   "title": [
+    "Custom Software Projects: CRM, HRMS & POS | IAT Solutions"
+   ],
+   "description": [
+    "Custom software IAT Solutions has built: CRM, HRMS, POS, inventory, bulk email, safety tracking and tutor management systems for logistics, retail and more."
+   ],
+   "canonical": [
+    "https://www.iatsolutions.co/solutions"
+   ],
+   "robots": [
+    "index, follow"
+   ],
+   "x_robots": [],
+   "viewport": [
+    "width=device-width, initial-scale=1"
+   ],
+   "lang": [
+    "en"
+   ],
+   "h1": [
+    "Our Work: Custom Software We've Built"
+   ],
+   "heading_skips": [],
+   "headings": 9,
+   "og": {
+    "og:title": [
+     "Custom Software Projects: CRM, HRMS & POS | IAT Solutions"
+    ],
+    "og:description": [
+     "Custom software IAT Solutions has built: CRM, HRMS, POS, inventory, bulk email, safety tracking and tutor management systems for logistics, retail and more."
+    ],
+    "og:url": [
+     "https://www.iatsolutions.co/solutions"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "og:site_name": [
+     "IAT Solutions"
+    ],
+    "og:locale": [
+     "en_IN"
+    ],
+    "og:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ],
+    "og:image:alt": [
+     "IAT Solutions — Custom Software & AI Development in Chennai"
+    ]
+   },
+   "twitter": {
+    "twitter:card": [
+     "summary_large_image"
+    ],
+    "twitter:title": [
+     "Custom Software Projects: CRM, HRMS & POS | IAT Solutions"
+    ],
+    "twitter:description": [
+     "Custom software IAT Solutions has built: CRM, HRMS, POS, inventory, bulk email, safety tracking and tutor management systems for logistics, retail and more."
+    ],
+    "twitter:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ]
+   },
+   "jsonld_blocks": 1,
+   "jsonld_types": [
+    "Organization",
+    "WebSite",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "in_sitemap": true,
+   "lastmod": "2026-12-03",
+   "images": 10,
+   "images_no_alt": [],
+   "internal_links": [
+    "/",
+    "/about",
+    "/ai-solutions",
+    "/contact",
+    "/services",
+    "/services/ai-ml-solutions",
+    "/services/cms-website-development",
+    "/services/crm-hrm-erp",
+    "/services/custom-web-applications",
+    "/services/mobile-app-development",
+    "/services/software-testing-qa",
+    "/solutions",
+    "/web-ecommerce"
+   ],
+   "security_headers": {
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+    "x-frame-options": "SAMEORIGIN",
+    "strict-transport-security": "max-age=63072000",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
+   },
+   "was": {
+    "title": [
+     "Custom Solutions — IAT Solutions"
+    ],
+    "description": [
+     "Explore IAT Solutions' custom works: CRM, HRMS, POS apps, inventory and safety systems, and more custom software built for logistics, healthcare, retail, and beyond."
+    ],
+    "canonical": [],
+    "robots_meta": [],
+    "h1": [
+     "Our Work"
+    ],
+    "jsonld_count": 0
+   }
+  },
+  {
+   "path": "/ai-solutions",
+   "status": 200,
+   "title": [
+    "AI Projects: Medical Coding, Radiology & OCR | IAT Solutions"
+   ],
+   "description": [
+    "AI software IAT Solutions has built: LabFlow AI for lab reports, medical coding automation and a radiology app, using OCR, NLP and computer vision."
+   ],
+   "canonical": [
+    "https://www.iatsolutions.co/ai-solutions"
+   ],
+   "robots": [
+    "index, follow"
+   ],
+   "x_robots": [],
+   "viewport": [
+    "width=device-width, initial-scale=1"
+   ],
+   "lang": [
+    "en"
+   ],
+   "h1": [
+    "AI Solutions We've Built"
+   ],
+   "heading_skips": [],
+   "headings": 4,
+   "og": {
+    "og:title": [
+     "AI Projects: Medical Coding, Radiology & OCR | IAT Solutions"
+    ],
+    "og:description": [
+     "AI software IAT Solutions has built: LabFlow AI for lab reports, medical coding automation and a radiology app, using OCR, NLP and computer vision."
+    ],
+    "og:url": [
+     "https://www.iatsolutions.co/ai-solutions"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "og:site_name": [
+     "IAT Solutions"
+    ],
+    "og:locale": [
+     "en_IN"
+    ],
+    "og:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ],
+    "og:image:alt": [
+     "IAT Solutions — Custom Software & AI Development in Chennai"
+    ]
+   },
+   "twitter": {
+    "twitter:card": [
+     "summary_large_image"
+    ],
+    "twitter:title": [
+     "AI Projects: Medical Coding, Radiology & OCR | IAT Solutions"
+    ],
+    "twitter:description": [
+     "AI software IAT Solutions has built: LabFlow AI for lab reports, medical coding automation and a radiology app, using OCR, NLP and computer vision."
+    ],
+    "twitter:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ]
+   },
+   "jsonld_blocks": 1,
+   "jsonld_types": [
+    "Organization",
+    "WebSite",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "in_sitemap": true,
+   "lastmod": "2026-12-03",
+   "images": 2,
+   "images_no_alt": [],
+   "internal_links": [
+    "/",
+    "/about",
+    "/ai-solutions",
+    "/contact",
+    "/services",
+    "/services/ai-ml-solutions",
+    "/services/cms-website-development",
+    "/services/crm-hrm-erp",
+    "/services/custom-web-applications",
+    "/services/mobile-app-development",
+    "/services/software-testing-qa",
+    "/solutions",
+    "/web-ecommerce"
+   ],
+   "security_headers": {
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+    "x-frame-options": "SAMEORIGIN",
+    "strict-transport-security": "max-age=63072000",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
+   },
+   "was": {
+    "title": [
+     "AI Solutions — IAT Solutions"
+    ],
+    "description": [
+     "Explore IAT Solutions' AI: OCR, NLP, computer vision, and more AI solutions built for logistics, healthcare, retail, and beyond."
+    ],
+    "canonical": [],
+    "robots_meta": [],
+    "h1": [
+     "AI Solutions"
+    ],
+    "jsonld_count": 0
+   }
+  },
+  {
+   "path": "/web-ecommerce",
+   "status": 200,
+   "title": [
+    "Website & E-commerce Projects | IAT Solutions"
+   ],
+   "description": [
+    "Business websites and online stores built by IAT Solutions: fast, mobile-friendly sites and checkout flows that help businesses sell online."
+   ],
+   "canonical": [
+    "https://www.iatsolutions.co/web-ecommerce"
+   ],
+   "robots": [
+    "index, follow"
+   ],
+   "x_robots": [],
+   "viewport": [
+    "width=device-width, initial-scale=1"
+   ],
+   "lang": [
+    "en"
+   ],
+   "h1": [
+    "Sites that look the part — and sell."
+   ],
+   "heading_skips": [],
+   "headings": 1,
+   "og": {
+    "og:title": [
+     "Website & E-commerce Projects | IAT Solutions"
+    ],
+    "og:description": [
+     "Business websites and online stores built by IAT Solutions: fast, mobile-friendly sites and checkout flows that help businesses sell online."
+    ],
+    "og:url": [
+     "https://www.iatsolutions.co/web-ecommerce"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "og:site_name": [
+     "IAT Solutions"
+    ],
+    "og:locale": [
+     "en_IN"
+    ],
+    "og:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ],
+    "og:image:alt": [
+     "IAT Solutions — Custom Software & AI Development in Chennai"
+    ]
+   },
+   "twitter": {
+    "twitter:card": [
+     "summary_large_image"
+    ],
+    "twitter:title": [
+     "Website & E-commerce Projects | IAT Solutions"
+    ],
+    "twitter:description": [
+     "Business websites and online stores built by IAT Solutions: fast, mobile-friendly sites and checkout flows that help businesses sell online."
+    ],
+    "twitter:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ]
+   },
+   "jsonld_blocks": 1,
+   "jsonld_types": [
+    "Organization",
+    "WebSite",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "in_sitemap": true,
+   "lastmod": "2026-12-03",
+   "images": 14,
+   "images_no_alt": [],
+   "internal_links": [
+    "/",
+    "/about",
+    "/ai-solutions",
+    "/contact",
+    "/services",
+    "/services/ai-ml-solutions",
+    "/services/cms-website-development",
+    "/services/crm-hrm-erp",
+    "/services/custom-web-applications",
+    "/services/mobile-app-development",
+    "/services/software-testing-qa",
+    "/solutions",
+    "/web-ecommerce"
+   ],
+   "security_headers": {
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+    "x-frame-options": "SAMEORIGIN",
+    "strict-transport-security": "max-age=63072000",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
+   },
+   "was": {
+    "title": [
+     "Web & E-commerce — IAT Solutions"
+    ],
+    "description": [
+     "Web and e-commerce development from IAT Solutions: fast, scalable online stores, checkout flows, and business websites built to convert."
+    ],
+    "canonical": [],
+    "robots_meta": [],
+    "h1": [
+     "Sites that look the part — and sell."
+    ],
+    "jsonld_count": 0
+   }
+  },
+  {
+   "path": "/services/crm-hrm-erp",
+   "status": 200,
+   "title": [
+    "Custom CRM, HRMS & ERP Development in Chennai | IAT Solutions"
+   ],
+   "description": [
+    "Custom CRM, HRMS and ERP software built around your workflows: sales pipelines, payroll, inventory and finance in one system. Chennai-based, working worldwide."
+   ],
+   "canonical": [
+    "https://www.iatsolutions.co/services/crm-hrm-erp"
+   ],
+   "robots": [
+    "index, follow"
+   ],
+   "x_robots": [],
+   "viewport": [
+    "width=device-width, initial-scale=1"
+   ],
+   "lang": [
+    "en"
+   ],
+   "h1": [
+    "Custom CRM, HRMS & ERP Development"
+   ],
+   "heading_skips": [],
+   "headings": 11,
+   "og": {
+    "og:title": [
+     "Custom CRM, HRMS & ERP Development in Chennai | IAT Solutions"
+    ],
+    "og:description": [
+     "Custom CRM, HRMS and ERP software built around your workflows: sales pipelines, payroll, inventory and finance in one system. Chennai-based, working worldwide."
+    ],
+    "og:url": [
+     "https://www.iatsolutions.co/services/crm-hrm-erp"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "og:site_name": [
+     "IAT Solutions"
+    ],
+    "og:locale": [
+     "en_IN"
+    ],
+    "og:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ],
+    "og:image:alt": [
+     "IAT Solutions — Custom Software & AI Development in Chennai"
+    ]
+   },
+   "twitter": {
+    "twitter:card": [
+     "summary_large_image"
+    ],
+    "twitter:title": [
+     "Custom CRM, HRMS & ERP Development in Chennai | IAT Solutions"
+    ],
+    "twitter:description": [
+     "Custom CRM, HRMS and ERP software built around your workflows: sales pipelines, payroll, inventory and finance in one system. Chennai-based, working worldwide."
+    ],
+    "twitter:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ]
+   },
+   "jsonld_blocks": 1,
+   "jsonld_types": [
+    "Organization",
+    "WebSite",
+    "WebPage",
+    "BreadcrumbList",
+    "Service"
+   ],
+   "in_sitemap": true,
+   "lastmod": "2026-12-03",
+   "images": 3,
+   "images_no_alt": [],
+   "internal_links": [
+    "/",
+    "/about",
+    "/ai-solutions",
+    "/contact",
+    "/privacy",
+    "/services",
+    "/services/ai-ml-solutions",
+    "/services/cms-website-development",
+    "/services/crm-hrm-erp",
+    "/services/custom-web-applications",
+    "/services/mobile-app-development",
+    "/services/software-testing-qa",
+    "/solutions",
+    "/terms",
+    "/web-ecommerce"
+   ],
+   "security_headers": {
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+    "x-frame-options": "SAMEORIGIN",
+    "strict-transport-security": "max-age=63072000",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
+   },
+   "was": {
+    "title": [
+     "Custom CRM, HRMS & ERP Development in Chennai | IAT Solutions"
+    ],
+    "description": [
+     "Custom CRM, HRMS, and ERP development in Chennai. IAT Solutions builds business systems around your workflows — sales pipelines, payroll, inventory, and finance in one platform."
+    ],
+    "canonical": [],
+    "robots_meta": [],
+    "h1": [
+     "Custom CRM, HRMS & ERP Development"
+    ],
+    "jsonld_count": 0
+   }
+  },
+  {
+   "path": "/services/mobile-app-development",
+   "status": 200,
+   "title": [
+    "Mobile App Development Company in Chennai | IAT Solutions"
+   ],
+   "description": [
+    "Mobile app development in Chennai: iOS, Android and cross-platform apps (Flutter, React Native), designed, built and launched end to end, for clients worldwide."
+   ],
+   "canonical": [
+    "https://www.iatsolutions.co/services/mobile-app-development"
+   ],
+   "robots": [
+    "index, follow"
+   ],
+   "x_robots": [],
+   "viewport": [
+    "width=device-width, initial-scale=1"
+   ],
+   "lang": [
+    "en"
+   ],
+   "h1": [
+    "Custom Mobile App Development"
+   ],
+   "heading_skips": [],
+   "headings": 11,
+   "og": {
+    "og:title": [
+     "Mobile App Development Company in Chennai | IAT Solutions"
+    ],
+    "og:description": [
+     "Mobile app development in Chennai: iOS, Android and cross-platform apps (Flutter, React Native), designed, built and launched end to end, for clients worldwide."
+    ],
+    "og:url": [
+     "https://www.iatsolutions.co/services/mobile-app-development"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "og:site_name": [
+     "IAT Solutions"
+    ],
+    "og:locale": [
+     "en_IN"
+    ],
+    "og:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ],
+    "og:image:alt": [
+     "IAT Solutions — Custom Software & AI Development in Chennai"
+    ]
+   },
+   "twitter": {
+    "twitter:card": [
+     "summary_large_image"
+    ],
+    "twitter:title": [
+     "Mobile App Development Company in Chennai | IAT Solutions"
+    ],
+    "twitter:description": [
+     "Mobile app development in Chennai: iOS, Android and cross-platform apps (Flutter, React Native), designed, built and launched end to end, for clients worldwide."
+    ],
+    "twitter:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ]
+   },
+   "jsonld_blocks": 1,
+   "jsonld_types": [
+    "Organization",
+    "WebSite",
+    "WebPage",
+    "BreadcrumbList",
+    "Service"
+   ],
+   "in_sitemap": true,
+   "lastmod": "2026-12-03",
+   "images": 5,
+   "images_no_alt": [],
+   "internal_links": [
+    "/",
+    "/about",
+    "/ai-solutions",
+    "/contact",
+    "/privacy",
+    "/services",
+    "/services/ai-ml-solutions",
+    "/services/cms-website-development",
+    "/services/crm-hrm-erp",
+    "/services/custom-web-applications",
+    "/services/mobile-app-development",
+    "/services/software-testing-qa",
+    "/solutions",
+    "/terms",
+    "/web-ecommerce"
+   ],
+   "security_headers": {
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+    "x-frame-options": "SAMEORIGIN",
+    "strict-transport-security": "max-age=63072000",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
+   },
+   "was": {
+    "title": [
+     "Mobile App Development Company in Chennai | IAT Solutions"
+    ],
+    "description": [
+     "Mobile app development company in Chennai. IAT Solutions builds iOS, Android, and cross-platform apps (Flutter, React Native) — designed, developed, and deployed end to end."
+    ],
+    "canonical": [],
+    "robots_meta": [],
+    "h1": [
+     "Custom Mobile App Development"
+    ],
+    "jsonld_count": 0
+   }
+  },
+  {
+   "path": "/services/custom-web-applications",
+   "status": 200,
+   "title": [
+    "Custom Web Application Development in Chennai | IAT Solutions"
+   ],
+   "description": [
+    "Custom web application development in Chennai: dashboards, portals and internal tools built around your workflows with React and Node.js, for clients worldwide."
+   ],
+   "canonical": [
+    "https://www.iatsolutions.co/services/custom-web-applications"
+   ],
+   "robots": [
+    "index, follow"
+   ],
+   "x_robots": [],
+   "viewport": [
+    "width=device-width, initial-scale=1"
+   ],
+   "lang": [
+    "en"
+   ],
+   "h1": [
+    "Custom Web Application Development"
+   ],
+   "heading_skips": [],
+   "headings": 11,
+   "og": {
+    "og:title": [
+     "Custom Web Application Development in Chennai | IAT Solutions"
+    ],
+    "og:description": [
+     "Custom web application development in Chennai: dashboards, portals and internal tools built around your workflows with React and Node.js, for clients worldwide."
+    ],
+    "og:url": [
+     "https://www.iatsolutions.co/services/custom-web-applications"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "og:site_name": [
+     "IAT Solutions"
+    ],
+    "og:locale": [
+     "en_IN"
+    ],
+    "og:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ],
+    "og:image:alt": [
+     "IAT Solutions — Custom Software & AI Development in Chennai"
+    ]
+   },
+   "twitter": {
+    "twitter:card": [
+     "summary_large_image"
+    ],
+    "twitter:title": [
+     "Custom Web Application Development in Chennai | IAT Solutions"
+    ],
+    "twitter:description": [
+     "Custom web application development in Chennai: dashboards, portals and internal tools built around your workflows with React and Node.js, for clients worldwide."
+    ],
+    "twitter:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ]
+   },
+   "jsonld_blocks": 1,
+   "jsonld_types": [
+    "Organization",
+    "WebSite",
+    "WebPage",
+    "BreadcrumbList",
+    "Service"
+   ],
+   "in_sitemap": true,
+   "lastmod": "2026-12-03",
+   "images": 3,
+   "images_no_alt": [],
+   "internal_links": [
+    "/",
+    "/about",
+    "/ai-solutions",
+    "/contact",
+    "/privacy",
+    "/services",
+    "/services/ai-ml-solutions",
+    "/services/cms-website-development",
+    "/services/crm-hrm-erp",
+    "/services/custom-web-applications",
+    "/services/mobile-app-development",
+    "/services/software-testing-qa",
+    "/solutions",
+    "/terms",
+    "/web-ecommerce"
+   ],
+   "security_headers": {
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+    "x-frame-options": "SAMEORIGIN",
+    "strict-transport-security": "max-age=63072000",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
+   },
+   "was": {
+    "title": [
+     "Custom Web Application Development in Chennai | IAT Solutions"
+    ],
+    "description": [
+     "Custom web application development in Chennai. IAT Solutions builds dashboards, portals, and internal tools tailored to your workflows with React, Node.js, and modern stacks."
+    ],
+    "canonical": [],
+    "robots_meta": [],
+    "h1": [
+     "Custom Web Application Development"
+    ],
+    "jsonld_count": 0
+   }
+  },
+  {
+   "path": "/services/cms-website-development",
+   "status": 200,
+   "title": [
+    "Website & CMS Development Company in Chennai | IAT Solutions"
+   ],
+   "description": [
+    "Website and CMS development in Chennai: fast, SEO-ready business websites and content-managed platforms your team can update without writing code."
+   ],
+   "canonical": [
+    "https://www.iatsolutions.co/services/cms-website-development"
+   ],
+   "robots": [
+    "index, follow"
+   ],
+   "x_robots": [],
+   "viewport": [
+    "width=device-width, initial-scale=1"
+   ],
+   "lang": [
+    "en"
+   ],
+   "h1": [
+    "CMS & Website Development"
+   ],
+   "heading_skips": [],
+   "headings": 11,
+   "og": {
+    "og:title": [
+     "Website & CMS Development Company in Chennai | IAT Solutions"
+    ],
+    "og:description": [
+     "Website and CMS development in Chennai: fast, SEO-ready business websites and content-managed platforms your team can update without writing code."
+    ],
+    "og:url": [
+     "https://www.iatsolutions.co/services/cms-website-development"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "og:site_name": [
+     "IAT Solutions"
+    ],
+    "og:locale": [
+     "en_IN"
+    ],
+    "og:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ],
+    "og:image:alt": [
+     "IAT Solutions — Custom Software & AI Development in Chennai"
+    ]
+   },
+   "twitter": {
+    "twitter:card": [
+     "summary_large_image"
+    ],
+    "twitter:title": [
+     "Website & CMS Development Company in Chennai | IAT Solutions"
+    ],
+    "twitter:description": [
+     "Website and CMS development in Chennai: fast, SEO-ready business websites and content-managed platforms your team can update without writing code."
+    ],
+    "twitter:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ]
+   },
+   "jsonld_blocks": 1,
+   "jsonld_types": [
+    "Organization",
+    "WebSite",
+    "WebPage",
+    "BreadcrumbList",
+    "Service"
+   ],
+   "in_sitemap": true,
+   "lastmod": "2026-12-03",
+   "images": 3,
+   "images_no_alt": [],
+   "internal_links": [
+    "/",
+    "/about",
+    "/ai-solutions",
+    "/contact",
+    "/privacy",
+    "/services",
+    "/services/ai-ml-solutions",
+    "/services/cms-website-development",
+    "/services/crm-hrm-erp",
+    "/services/custom-web-applications",
+    "/services/mobile-app-development",
+    "/services/software-testing-qa",
+    "/solutions",
+    "/terms",
+    "/web-ecommerce"
+   ],
+   "security_headers": {
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+    "x-frame-options": "SAMEORIGIN",
+    "strict-transport-security": "max-age=63072000",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
+   },
+   "was": {
+    "title": [
+     "Website & CMS Development Company in Chennai | IAT Solutions"
+    ],
+    "description": [
+     "Website and CMS development company in Chennai. IAT Solutions builds fast, SEO-ready business websites and content-managed platforms your team can update without code."
+    ],
+    "canonical": [],
+    "robots_meta": [],
+    "h1": [
+     "CMS & Website Development"
+    ],
+    "jsonld_count": 0
+   }
+  },
+  {
+   "path": "/services/ai-ml-solutions",
+   "status": 200,
+   "title": [
+    "AI & Machine Learning Development in Chennai | IAT Solutions"
+   ],
+   "description": [
+    "AI and machine learning development in Chennai: document automation, computer vision, NLP and predictive models built with Python, PyTorch and TensorFlow."
+   ],
+   "canonical": [
+    "https://www.iatsolutions.co/services/ai-ml-solutions"
+   ],
+   "robots": [
+    "index, follow"
+   ],
+   "x_robots": [],
+   "viewport": [
+    "width=device-width, initial-scale=1"
+   ],
+   "lang": [
+    "en"
+   ],
+   "h1": [
+    "AI & Machine Learning Solutions"
+   ],
+   "heading_skips": [],
+   "headings": 11,
+   "og": {
+    "og:title": [
+     "AI & Machine Learning Development in Chennai | IAT Solutions"
+    ],
+    "og:description": [
+     "AI and machine learning development in Chennai: document automation, computer vision, NLP and predictive models built with Python, PyTorch and TensorFlow."
+    ],
+    "og:url": [
+     "https://www.iatsolutions.co/services/ai-ml-solutions"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "og:site_name": [
+     "IAT Solutions"
+    ],
+    "og:locale": [
+     "en_IN"
+    ],
+    "og:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ],
+    "og:image:alt": [
+     "IAT Solutions — Custom Software & AI Development in Chennai"
+    ]
+   },
+   "twitter": {
+    "twitter:card": [
+     "summary_large_image"
+    ],
+    "twitter:title": [
+     "AI & Machine Learning Development in Chennai | IAT Solutions"
+    ],
+    "twitter:description": [
+     "AI and machine learning development in Chennai: document automation, computer vision, NLP and predictive models built with Python, PyTorch and TensorFlow."
+    ],
+    "twitter:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ]
+   },
+   "jsonld_blocks": 1,
+   "jsonld_types": [
+    "Organization",
+    "WebSite",
+    "WebPage",
+    "BreadcrumbList",
+    "Service"
+   ],
+   "in_sitemap": true,
+   "lastmod": "2026-12-03",
+   "images": 3,
+   "images_no_alt": [],
+   "internal_links": [
+    "/",
+    "/about",
+    "/ai-solutions",
+    "/contact",
+    "/privacy",
+    "/services",
+    "/services/ai-ml-solutions",
+    "/services/cms-website-development",
+    "/services/crm-hrm-erp",
+    "/services/custom-web-applications",
+    "/services/mobile-app-development",
+    "/services/software-testing-qa",
+    "/solutions",
+    "/terms",
+    "/web-ecommerce"
+   ],
+   "security_headers": {
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+    "x-frame-options": "SAMEORIGIN",
+    "strict-transport-security": "max-age=63072000",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
+   },
+   "was": {
+    "title": [
+     "AI & Machine Learning Development in Chennai | IAT Solutions"
+    ],
+    "description": [
+     "AI and machine learning development in Chennai. IAT Solutions builds document automation, computer vision, NLP, and predictive models with Python, PyTorch, and TensorFlow."
+    ],
+    "canonical": [],
+    "robots_meta": [],
+    "h1": [
+     "AI & Machine Learning Solutions"
+    ],
+    "jsonld_count": 0
+   }
+  },
+  {
+   "path": "/services/software-testing-qa",
+   "status": 200,
+   "title": [
+    "Software Testing & QA Services in Chennai | IAT Solutions"
+   ],
+   "description": [
+    "Software testing and QA services in Chennai: manual testing, test automation with Selenium, Cypress and Playwright, and QA processes for reliable releases."
+   ],
+   "canonical": [
+    "https://www.iatsolutions.co/services/software-testing-qa"
+   ],
+   "robots": [
+    "index, follow"
+   ],
+   "x_robots": [],
+   "viewport": [
+    "width=device-width, initial-scale=1"
+   ],
+   "lang": [
+    "en"
+   ],
+   "h1": [
+    "Software Testing & QA"
+   ],
+   "heading_skips": [],
+   "headings": 11,
+   "og": {
+    "og:title": [
+     "Software Testing & QA Services in Chennai | IAT Solutions"
+    ],
+    "og:description": [
+     "Software testing and QA services in Chennai: manual testing, test automation with Selenium, Cypress and Playwright, and QA processes for reliable releases."
+    ],
+    "og:url": [
+     "https://www.iatsolutions.co/services/software-testing-qa"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "og:site_name": [
+     "IAT Solutions"
+    ],
+    "og:locale": [
+     "en_IN"
+    ],
+    "og:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ],
+    "og:image:alt": [
+     "IAT Solutions — Custom Software & AI Development in Chennai"
+    ]
+   },
+   "twitter": {
+    "twitter:card": [
+     "summary_large_image"
+    ],
+    "twitter:title": [
+     "Software Testing & QA Services in Chennai | IAT Solutions"
+    ],
+    "twitter:description": [
+     "Software testing and QA services in Chennai: manual testing, test automation with Selenium, Cypress and Playwright, and QA processes for reliable releases."
+    ],
+    "twitter:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ]
+   },
+   "jsonld_blocks": 1,
+   "jsonld_types": [
+    "Organization",
+    "WebSite",
+    "WebPage",
+    "BreadcrumbList",
+    "Service"
+   ],
+   "in_sitemap": true,
+   "lastmod": "2026-12-03",
+   "images": 3,
+   "images_no_alt": [],
+   "internal_links": [
+    "/",
+    "/about",
+    "/ai-solutions",
+    "/contact",
+    "/privacy",
+    "/services",
+    "/services/ai-ml-solutions",
+    "/services/cms-website-development",
+    "/services/crm-hrm-erp",
+    "/services/custom-web-applications",
+    "/services/mobile-app-development",
+    "/services/software-testing-qa",
+    "/solutions",
+    "/terms",
+    "/web-ecommerce"
+   ],
+   "security_headers": {
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+    "x-frame-options": "SAMEORIGIN",
+    "strict-transport-security": "max-age=63072000",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
+   },
+   "was": {
+    "title": [
+     "Software Testing & QA Services in Chennai | IAT Solutions"
+    ],
+    "description": [
+     "Software testing and QA services in Chennai. IAT Solutions delivers manual testing, test automation (Selenium, Cypress, Playwright), and QA processes for reliable releases."
+    ],
+    "canonical": [],
+    "robots_meta": [],
+    "h1": [
+     "Software Testing & QA"
+    ],
+    "jsonld_count": 0
+   }
+  },
+  {
+   "path": "/terms",
+   "status": 200,
+   "title": [
+    "Terms & Conditions — IAT Solutions"
+   ],
+   "description": [
+    "The Terms & Conditions for using the IAT Solutions website and services: acceptable use, intellectual property, engagements, liability and governing law."
+   ],
+   "canonical": [
+    "https://www.iatsolutions.co/terms"
+   ],
+   "robots": [
+    "index, follow"
+   ],
+   "x_robots": [],
+   "viewport": [
+    "width=device-width, initial-scale=1"
+   ],
+   "lang": [
+    "en"
+   ],
+   "h1": [
+    "Terms & Conditions."
+   ],
+   "heading_skips": [],
+   "headings": 10,
+   "og": {
+    "og:title": [
+     "Terms & Conditions — IAT Solutions"
+    ],
+    "og:description": [
+     "The Terms & Conditions governing the use of the IAT Solutions website and services."
+    ],
+    "og:url": [
+     "https://www.iatsolutions.co/terms"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "og:site_name": [
+     "IAT Solutions"
+    ],
+    "og:locale": [
+     "en_IN"
+    ],
+    "og:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ],
+    "og:image:alt": [
+     "IAT Solutions — Custom Software & AI Development in Chennai"
+    ]
+   },
+   "twitter": {
+    "twitter:card": [
+     "summary_large_image"
+    ],
+    "twitter:title": [
+     "Terms & Conditions — IAT Solutions"
+    ],
+    "twitter:description": [
+     "The Terms & Conditions governing the use of the IAT Solutions website and services."
+    ],
+    "twitter:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ]
+   },
+   "jsonld_blocks": 1,
+   "jsonld_types": [
+    "Organization",
+    "WebSite",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "in_sitemap": true,
+   "lastmod": "2026-08-06",
+   "images": 3,
+   "images_no_alt": [],
+   "internal_links": [
+    "/",
+    "/about",
+    "/ai-solutions",
+    "/contact",
+    "/privacy",
+    "/services",
+    "/services/ai-ml-solutions",
+    "/services/cms-website-development",
+    "/services/crm-hrm-erp",
+    "/services/custom-web-applications",
+    "/services/mobile-app-development",
+    "/services/software-testing-qa",
+    "/solutions",
+    "/terms",
+    "/web-ecommerce"
+   ],
+   "security_headers": {
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+    "x-frame-options": "SAMEORIGIN",
+    "strict-transport-security": "max-age=63072000",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
+   },
+   "was": {
+    "title": [
+     "Terms & Conditions — IAT Solutions"
+    ],
+    "description": [
+     "The Terms & Conditions governing the use of the IAT Solutions website and services — covering acceptable use, intellectual property, engagements, liability, and governing law."
+    ],
+    "canonical": [
+     "https://www.iatsolutions.co/terms"
+    ],
+    "robots_meta": [],
+    "h1": [
+     "Terms & Conditions."
+    ],
+    "jsonld_count": 0
+   }
+  },
+  {
+   "path": "/privacy",
+   "status": 200,
+   "title": [
+    "Privacy Policy — IAT Solutions"
+   ],
+   "description": [
+    "How IAT Solutions collects, uses, shares, and protects your personal information — covering the data we collect, cookies, your rights, and data security."
+   ],
+   "canonical": [
+    "https://www.iatsolutions.co/privacy"
+   ],
+   "robots": [
+    "index, follow"
+   ],
+   "x_robots": [],
+   "viewport": [
+    "width=device-width, initial-scale=1"
+   ],
+   "lang": [
+    "en"
+   ],
+   "h1": [
+    "Privacy Policy."
+   ],
+   "heading_skips": [],
+   "headings": 10,
+   "og": {
+    "og:title": [
+     "Privacy Policy — IAT Solutions"
+    ],
+    "og:description": [
+     "How IAT Solutions collects, uses, shares, and protects your personal information."
+    ],
+    "og:url": [
+     "https://www.iatsolutions.co/privacy"
+    ],
+    "og:type": [
+     "website"
+    ],
+    "og:site_name": [
+     "IAT Solutions"
+    ],
+    "og:locale": [
+     "en_IN"
+    ],
+    "og:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ],
+    "og:image:alt": [
+     "IAT Solutions — Custom Software & AI Development in Chennai"
+    ]
+   },
+   "twitter": {
+    "twitter:card": [
+     "summary_large_image"
+    ],
+    "twitter:title": [
+     "Privacy Policy — IAT Solutions"
+    ],
+    "twitter:description": [
+     "How IAT Solutions collects, uses, shares, and protects your personal information."
+    ],
+    "twitter:image": [
+     "https://www.iatsolutions.co/og-image.png"
+    ]
+   },
+   "jsonld_blocks": 1,
+   "jsonld_types": [
+    "Organization",
+    "WebSite",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "in_sitemap": true,
+   "lastmod": "2026-08-06",
+   "images": 3,
+   "images_no_alt": [],
+   "internal_links": [
+    "/",
+    "/about",
+    "/ai-solutions",
+    "/contact",
+    "/privacy",
+    "/services",
+    "/services/ai-ml-solutions",
+    "/services/cms-website-development",
+    "/services/crm-hrm-erp",
+    "/services/custom-web-applications",
+    "/services/mobile-app-development",
+    "/services/software-testing-qa",
+    "/solutions",
+    "/terms",
+    "/web-ecommerce"
+   ],
+   "security_headers": {
+    "x-content-type-options": "nosniff",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
+    "x-frame-options": "SAMEORIGIN",
+    "strict-transport-security": "max-age=63072000",
+    "content-security-policy-report-only": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; frame-ancestors 'self'; base-uri 'self'; object-src 'none'"
+   },
+   "was": {
+    "title": [
+     "Privacy Policy — IAT Solutions"
+    ],
+    "description": [
+     "How IAT Solutions collects, uses, shares, and protects your personal information — covering the data we collect, cookies, your rights, and data security."
+    ],
+    "canonical": [
+     "https://www.iatsolutions.co/privacy"
+    ],
+    "robots_meta": [],
+    "h1": [
+     "Privacy Policy."
+    ],
+    "jsonld_count": 0
+   }
+  }
+ ]
+}
