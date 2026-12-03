@@ -4,11 +4,11 @@ html.route-contact{
   --paper:#F6F8FC;--ink:#0D1B33;--blue:#2742F5;--blue-soft:#E8EDFE;--grid:#DCE6F6;
   --signal:#FF6B35;--muted:#56688A;--card:#FFFFFF;--line:#C9D6EE;
 }
-html.route-contact body{font-family:'Inter',sans-serif;background:var(--paper);color:var(--ink);
+html.route-contact body{font-family:var(--font-inter),sans-serif;background:var(--paper);color:var(--ink);
   background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
   background-size:48px 48px;overflow-x:hidden;min-height:100vh}
-.route-contact h1, .route-contact h2, .route-contact h3{font-family:'Space Grotesk',sans-serif}
-.route-contact .mono{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.route-contact h1, .route-contact h2, .route-contact h3{font-family:var(--font-grotesk),sans-serif}
+.route-contact .mono{font-family:var(--font-mono),monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
 .route-contact .wrap{max-width:1180px;margin:0 auto;padding:0 32px}
 .route-contact a{color:inherit;text-decoration:none}
 .route-contact ::selection{background:var(--blue);color:#fff}
@@ -37,7 +37,7 @@ html.route-contact body{font-family:'Inter',sans-serif;background:var(--paper);c
   transition:all .22s cubic-bezier(.22,1,.36,1);padding:0 5px;background:transparent}
 .route-contact .field input:focus, .route-contact .field textarea:focus, .route-contact .field select:focus{outline:none;border-color:var(--blue);background:#fff;box-shadow:0 0 0 4px rgba(39,66,245,.28)}
 .route-contact .field input:focus+label, .route-contact .field input:not(:placeholder-shown)+label, .route-contact .field textarea:focus+label, .route-contact .field textarea:not(:placeholder-shown)+label{
-  top:-9px;left:11px;font-size:.7rem;color:var(--blue);background:var(--card);font-family:'IBM Plex Mono',monospace;letter-spacing:.06em}
+  top:-9px;left:11px;font-size:.7rem;color:var(--blue);background:var(--card);font-family:var(--font-mono),monospace;letter-spacing:.06em}
 .route-contact .field select{appearance:none;color:var(--muted)}
 .route-contact .field select.filled{color:var(--ink)}
 .route-contact .field .chev{position:absolute;right:16px;top:50%;transform:translateY(-50%);pointer-events:none;color:var(--muted)}
@@ -47,7 +47,7 @@ html.route-contact body{font-family:'Inter',sans-serif;background:var(--paper);c
 .route-contact .ferr{margin-top:6px;font-size:.82rem;line-height:1.4;font-weight:500;color:#B42318}
 .route-contact .field:has(.ferr) .chev{top:26px}
 .route-contact .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.route-contact .submit{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:'Space Grotesk';font-weight:600;font-size:1rem;
+.route-contact .submit{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--font-grotesk);font-weight:600;font-size:1rem;
   padding:16px;border-radius:10px;background:var(--ink);color:#fff;border:none;cursor:pointer;transition:all .35s;position:relative;overflow:hidden}
 .route-contact .submit:hover{background:var(--blue);transform:translateY(-2px);box-shadow:0 12px 30px rgba(39,66,245,.28)}
 .route-contact .submit .arr{transition:transform .3s}
@@ -65,7 +65,7 @@ html.route-contact body{font-family:'Inter',sans-serif;background:var(--paper);c
 .route-contact .iico{width:42px;height:42px;border-radius:11px;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:background .3s}
 .route-contact .irow:hover .iico{background:var(--signal)}
 .route-contact .iico svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:1.7}
-.route-contact .ilab{font-family:'IBM Plex Mono',monospace;font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+.route-contact .ilab{font-family:var(--font-mono),monospace;font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.55)}
 .route-contact .ival{font-weight:600;font-size:1rem;margin-top:3px}
 .route-contact .ival span{display:block;font-weight:400;font-size:.88rem;color:rgba(255,255,255,.7);margin-top:2px}
 /* email/phone links: >=24px tap target without moving the layout */

@@ -6,11 +6,11 @@ html.route-legal{
   --paper:#F6F8FC;--ink:#0D1B33;--blue:#2742F5;--blue-soft:#E8EDFE;--grid:#DCE6F6;
   --signal:#FF6B35;--muted:#56688A;--card:#FFFFFF;--line:#C9D6EE;
 }
-html.route-legal body{font-family:'Inter',sans-serif;background:var(--paper);color:var(--ink);
+html.route-legal body{font-family:var(--font-inter),sans-serif;background:var(--paper);color:var(--ink);
   background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
   background-size:48px 48px;overflow-x:hidden}
-.route-legal h1,.route-legal h2,.route-legal h3,.route-legal h4{font-family:'Space Grotesk',sans-serif}
-.route-legal .mono{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.route-legal h1,.route-legal h2,.route-legal h3,.route-legal h4{font-family:var(--font-grotesk),sans-serif}
+.route-legal .mono{font-family:var(--font-mono),monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
 .route-legal .wrap{max-width:1180px;margin:0 auto;padding:0 32px}
 .route-legal a{color:inherit;text-decoration:none}
 .route-legal ::selection{background:var(--blue);color:#fff}
@@ -33,7 +33,7 @@ html.route-legal body{font-family:'Inter',sans-serif;background:var(--paper);col
 .route-legal .hero h1 .ln:nth-child(2) span{animation-delay:.52s}
 .route-legal .hero h1 em{font-style:normal;color:var(--blue)}
 .route-legal .hero .lead{margin-top:24px;max-width:620px;color:var(--muted);line-height:1.75;font-size:1.06rem;opacity:0;animation:r_legal_rise .7s .8s forwards}
-.route-legal .hero .updated{margin-top:18px;font-family:'IBM Plex Mono',monospace;font-size:.78rem;color:var(--muted);opacity:0;animation:r_legal_rise .7s .95s forwards}
+.route-legal .hero .updated{margin-top:18px;font-family:var(--font-mono),monospace;font-size:.78rem;color:var(--muted);opacity:0;animation:r_legal_rise .7s .95s forwards}
 @keyframes r_legal_lift{to{transform:translateY(0)}}
 @keyframes r_legal_rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
 
@@ -43,11 +43,11 @@ html.route-legal body{font-family:'Inter',sans-serif;background:var(--paper);col
 
 /* sticky "on this page" side nav */
 .route-legal .legal-toc{position:sticky;top:120px;border-left:2px solid var(--line);padding-left:18px}
-.route-legal .legal-toc .toc-head{font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.route-legal .legal-toc .toc-head{font-family:var(--font-mono),monospace;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
 .route-legal .legal-toc ol{list-style:none;margin:0;padding:0;counter-reset:toc}
 .route-legal .legal-toc li{counter-increment:toc;margin-bottom:10px}
 .route-legal .legal-toc a{display:flex;gap:8px;font-size:.86rem;color:var(--muted);line-height:1.45;transition:color .25s}
-.route-legal .legal-toc a::before{content:counter(toc,decimal-leading-zero);font-family:'IBM Plex Mono',monospace;font-size:.72rem;color:var(--blue);flex-shrink:0}
+.route-legal .legal-toc a::before{content:counter(toc,decimal-leading-zero);font-family:var(--font-mono),monospace;font-size:.72rem;color:var(--blue);flex-shrink:0}
 .route-legal .legal-toc a:hover{color:var(--ink)}
 
 /* article card */
@@ -55,7 +55,7 @@ html.route-legal body{font-family:'Inter',sans-serif;background:var(--paper);col
 .route-legal .legal-sec{scroll-margin-top:110px;padding:26px 0;border-top:1px solid var(--line)}
 .route-legal .legal-sec:first-child{padding-top:0;border-top:none}
 .route-legal .legal-sec h2{display:flex;align-items:baseline;gap:12px;font-size:1.3rem;letter-spacing:-.01em;margin-bottom:14px}
-.route-legal .legal-sec h2 .idx{font-family:'IBM Plex Mono',monospace;font-size:.82rem;color:var(--blue);flex-shrink:0}
+.route-legal .legal-sec h2 .idx{font-family:var(--font-mono),monospace;font-size:.82rem;color:var(--blue);flex-shrink:0}
 .route-legal .legal-sec p{color:var(--muted);line-height:1.8;margin-bottom:12px}
 .route-legal .legal-sec p:last-child{margin-bottom:0}
 .route-legal .legal-sec a[href^="mailto"]{color:var(--blue);font-weight:600}
@@ -65,7 +65,7 @@ html.route-legal body{font-family:'Inter',sans-serif;background:var(--paper);col
 .route-legal .cta-box::before{content:'';position:absolute;inset:0;opacity:.12;background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:40px 40px}
 .route-legal .cta-box h2{font-size:clamp(1.8rem,3.4vw,2.5rem);letter-spacing:-.02em;position:relative}
 .route-legal .cta-box p{margin:16px auto 30px;max-width:460px;color:#C7D2FE;line-height:1.7;position:relative}
-.route-legal .cta-box .btn{position:relative;display:inline-flex;align-items:center;gap:9px;background:#fff;color:var(--ink);padding:15px 30px;border-radius:10px;font-family:'Space Grotesk';font-weight:600;transition:all .35s}
+.route-legal .cta-box .btn{position:relative;display:inline-flex;align-items:center;gap:9px;background:#fff;color:var(--ink);padding:15px 30px;border-radius:10px;font-family:var(--font-grotesk);font-weight:600;transition:all .35s}
 .route-legal .cta-box .btn:hover{background:var(--ink);color:#fff;transform:translateY(-3px)}
 .route-legal .cta-box .btn .arr{transition:transform .3s}
 .route-legal .cta-box .btn:hover .arr{transform:translateX(5px)}

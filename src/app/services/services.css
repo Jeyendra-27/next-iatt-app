@@ -6,20 +6,20 @@ html.route-services{
 }
 html.route-services, html.route-services body{height:100%}
 html.route-services body{
-  font-family:'Inter',sans-serif;
+  font-family:var(--font-inter),sans-serif;
   background:var(--bg); color:var(--fg);
   transition:background-color 1s cubic-bezier(.4,0,.2,1), color 1s cubic-bezier(.4,0,.2,1);
   overflow:hidden;
 }
-.route-services h1, .route-services h2, .route-services h3{font-family:'Space Grotesk',sans-serif}
-.route-services .mono{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ac);transition:color 1s}
+.route-services h1, .route-services h2, .route-services h3{font-family:var(--font-grotesk),sans-serif}
+.route-services .mono{font-family:var(--font-mono),monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ac);transition:color 1s}
 .route-services a{color:inherit;text-decoration:none}
 .route-services ::selection{background:var(--ac);color:var(--bg)}
 .route-services #gridbg{position:fixed;inset:0;z-index:0;pointer-events:none;
   background-image:linear-gradient(var(--gridl) 1px,transparent 1px),linear-gradient(90deg,var(--gridl) 1px,transparent 1px);
   background-size:48px 48px;}
 .route-services #gridCanvas{position:fixed;inset:0;width:100vw;height:100vh;z-index:1;pointer-events:none}
-.route-services .drift{position:fixed;bottom:-50px;font-family:'IBM Plex Mono',monospace;font-size:1.05rem;color:var(--fg);opacity:0;pointer-events:none;z-index:0;animation:driftUp linear infinite;transition:color 1s}
+.route-services .drift{position:fixed;bottom:-50px;font-family:var(--font-mono),monospace;font-size:1.05rem;color:var(--fg);opacity:0;pointer-events:none;z-index:0;animation:driftUp linear infinite;transition:color 1s}
 @keyframes driftUp{0%{transform:translateY(0) rotate(0)}10%{opacity:.18}88%{opacity:.18}100%{transform:translateY(-94vh) rotate(200deg);opacity:0}}
 .route-services #stage{position:fixed;inset:0;z-index:10}
 .route-services .slide{
@@ -31,7 +31,7 @@ html.route-services body{
   width:min(1180px,100%);padding:0 48px;display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center;
 }
 .route-services .bignum{
-  position:absolute;top:10vh;right:4vw;font-family:'Space Grotesk';font-weight:700;
+  position:absolute;top:10vh;right:4vw;font-family:var(--font-grotesk);font-weight:700;
   font-size:clamp(8rem,22vw,19rem);line-height:1;opacity:.07;user-select:none;pointer-events:none;
   transform:translateY(40px);transition:transform 1s cubic-bezier(.22,1,.36,1),opacity 1s;
 }
@@ -56,7 +56,7 @@ html.route-services body{
 .route-services .chip:hover{border-color:var(--ac);transform:translateY(-3px)}
 .route-services .cta-btn{
   display:inline-flex;align-items:center;gap:10px;margin-top:34px;
-  font-family:'Space Grotesk';font-weight:600;font-size:.95rem;padding:14px 28px;border-radius:8px;
+  font-family:var(--font-grotesk);font-weight:600;font-size:.95rem;padding:14px 28px;border-radius:8px;
   background:var(--fg);color:var(--bg);transition:all .35s;
 }
 .route-services .cta-btn:hover{background:var(--ac);transform:translateY(-3px)}
@@ -69,7 +69,7 @@ html.route-services body{
 .route-services .art .ac{stroke:var(--ac)}
 .route-services .art .fac{fill:var(--ac)}
 .route-services .art .soft{opacity:.35}
-.route-services .art text{font-family:'IBM Plex Mono',monospace;font-size:9px;fill:currentColor;opacity:.55;letter-spacing:.08em}
+.route-services .art text{font-family:var(--font-mono),monospace;font-size:9px;fill:currentColor;opacity:.55;letter-spacing:.08em}
 .route-services .float-slow{animation:bob 7s ease-in-out infinite}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
 @keyframes growBar{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
@@ -96,7 +96,7 @@ html.route-services body{
   border:1px solid rgba(255,255,255,.32);
   box-shadow:0 8px 32px rgba(0,0,0,.18),inset 0 1px 1px rgba(255,255,255,.45),inset 0 -1px 2px rgba(0,0,0,.06);
 }
-.route-services #counter{font-family:'IBM Plex Mono',monospace;font-size:.78rem;letter-spacing:.16em}
+.route-services #counter{font-family:var(--font-mono),monospace;font-size:.78rem;letter-spacing:.16em}
 .route-services #counter b{color:var(--ac);transition:color 1s}
 .route-services #dots{display:flex;gap:12px}
 .route-services .dot{
@@ -105,7 +105,7 @@ html.route-services body{
 }
 .route-services .dot:hover{opacity:.5;transform:scaleY(1.8)}
 .route-services .dot.on{opacity:1;background:var(--ac)}
-.route-services #hint{display:flex;align-items:center;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;opacity:.55}
+.route-services #hint{display:flex;align-items:center;gap:10px;font-family:var(--font-mono),monospace;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;opacity:.55}
 .route-services #hint .wheel{width:18px;height:28px;border:1.5px solid currentColor;border-radius:10px;position:relative}
 .route-services #hint .wheel::after{content:'';position:absolute;left:50%;top:5px;width:3px;height:6px;margin-left:-1.5px;border-radius:2px;background:currentColor;animation:wheelDot 1.6s ease-in-out infinite}
 @keyframes wheelDot{0%{transform:translateY(0);opacity:1}70%{transform:translateY(10px);opacity:0}100%{opacity:0}}

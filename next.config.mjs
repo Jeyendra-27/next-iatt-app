@@ -13,8 +13,8 @@ const blockIndexing = ['preview', 'development'].includes(process.env.VERCEL_ENV
 const csp = [
   "default-src 'self'",
   `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ''}`,
-  "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
-  "font-src 'self' https://fonts.gstatic.com",
+  "style-src 'self' 'unsafe-inline'",
+  "font-src 'self'",
   "img-src 'self' data: https://cdn.jsdelivr.net",
   "connect-src 'self' https://formspree.io",
   "form-action 'self' https://formspree.io",

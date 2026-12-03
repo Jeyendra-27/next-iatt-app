@@ -51,7 +51,7 @@ export const HOME_BLUEPRINT = `<svg viewBox="0 0 520 420" xmlns="http://www.w3.o
         </g>
         <g class="fill d2">
           <circle cx="417" cy="150" r="24" fill="#2742F5"/>
-          <text x="417" y="156" text-anchor="middle" font-family="Space Grotesk" font-weight="700" font-size="14" fill="#fff">AI</text>
+          <text x="417" y="156" text-anchor="middle" font-weight="700" font-size="14" fill="#fff" style="font-family:var(--font-grotesk)">AI</text>
           <circle cx="417" cy="150" r="36" fill="none" stroke="#2742F5" stroke-width="1" stroke-dasharray="3 5" opacity=".55"/>
           <circle r="3.5" fill="#FF6B35">
             <animateMotion dur="5s" repeatCount="indefinite" path="M 417 114 A 36 36 0 1 1 416.99 114"/>
@@ -96,7 +96,7 @@ export const HOME_DATAFLOW = `<svg class="dataflow" viewBox="0 0 460 130" fill="
         <path class="flow" d="M86 107 C140 107 150 65 196 65"/>
         
         <path class="hex" d="M230 38 L256 52 L256 78 L230 92 L204 78 L204 52 Z"/>
-        <text x="230" y="69" text-anchor="middle" font-family="Space Grotesk" font-weight="700" font-size="13" fill="#0D1B33" style="letter-spacing:0">AI</text>
+        <text x="230" y="69" text-anchor="middle" font-weight="700" font-size="13" fill="#0D1B33" style="font-family:var(--font-grotesk);letter-spacing:0">AI</text>
         
         <path class="flow" d="M256 65 L356 65"/>
         

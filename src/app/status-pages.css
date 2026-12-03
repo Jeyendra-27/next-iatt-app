@@ -4,7 +4,7 @@
   min-height:70vh;display:flex;flex-direction:column;justify-content:center;
 }
 .status-page .sp-code{
-  font-family:'IBM Plex Mono',monospace;font-size:.78rem;letter-spacing:.14em;
+  font-family:var(--font-mono),monospace;font-size:.78rem;letter-spacing:.14em;
   text-transform:uppercase;color:var(--blue);
 }
 .status-page h1{
@@ -14,7 +14,7 @@
 .status-page .sp-links{list-style:none;display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .status-page .sp-links a,.status-page .sp-btn{
   display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:99px;
-  font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:.95rem;
+  font-family:var(--font-grotesk),sans-serif;font-weight:600;font-size:.95rem;
   border:1.5px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;
   transition:background .25s,color .25s;
 }

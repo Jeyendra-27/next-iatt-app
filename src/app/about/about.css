@@ -4,11 +4,11 @@ html.route-about{
   --paper:#F6F8FC;--ink:#0D1B33;--blue:#2742F5;--blue-soft:#E8EDFE;--grid:#DCE6F6;
   --signal:#FF6B35;--muted:#56688A;--card:#FFFFFF;--line:#C9D6EE;
 }
-html.route-about body{font-family:'Inter',sans-serif;background:var(--paper);color:var(--ink);
+html.route-about body{font-family:var(--font-inter),sans-serif;background:var(--paper);color:var(--ink);
   background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
   background-size:48px 48px;overflow-x:hidden}
-.route-about h1, .route-about h2, .route-about h3{font-family:'Space Grotesk',sans-serif}
-.route-about .mono{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.route-about h1, .route-about h2, .route-about h3{font-family:var(--font-grotesk),sans-serif}
+.route-about .mono{font-family:var(--font-mono),monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
 .route-about .wrap{max-width:1180px;margin:0 auto;padding:0 32px}
 .route-about a{color:inherit;text-decoration:none}
 .route-about ::selection{background:var(--blue);color:#fff}
@@ -42,7 +42,7 @@ html.route-about body{font-family:'Inter',sans-serif;background:var(--paper);col
 .route-about .strip-grid{display:grid;grid-template-columns:repeat(4,1fr)}
 .route-about .stat{padding:34px 24px;text-align:center;border-right:1px solid var(--line)}
 .route-about .stat:last-child{border-right:none}
-.route-about .stat .n{font-family:'Space Grotesk';font-size:2.6rem;font-weight:700;color:var(--blue);letter-spacing:-.02em}
+.route-about .stat .n{font-family:var(--font-grotesk);font-size:2.6rem;font-weight:700;color:var(--blue);letter-spacing:-.02em}
 .route-about .stat .n sup{font-size:1.2rem;color:var(--signal)}
 .route-about .stat .l{color:var(--muted);font-size:.85rem;margin-top:6px}
 .route-about section{padding:90px 0}
@@ -72,7 +72,7 @@ html.route-about body{font-family:'Inter',sans-serif;background:var(--paper);col
 .route-about .mvcard.v .ico svg{stroke:var(--signal)}
 .route-about .mvcard h3{font-size:1.5rem;margin-bottom:14px}
 .route-about .mvcard p{color:rgba(255,255,255,.75);line-height:1.8}
-.route-about .mvcard .tag{font-family:'IBM Plex Mono',monospace;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--signal);margin-bottom:14px;display:block}
+.route-about .mvcard .tag{font-family:var(--font-mono),monospace;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--signal);margin-bottom:14px;display:block}
 .route-about .mvcard .ring{position:absolute;right:-40px;bottom:-40px;width:140px;height:140px;border-radius:50%;border:1.5px dashed rgba(255,255,255,.14);animation:r_about_spin 24s linear infinite}
 .route-about .values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:10px}
 .route-about .val{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:32px;transition:all .4s;position:relative;overflow:hidden}
@@ -87,7 +87,7 @@ html.route-about body{font-family:'Inter',sans-serif;background:var(--paper);col
 .route-about .cta-box::before{content:'';position:absolute;inset:0;opacity:.12;background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:40px 40px}
 .route-about .cta-box h2{font-size:clamp(2rem,3.6vw,2.8rem);letter-spacing:-.02em;position:relative}
 .route-about .cta-box p{margin:16px auto 30px;max-width:440px;color:#C7D2FE;line-height:1.7;position:relative}
-.route-about .cta-box .btn{position:relative;display:inline-flex;align-items:center;gap:9px;background:#fff;color:var(--ink);padding:15px 30px;border-radius:10px;font-family:'Space Grotesk';font-weight:600;transition:all .35s}
+.route-about .cta-box .btn{position:relative;display:inline-flex;align-items:center;gap:9px;background:#fff;color:var(--ink);padding:15px 30px;border-radius:10px;font-family:var(--font-grotesk);font-weight:600;transition:all .35s}
 .route-about .cta-box .btn:hover{background:var(--ink);color:#fff;transform:translateY(-3px)}
 .route-about .cta-box .btn .arr{transition:transform .3s}
 .route-about .cta-box .btn:hover .arr{transform:translateX(5px)}
