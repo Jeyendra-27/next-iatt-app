@@ -15,6 +15,7 @@ const slides = [
           <span class="chip">Lead &amp; pipeline management</span><span class="chip">Employee lifecycle &amp; payroll</span>
           <span class="chip">Role-based dashboards</span><span class="chip">WhatsApp &amp; email integration</span>
         </div>
+        <p class="slide-more t t5"><a href="/services/crm-hrm-erp">See CRM, HRMS &amp; ERP development&nbsp;<span aria-hidden="true">→</span></a></p>
       </div>
       <div class="art"><div class="float-slow">
         <svg viewBox="0 0 460 340">
@@ -68,6 +69,7 @@ const slides = [
           <span class="chip">Android &amp; iOS</span><span class="chip">Flutter &amp; React Native</span>
           <span class="chip">Offline-first field apps</span><span class="chip">Store launch &amp; support</span>
         </div>
+        <p class="slide-more t t5"><a href="/services/mobile-app-development">See mobile app development&nbsp;<span aria-hidden="true">→</span></a></p>
       </div>
       <div class="art"><div class="float-slow">
         <svg viewBox="0 0 460 340">
@@ -126,6 +128,7 @@ const slides = [
           <span class="chip">Chatbots &amp; AI agents</span><span class="chip">Document automation</span>
           <span class="chip">Forecasting models</span><span class="chip">Computer vision</span>
         </div>
+        <p class="slide-more t t5"><a href="/services/ai-ml-solutions">See AI &amp; machine learning services&nbsp;<span aria-hidden="true">→</span></a></p>
       </div>
       <div class="art"><div class="float-slow">
         <svg viewBox="0 0 460 340">
@@ -176,6 +179,7 @@ const slides = [
           <span class="chip">Corporate websites</span><span class="chip">E-commerce</span>
           <span class="chip">Headless CMS</span><span class="chip">SEO &amp; performance</span>
         </div>
+        <p class="slide-more t t5"><a href="/services/cms-website-development">See CMS &amp; website development&nbsp;<span aria-hidden="true">→</span></a></p>
       </div>
       <div class="art"><div class="float-slow">
         <svg viewBox="0 0 460 340">
@@ -225,6 +229,7 @@ const slides = [
           <span class="chip">ERP &amp; internal tools</span><span class="chip">Client portals</span>
           <span class="chip">API integrations</span><span class="chip">Legacy modernisation</span>
         </div>
+        <p class="slide-more t t5"><a href="/services/custom-web-applications">See custom web application development&nbsp;<span aria-hidden="true">→</span></a></p>
       </div>
       <div class="art"><div class="float-slow">
         <svg viewBox="0 0 460 340">
@@ -269,6 +274,7 @@ const slides = [
           <span class="chip">Manual &amp; automation testing</span><span class="chip">Performance &amp; load</span>
           <span class="chip">Security audits</span><span class="chip">CI/CD test pipelines</span>
         </div>
+        <p class="slide-more t t5"><a href="/services/software-testing-qa">See software testing &amp; QA&nbsp;<span aria-hidden="true">→</span></a></p>
       </div>
       <div class="art"><div class="float-slow">
         <svg viewBox="0 0 460 340">

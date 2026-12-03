@@ -16,6 +16,7 @@ const slides = [
         <span class="eyebrow mono t t1">01 — Web application</span>
         <h2 class="t t2">Customer Relationship <em>Management</em></h2>
         <p class="desc t t3">A pipeline-first CRM built for a logistics operator — leads, quotes, shipments, and follow-ups in one kanban view, with automated reminders so no enquiry goes cold.</p>
+        <p class="slide-more t t3"><a href="/services/crm-hrm-erp">How we build custom CRMs&nbsp;<span aria-hidden="true">→</span></a></p>
         <div class="meta t t4">
           <div class="mrow"><span class="mlab">Industry</span><span class="indus">Logistics</span></div>
           <div class="mrow"><span class="mlab">Platform</span><span class="mval">Web application</span></div>
@@ -38,6 +39,7 @@ const slides = [
         <span class="eyebrow mono t t1">02 — Web application</span>
         <h2 class="t t2">Human Resource <em>Management</em></h2>
         <p class="desc t t3">End-to-end HRMS for a logistics workforce — attendance from multiple depots, shift rosters, payroll runs, and appraisal cycles, all reconciled automatically every month.</p>
+        <p class="slide-more t t3"><a href="/services/crm-hrm-erp">How we build custom HRMS&nbsp;<span aria-hidden="true">→</span></a></p>
         <div class="meta t t4">
           <div class="mrow"><span class="mlab">Industry</span><span class="indus">Logistics</span></div>
           <div class="mrow"><span class="mlab">Platform</span><span class="mval">Web application</span></div>
@@ -82,6 +84,7 @@ const slides = [
         <span class="eyebrow mono t t1">04 — Mobile application</span>
         <h2 class="t t2">POS <em>Application</em></h2>
         <p class="desc t t3">A counter-speed point-of-sale app for retail stores — barcode billing, split payments, and day-close reports that work offline and sync the moment the network returns.</p>
+        <p class="slide-more t t3"><a href="/services/mobile-app-development">How we build mobile apps&nbsp;<span aria-hidden="true">→</span></a></p>
         <div class="meta t t4">
           <div class="mrow"><span class="mlab">Industry</span><span class="indus">Retail</span></div>
           <div class="mrow"><span class="mlab">Platform</span><span class="mval">Mobile application</span></div>
@@ -148,6 +151,7 @@ const slides = [
         <span class="eyebrow mono t t1">07 — Mobile application</span>
         <h2 class="t t2"><em>SMAKLY</em></h2>
         <p class="desc t t3">Location-based venue discovery — smart search, personalised recommendations, advanced filters, reviews, and curated collections that help users discover and explore the perfect places effortlessly.</p>
+        <p class="slide-more t t3"><a href="/services/mobile-app-development">How we build mobile apps&nbsp;<span aria-hidden="true">→</span></a></p>
         <div class="meta t t4">
           <div class="mrow"><span class="mlab">Industry</span><span class="indus">Food</span></div>
           <div class="mrow"><span class="mlab">Platform</span><span class="mval">Mobile application</span></div>

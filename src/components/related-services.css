@@ -1,0 +1,12 @@
+/* "Related services" row at the end of each /services/* page.
+   Two-class selectors so page rules like `.route-x a{color:inherit}` don't win. */
+.related-services{text-align:center;margin-bottom:70px}
+.related-services ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.related-services a.rs-link{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:999px;border:1px solid rgba(13,27,51,.16);background:rgba(255,255,255,.6);color:#0D1B33;font-weight:500;font-size:.95rem;text-decoration:none;transition:border-color .2s,color .2s}
+.related-services a.rs-link:hover{border-color:#2742F5;color:#2742F5}
+.related-services .rs-extra{margin-top:22px}
+.related-services .rs-extra a{display:inline-block;padding:6px 0;color:#2742F5;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+@media (max-width:640px){
+  .related-services ul{gap:8px}
+  .related-services a.rs-link{font-size:.9rem;padding:10px 14px}
+}

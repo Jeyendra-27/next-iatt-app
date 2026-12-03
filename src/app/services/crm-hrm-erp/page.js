@@ -6,6 +6,7 @@ import useScrollReveal from "@/hooks/useScrollReveal";
 import GridCanvas from "@/components/GridCanvas";
 import "./crm-hrm-erp.css";
 import Footer from "@/components/Footer";
+import RelatedServices from "@/components/RelatedServices";
 
 const INK = [13, 27, 51];
 const BLUE = [39, 66, 245];
@@ -212,6 +213,8 @@ export default function CrmHrmsErpPage() {
             ))}
           </div>
         </section>
+
+        <RelatedServices current="/services/crm-hrm-erp" />
 
         {/* bottom CTA */}
         <section className="cta-band rv">

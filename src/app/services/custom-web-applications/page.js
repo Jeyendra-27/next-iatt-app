@@ -6,6 +6,7 @@ import useScrollReveal from "@/hooks/useScrollReveal";
 import GridCanvas from "@/components/GridCanvas";
 import "./custom-web-applications.css";
 import Footer from "@/components/Footer";
+import RelatedServices from "@/components/RelatedServices";
 
 const BLUE = [39, 66, 245];
 const SIGNAL = [255, 107, 53];
@@ -159,6 +160,8 @@ export default function CustomWebApplicationsPage() {
             ))}
           </div>
         </section>
+
+        <RelatedServices current="/services/custom-web-applications" />
 
         <section className="cta-band rv">
           <h2>Outgrown your spreadsheets?</h2>

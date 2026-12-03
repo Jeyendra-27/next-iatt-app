@@ -6,6 +6,7 @@ import useScrollReveal from "@/hooks/useScrollReveal";
 import GridCanvas from "@/components/GridCanvas";
 import "./mobile-app-development.css";
 import Footer from "@/components/Footer";
+import RelatedServices from "@/components/RelatedServices";
 
 const INK = [13, 27, 51];
 const BLUE = [39, 66, 245];
@@ -216,6 +217,8 @@ export default function MobileAppDevelopmentPage() {
             ))}
           </div>
         </section>
+
+        <RelatedServices current="/services/mobile-app-development" />
 
         {/* bottom CTA */}
         <section className="cta-band rv">

@@ -112,6 +112,9 @@ html.route-home body{
 .route-home .svc.ai .svc-list li:hover{border-color:var(--signal)}
 .route-home .svc-list .dot{width:7px;height:7px;border-radius:50%;background:var(--blue);flex-shrink:0}
 .route-home .svc.ai .dot{background:var(--signal)}
+.route-home .svc-links{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:22px}
+.route-home .svc-links a{display:inline-flex;align-items:center;min-height:32px;color:var(--blue);font-weight:600;font-size:.92rem;text-decoration:underline;text-underline-offset:3px}
+.route-home .svc-links a:hover{text-decoration-thickness:2px}
 .route-home .svc-icon{width:44px;height:44px;border-radius:10px;background:var(--blue-soft);display:flex;align-items:center;justify-content:center}
 .route-home .svc.ai .svc-icon{background:#FFEDE4}
 .route-home .proc{background:rgba(255,255,255,.6);border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink)}

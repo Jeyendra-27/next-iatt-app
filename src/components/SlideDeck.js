@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef } from "react";
+import { useRouter } from "next/navigation";
 import GridCanvas from "@/components/GridCanvas";
 import useSlideDeck from "@/hooks/useSlideDeck";
 
@@ -26,6 +27,16 @@ export default function SlideDeck({
   const N = slides.length;
   const { current, go, paletteRef, slideRefs } = useSlideDeck(palettes, deckOptions);
   const stageRef = useRef(null);
+  const router = useRouter();
+
+  // Slide bodies are plain HTML, so their internal links are <a>, not <Link>.
+  // Send plain left-clicks on them through the router (no full page reload).
+  const onStageClick = (e) => {
+    const a = e.target.closest?.('a[href^="/"]');
+    if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target) return;
+    e.preventDefault();
+    router.push(a.getAttribute("href"));
+  };
 
   // resolve a palette slot ('fg' | 'ac') to a per-frame colour function.
   // The getters are only called by GridCanvas's animation loop, never in render.
@@ -105,7 +116,7 @@ export default function SlideDeck({
         </span>
       ))}
 
-      <div id="stage" ref={stageRef}>
+      <div id="stage" ref={stageRef} onClick={onStageClick}>
         {sections}
       </div>
 

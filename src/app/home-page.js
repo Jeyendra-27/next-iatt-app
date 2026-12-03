@@ -172,6 +172,11 @@ export default function HomePage() {
                 <li><span className="dot" />Websites &amp; E-commerce</li>
                 <li><span className="dot" />Software testing &amp; QA</li>
               </ul>
+              <p className="svc-links">
+                <Link href="/services/crm-hrm-erp">CRM, HRMS &amp; ERP development</Link>
+                <Link href="/services/custom-web-applications">Custom web applications</Link>
+                <Link href="/services/mobile-app-development">Mobile app development</Link>
+              </p>
             </ServiceCard>
 
             <ServiceCard className="svc ai rv d1">
@@ -195,6 +200,10 @@ export default function HomePage() {
                 <li><span className="dot" />Analytics &amp; prediction models</li>
                 <li><span className="dot" />AI integrated into your software</li>
               </ul>
+              <p className="svc-links">
+                <Link href="/services/ai-ml-solutions">AI &amp; machine learning services</Link>
+                <Link href="/ai-solutions">AI products we&apos;ve built</Link>
+              </p>
             </ServiceCard>
           </div>
         </div>

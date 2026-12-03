@@ -128,3 +128,8 @@ html.route-services body{
 @media(prefers-reduced-motion:reduce){
 .route-services *, .route-services *::before, .route-services *::after{animation-duration:.01ms!important;transition-duration:.01ms!important;transition-delay:0s!important}
 }
+/* "See ... →" link under each slide (SEO batch 2F) */
+.route-services .slide-more{margin-top:22px}
+.route-services .slide-more a{display:inline-block;padding:4px 0;color:var(--fg);font-weight:600;text-decoration:underline;text-underline-offset:4px;transition:color 1s}
+.route-services .slide-more a:hover{text-decoration-thickness:2px}
+@media(max-width:760px){.route-services .slide-more{margin-top:14px;font-size:.92rem}}

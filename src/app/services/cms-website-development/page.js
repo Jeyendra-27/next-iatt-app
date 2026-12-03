@@ -6,6 +6,7 @@ import useScrollReveal from "@/hooks/useScrollReveal";
 import GridCanvas from "@/components/GridCanvas";
 import "./cms-website-development.css";
 import Footer from "@/components/Footer";
+import RelatedServices from "@/components/RelatedServices";
 
 const BLUE = [39, 66, 245];
 const SIGNAL = [255, 107, 53];
@@ -154,6 +155,8 @@ export default function CmsWebsiteDevelopmentPage() {
             ))}
           </div>
         </section>
+
+        <RelatedServices current="/services/cms-website-development" />
 
         <section className="cta-band rv">
           <h2>Need a website that works as hard as you do?</h2>

@@ -6,6 +6,7 @@ import useScrollReveal from "@/hooks/useScrollReveal";
 import GridCanvas from "@/components/GridCanvas";
 import "./ai-ml-solutions.css";
 import Footer from "@/components/Footer";
+import RelatedServices from "@/components/RelatedServices";
 
 const BLUE = [39, 66, 245];
 const SIGNAL = [255, 107, 53];
@@ -161,6 +162,8 @@ export default function AiMlSolutionsPage() {
             ))}
           </div>
         </section>
+
+        <RelatedServices current="/services/ai-ml-solutions" extra={[{ href: "/ai-solutions", label: "See AI products we've built" }]} />
 
         <section className="cta-band rv">
           <h2>Have a problem AI could solve?</h2>

@@ -183,3 +183,7 @@ html.route-solutions, html.route-solutions body{overflow:hidden}
 @media(prefers-reduced-motion:reduce){
 .route-solutions *, .route-solutions *::before, .route-solutions *::after{animation-duration:.01ms!important;transition-duration:.01ms!important;transition-delay:0s!important}
 }
+/* "How we build ... →" link under some project descriptions (SEO batch 2F) */
+.route-solutions .slide-more{margin:2px 0 12px}
+.route-solutions .slide-more a{display:inline-block;padding:4px 0;color:var(--fg);font-weight:600;font-size:.95rem;text-decoration:underline;text-underline-offset:4px;transition:color 1s}
+.route-solutions .slide-more a:hover{text-decoration-thickness:2px}

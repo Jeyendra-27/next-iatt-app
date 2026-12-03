@@ -48,6 +48,10 @@ html.route-web-ecommerce body{
 .route-web-ecommerce .chips{display:flex;flex-wrap:wrap;gap:9px;justify-content:center}
 .route-web-ecommerce .chip{font-size:.82rem;font-weight:600;padding:9px 16px;border-radius:99px;background:rgba(39,66,245,.08);border:1px solid rgba(39,66,245,.16);transition:all .3s}
 .route-web-ecommerce .chip:hover{background:var(--ac);color:#fff;transform:translateY(-2px)}
+.route-web-ecommerce .foot .more{opacity:0;animation:r_web_ecommerce_wRise .6s 1.3s cubic-bezier(.22,1,.36,1) both}
+.route-web-ecommerce .more{margin-top:14px;font-size:.92rem;color:var(--mut)}
+.route-web-ecommerce .more a{display:inline-block;padding:3px 0;color:var(--fg);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.route-web-ecommerce .more a:hover{color:var(--ac)}
 .route-web-ecommerce .cta{display:inline-flex;align-items:center;gap:9px;margin-top:22px;font-family:'Space Grotesk';font-weight:600;font-size:.95rem;padding:14px 28px;border-radius:10px;background:var(--fg);color:#fff;transition:all .35s}
 .route-web-ecommerce .cta:hover{background:var(--ac);transform:translateY(-3px);box-shadow:0 12px 30px rgba(39,66,245,.3)}
 .route-web-ecommerce .cta .arr{transition:transform .3s}

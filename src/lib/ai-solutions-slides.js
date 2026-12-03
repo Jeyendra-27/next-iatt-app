@@ -37,6 +37,7 @@ const slides = [
           <span class="indus"><span>Industry</span>Healthcare</span>
         </div>
         <div class="chips t t4" style="margin-top:16px" data-tech="Python,TensorFlow,FastAPI,React,PostgreSQL"></div>
+        <p class="slide-more t t4"><a href="/services/ai-ml-solutions">Our AI &amp; machine learning services&nbsp;<span aria-hidden="true">→</span></a></p>
       </div>
     </div>`,
   },
@@ -80,6 +81,7 @@ const slides = [
           <span class="indus"><span>Industry</span>Healthcare</span>
         </div>
         <div class="chips t t4" style="margin-top:16px" data-tech="Python,PyTorch,FastAPI,Next.js,MongoDB"></div>
+        <p class="slide-more t t4"><a href="/services/ai-ml-solutions">Our AI &amp; machine learning services&nbsp;<span aria-hidden="true">→</span></a></p>
       </div>
     </div>`,
   },
@@ -131,6 +133,7 @@ const slides = [
           <span class="indus"><span>Industry</span>Medicine</span>
         </div>
         <div class="chips t t4" style="margin-top:16px" data-tech="Python,PyTorch,OpenCV,React,AWS"></div>
+        <p class="slide-more t t4"><a href="/services/ai-ml-solutions">Our AI &amp; machine learning services&nbsp;<span aria-hidden="true">→</span></a></p>
       </div>
     </div>`,
   },
