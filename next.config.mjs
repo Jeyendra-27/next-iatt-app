@@ -45,6 +45,18 @@ const nextConfig = {
     formats: ['image/avif', 'image/webp'],
     qualities: [75],
   },
+  // Old URLs from the previous site (see REDIRECTS.md). permanent: true sends
+  // 308. Next.js strips a trailing slash first, so "/home/" takes two hops
+  // (/home/ -> /home -> /); the owner accepted this on 3 Dec 2026.
+  async redirects() {
+    return [
+      { source: '/home', destination: '/', permanent: true },
+      { source: '/index', destination: '/', permanent: true },
+      { source: '/about-us', destination: '/about', permanent: true },
+      { source: '/data-and-ai-services-2', destination: '/services/ai-ml-solutions', permanent: true },
+      { source: '/mobility-services', destination: '/services/mobile-app-development', permanent: true },
+    ];
+  },
   async headers() {
     return [{ source: '/:path*', headers: securityHeaders }];
   },
