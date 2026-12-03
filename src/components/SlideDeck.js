@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef } from "react";
+import { useCallback, useEffect, useMemo, useRef } from "react";
 import GridCanvas from "@/components/GridCanvas";
 import useSlideDeck from "@/hooks/useSlideDeck";
 
@@ -27,8 +27,9 @@ export default function SlideDeck({
   const { current, go, paletteRef, slideRefs } = useSlideDeck(palettes, deckOptions);
   const stageRef = useRef(null);
 
-  // resolve a palette slot ('fg' | 'ac') to a per-frame colour function
-  const col = (src) => () => paletteRef.current[src];
+  // resolve a palette slot ('fg' | 'ac') to a per-frame colour function.
+  // The getters are only called by GridCanvas's animation loop, never in render.
+  const col = useCallback((src) => () => paletteRef.current[src], [paletteRef]);
   const gridColors = {
     gap: grid.gap,
     radius: grid.radius,

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef } from "react";
 
 const DEVI = "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/";
 
@@ -36,35 +36,31 @@ const STACK = [
  * timing is assigned after mount to avoid a server/client hydration mismatch).
  */
 export default function TechGrid() {
-  const [cells, setCells] = useState(() =>
-    STACK.map(([name, path]) => ({ name, path, dur: "4s", del: "0s" }))
-  );
+  const gridRef = useRef(null);
 
+  // Give each icon its own random pace after mount (set on the DOM directly,
+  // so the server HTML and first client render stay identical).
   useEffect(() => {
-    setCells(
-      STACK.map(([name, path]) => ({
-        name,
-        path,
-        dur: `${(3.4 + Math.random() * 2.4).toFixed(2)}s`,
-        del: `${(-Math.random() * 3).toFixed(2)}s`,
-      }))
-    );
+    gridRef.current?.querySelectorAll(".tcell img").forEach((img) => {
+      img.style.setProperty("--dur", `${(3.4 + Math.random() * 2.4).toFixed(2)}s`);
+      img.style.setProperty("--del", `${(-Math.random() * 3).toFixed(2)}s`);
+    });
   }, []);
 
   return (
-    <div className="tech-grid rv" id="techGrid">
-      {cells.map((c) => (
-        <div className="tcell" key={c.name}>
+    <div className="tech-grid rv" id="techGrid" ref={gridRef}>
+      {STACK.map(([name, path]) => (
+        <div className="tcell" key={name}>
           <img
-            src={DEVI + c.path}
-            alt={c.name}
+            src={DEVI + path}
+            alt={name}
             loading="lazy"
-            style={{ "--dur": c.dur, "--del": c.del }}
+            style={{ "--dur": "4s", "--del": "0s" }}
             onError={(e) => {
               e.currentTarget.style.opacity = ".25";
             }}
           />
-          <span className="tname">{c.name}</span>
+          <span className="tname">{name}</span>
         </div>
       ))}
     </div>

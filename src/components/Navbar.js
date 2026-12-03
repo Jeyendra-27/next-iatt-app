@@ -45,12 +45,15 @@ export default function Navbar() {
   const onServicePage = pathname.startsWith("/services/");
   const onWorksPage = WORKS_PAGES.some((w) => pathname === w.href);
 
-  // Close everything on route change
-  useEffect(() => {
+  // Close everything on route change (adjusting state during render, as React
+  // recommends, instead of in an effect)
+  const [prevPath, setPrevPath] = useState(pathname);
+  if (pathname !== prevPath) {
+    setPrevPath(pathname);
     setOpen(false);
     setDdOpen(null);
     setDrawerSub(null);
-  }, [pathname]);
+  }
 
   // Prevent body scroll when mobile drawer is open
   useEffect(() => {

@@ -94,7 +94,6 @@ export default function useSlideDeck(palettes, opts = {}) {
         r.removeProperty(v)
       );
     };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   // wheel / keyboard / touch navigation

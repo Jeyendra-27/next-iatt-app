@@ -27,8 +27,11 @@ export default function GridCanvas({
   const canvasRef = useRef(null);
 
   // keep latest config in a ref so the animation loop always reads fresh values
-  const cfgRef = useRef();
-  cfgRef.current = { gap, radius, spotlight, link, coldCross, hotCross, crosshair, center };
+  // (updated after every render; declared first so it runs before the setup below)
+  const cfgRef = useRef(null);
+  useEffect(() => {
+    cfgRef.current = { gap, radius, spotlight, link, coldCross, hotCross, crosshair, center };
+  });
 
   useEffect(() => {
     const canvas = canvasRef.current;
