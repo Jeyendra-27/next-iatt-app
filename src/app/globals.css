@@ -186,7 +186,7 @@ nav a.nav-cta:hover .arr{transform:translateX(4px)}
 .legal-links { display: flex; gap: 18px; flex-wrap: wrap; }
 .legal-link {
   background: none; border: none; padding: 0; margin: 0;
-  font: inherit; color: inherit; cursor: pointer; opacity: 0.85;
+  font: inherit; color: inherit; cursor: pointer;
   transition: opacity 0.25s, color 0.25s;
 }
 .legal-link:hover { opacity: 1; color: #2742F5; text-decoration: underline; }
