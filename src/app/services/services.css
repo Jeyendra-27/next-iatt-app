@@ -133,3 +133,21 @@ html.route-services body{
 .route-services .slide-more a{display:inline-block;padding:4px 0;color:var(--fg);font-weight:600;text-decoration:underline;text-underline-offset:4px;transition:color 1s}
 .route-services .slide-more a:hover{text-decoration-thickness:2px}
 @media(max-width:760px){.route-services .slide-more{margin-top:14px;font-size:.92rem}}
+
+/* First slide on page load (SEO batch 3C): it is rendered already active in
+   the server HTML so its text counts for LCP straight away. The entrance is
+   replayed as a slide-only animation (no fade), with the original delays. */
+.route-services .slide.intro .t{animation:r_services_introT .8s cubic-bezier(.22,1,.36,1) both}
+.route-services .slide.intro .t1{animation-delay:.15s}
+.route-services .slide.intro .t2{animation-delay:.28s}
+.route-services .slide.intro .t3{animation-delay:.41s}
+.route-services .slide.intro .t4{animation-delay:.54s}
+.route-services .slide.intro .t5{animation-delay:.67s}
+.route-services .slide.intro.from-below .inner{animation:r_services_introInner 1s cubic-bezier(.22,1,.36,1) both}
+.route-services .slide.intro .art{animation:r_services_introArt .9s .3s cubic-bezier(.22,1,.36,1) both}
+@keyframes r_services_introT{from{transform:translateY(34px)}to{transform:translateY(0)}}
+@keyframes r_services_introInner{from{transform:translateY(60px)}to{transform:translateY(0)}}
+@keyframes r_services_introArt{from{opacity:0;transform:translateY(40px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+/* The description never had an entrance (its colour transition overrides the
+   .t one), so it stays still here too. */
+.route-services .slide.intro .desc{animation:none}

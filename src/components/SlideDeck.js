@@ -78,6 +78,9 @@ export default function SlideDeck({
   const active = current < 0 ? 0 : current;
   const pad = (x) => String(x).padStart(2, "0");
 
+  // Slide 0 is rendered already active (plus "intro", which replays its
+  // entrance as a slide-only CSS animation) so its text is visible in the
+  // server HTML and counts for LCP without waiting for JavaScript.
   // Build the slide sections ONCE. Because `slides` is stable, this memo returns
   // the same element references on every render, so React bails out of
   // reconciling the sections when the dots/counter update — leaving the
@@ -89,7 +92,7 @@ export default function SlideDeck({
         <section
           key={i}
           ref={(el) => (slideRefs.current[i] = el)}
-          className={["slide", s.extra].filter(Boolean).join(" ")}
+          className={["slide", s.extra, i === 0 && "active intro"].filter(Boolean).join(" ")}
           dangerouslySetInnerHTML={{ __html: s.html }}
         />
       )),

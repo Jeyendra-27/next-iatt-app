@@ -64,7 +64,9 @@ export default function useSlideDeck(palettes, opts = {}) {
     lockedRef.current = true;
     const slides = slideRefs.current;
 
-    slides[curRef.current]?.classList.remove("active");
+    // "intro" (first-load animation on slide 0) is dropped once it is left,
+    // so returning to slide 0 uses the normal transitions.
+    slides[curRef.current]?.classList.remove("active", "intro");
     if (useLeaving) {
       const old = curRef.current;
       slides[old]?.classList.add("leaving");

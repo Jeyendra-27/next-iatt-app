@@ -20,7 +20,7 @@ html.route-about body{font-family:var(--font-inter),sans-serif;background:var(--
 .route-about .rv.d3{transition-delay:.36s}
 .route-about .hero{padding:160px 0 70px;position:relative;overflow:hidden}
 .route-about .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
-.route-about .hero .eyebrow{display:inline-flex;align-items:center;gap:10px;margin-bottom:20px;opacity:0;animation:r_about_rise .7s .3s forwards}
+.route-about .hero .eyebrow{display:inline-flex;align-items:center;gap:10px;margin-bottom:20px;animation:r_about_riseV .7s .3s both}
 .route-about .hero .eyebrow::before{content:'';width:30px;height:1.5px;background:var(--blue)}
 .route-about .hero h1{font-size:clamp(2.5rem,5vw,4rem);line-height:1.05;letter-spacing:-.02em}
 .route-about .hero h1 .ln{display:block;overflow:hidden}
@@ -28,8 +28,10 @@ html.route-about body{font-family:var(--font-inter),sans-serif;background:var(--
 .route-about .hero h1 .ln:nth-child(1) span{animation-delay:.4s}
 .route-about .hero h1 .ln:nth-child(2) span{animation-delay:.52s}
 .route-about .hero h1 em{font-style:normal;color:var(--blue)}
-.route-about .hero p{margin-top:24px;max-width:460px;color:var(--muted);line-height:1.75;font-size:1.06rem;opacity:0;animation:r_about_rise .7s .8s forwards}
+.route-about .hero p{margin-top:24px;max-width:460px;color:var(--muted);line-height:1.75;font-size:1.06rem;animation:r_about_riseV .7s .8s both}
 @keyframes r_about_lift{to{transform:translateY(0)}}
+/* Visible from the first frame (SEO batch 3C): slide only, no fade, so hero text counts for LCP immediately. */
+@keyframes r_about_riseV{from{transform:translateY(20px)}to{transform:translateY(0)}}
 @keyframes r_about_rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
 .route-about .orbit{position:relative;opacity:0;animation:r_about_rise .9s .6s forwards}
 .route-about .orbit svg{width:100%;height:auto;overflow:visible}

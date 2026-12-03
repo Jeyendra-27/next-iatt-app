@@ -213,3 +213,17 @@ html.route-ai-solutions body{
 @media (max-width:360px), (max-width:760px) and (max-height:700px){
   .route-ai-solutions .slide-more{display:none}
 }
+
+/* First slide on page load (SEO batch 3C): rendered already active so its text
+   counts for LCP straight away; the entrance replays without the fade. */
+.route-ai-solutions .slide.intro .t{animation:r_ai_solutions_introT .8s cubic-bezier(.22,1,.36,1) both}
+.route-ai-solutions .slide.intro .t1{animation-delay:.34s}
+.route-ai-solutions .slide.intro .t2{animation-delay:.44s}
+.route-ai-solutions .slide.intro .t3{animation-delay:.54s}
+.route-ai-solutions .slide.intro .t4{animation-delay:.64s}
+.route-ai-solutions .slide.intro .devwrap{animation:r_ai_solutions_introDev .95s .1s cubic-bezier(.22,1,.36,1) both}
+@keyframes r_ai_solutions_introT{from{transform:translateY(28px)}to{transform:translateY(0)}}
+@keyframes r_ai_solutions_introDev{from{opacity:0;transform:translateY(-70px) rotateX(13deg) scale(.94)}to{opacity:1;transform:translateY(0) rotateX(0) scale(1)}}
+/* The description never had an entrance (its colour transition overrides the
+   .t one), so it stays still here too. */
+.route-ai-solutions .slide.intro .desc{animation:none}

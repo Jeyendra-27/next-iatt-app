@@ -21,12 +21,14 @@ html.route-web-ecommerce body{
   background-size:48px 48px;}
 .route-web-ecommerce #gridCanvas{position:fixed;inset:0;width:100vw;height:100vh;z-index:4;pointer-events:none}
 .route-web-ecommerce #page{position:fixed;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:38px;padding:104px 24px 40px;text-align:center}
-.route-web-ecommerce .head{position:relative;z-index:5;max-width:680px;opacity:0;animation:r_web_ecommerce_wRise .8s .25s cubic-bezier(.22,1,.36,1) both}
+.route-web-ecommerce .head{position:relative;z-index:5;max-width:680px;animation:r_web_ecommerce_wRiseV .8s .25s cubic-bezier(.22,1,.36,1) both}
 .route-web-ecommerce .head .eyebrow{display:inline-flex;align-items:center;gap:10px;margin-bottom:16px}
 .route-web-ecommerce .head .eyebrow::before, .route-web-ecommerce .head .eyebrow::after{content:'';width:24px;height:1.5px;background:var(--ac)}
 .route-web-ecommerce .head h1{font-size:clamp(1.9rem,4vw,3rem);line-height:1.1;letter-spacing:-.02em}
 .route-web-ecommerce .head h1 em{font-style:normal;color:var(--ac)}
 .route-web-ecommerce .head p{margin:16px auto 0;color:var(--mut);line-height:1.7;font-size:1.02rem;max-width:540px}
+/* Visible from the first frame (SEO batch 3C): slide only, no fade, so hero text counts for LCP immediately. */
+@keyframes r_web_ecommerce_wRiseV{from{transform:translateY(26px)}to{transform:translateY(0)}}
 @keyframes r_web_ecommerce_wRise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
 @keyframes r_web_ecommerce_wFade{from{opacity:0}to{opacity:1}}
 .route-web-ecommerce .row{position:relative;width:100vw;display:flex;align-items:center;overflow:hidden;

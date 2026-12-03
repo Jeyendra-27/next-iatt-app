@@ -32,7 +32,7 @@ html.route-crm-erp body{
 
 /* hero */
 .route-crm-erp .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center;margin:120px 0 70px;
-  opacity:0;animation:r_crm_rise .8s .1s cubic-bezier(.22,1,.36,1) both}
+  animation:r_crm_riseV .8s .1s cubic-bezier(.22,1,.36,1) both}
 .route-crm-erp .hero-copy{max-width:600px}
 .route-crm-erp .hero .eyebrow{display:inline-flex;align-items:center;gap:10px;margin-bottom:18px}
 .route-crm-erp .hero .eyebrow::before{content:'';width:26px;height:1.5px;background:var(--ac)}
@@ -95,6 +95,8 @@ html.route-crm-erp body{
 .route-crm-erp .systems .card:nth-child(2){transition-delay:.1s}
 .route-crm-erp .systems .card:nth-child(3){transition-delay:.2s}
 
+/* Visible from the first frame (SEO batch 3C): slide only, no fade, so hero text counts for LCP immediately. */
+@keyframes r_crm_riseV{from{transform:translateY(26px)}to{transform:translateY(0)}}
 @keyframes r_crm_rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
 
 /* ---------- responsive ---------- */

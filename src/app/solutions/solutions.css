@@ -187,3 +187,18 @@ html.route-solutions, html.route-solutions body{overflow:hidden}
 .route-solutions .slide-more{margin:2px 0 12px}
 .route-solutions .slide-more a{display:inline-block;padding:4px 0;color:var(--fg);font-weight:600;font-size:.95rem;text-decoration:underline;text-underline-offset:4px;transition:color 1s}
 .route-solutions .slide-more a:hover{text-decoration-thickness:2px}
+
+/* First slide on page load (SEO batch 3C): rendered already active so its text
+   counts for LCP straight away; the entrance replays without the fade. */
+.route-solutions .slide.intro .t{animation:r_solutions_introT .8s cubic-bezier(.22,1,.36,1) both}
+.route-solutions .slide.intro .t1{animation-delay:.18s}
+.route-solutions .slide.intro .t2{animation-delay:.3s}
+.route-solutions .slide.intro .t3{animation-delay:.42s}
+.route-solutions .slide.intro .t4{animation-delay:.54s}
+.route-solutions .slide.intro .t5{animation-delay:.66s}
+.route-solutions .slide.intro .devwrap{animation:r_solutions_introDev .95s .15s cubic-bezier(.22,1,.36,1) both}
+@keyframes r_solutions_introT{from{transform:translateY(34px)}to{transform:translateY(0)}}
+@keyframes r_solutions_introDev{from{opacity:0;transform:translateX(-26vw) scale(.9) rotate(-3deg)}to{opacity:1;transform:translateX(0) scale(1) rotate(0deg)}}
+/* The description never had an entrance (its colour transition overrides the
+   .t one), so it stays still here too. */
+.route-solutions .slide.intro .desc{animation:none}
