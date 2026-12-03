@@ -1,5 +1,10 @@
 const isDev = process.env.NODE_ENV === 'development';
 
+// Vercel preview and development deployments must never be indexed. Fails
+// safe: any other value, including a missing VERCEL_ENV, counts as production.
+// (Same rule as blockIndexing() in src/lib/site.js.)
+const blockIndexing = ['preview', 'development'].includes(process.env.VERCEL_ENV);
+
 // Content Security Policy, sent as Report-Only: browsers log violations in the
 // console but block nothing. Switch the header key to Content-Security-Policy
 // only after the live site has run without violations (see SEO-PLAN 1E).
@@ -24,6 +29,7 @@ const securityHeaders = [
   { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), payment=(), usb=()' },
   { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
   { key: 'Content-Security-Policy-Report-Only', value: csp },
+  ...(blockIndexing ? [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }] : []),
 ];
 
 /** @type {import('next').NextConfig} */

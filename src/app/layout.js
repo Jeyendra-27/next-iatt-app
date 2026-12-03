@@ -1,19 +1,17 @@
 import "./globals.css";
 import Navbar from "@/components/Navbar";
+import { SITE } from "@/lib/site";
 
-const SITE_URL = "https://www.iatsolutions.co";
-const HOME_TITLE =
-  "Custom Software & AI Development Company in Chennai | IAT Solutions";
-const HOME_DESC =
-  "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.";
-
+// Site-wide defaults. Each page sets its title, description, canonical, robots,
+// Open Graph and Twitter through buildMetadata() (src/lib/seo.js). No robots
+// default here: the 404 page gets Next.js's own noindex and nothing else.
 export const metadata = {
-  metadataBase: new URL(SITE_URL),
+  metadataBase: new URL(SITE.url),
   title: {
-    default: HOME_TITLE,
-    template: "%s — IAT Solutions",
+    default: SITE.defaultTitle,
+    template: `%s${SITE.titleSeparator}${SITE.name}`,
   },
-  description: HOME_DESC,
+  description: SITE.defaultDescription,
   icons: {
     icon: "/favicon.png",
     shortcut: "/favicon.png",
@@ -21,26 +19,19 @@ export const metadata = {
   },
   openGraph: {
     type: "website",
-    siteName: "IAT Solutions",
-    url: SITE_URL,
-    title: HOME_TITLE,
-    description: HOME_DESC,
-    locale: "en_US",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "IAT Solutions — Custom Software & AI Development in Chennai",
-      },
-    ],
+    siteName: SITE.name,
+    locale: SITE.locale,
+    images: [SITE.ogImage],
   },
   twitter: {
     card: "summary_large_image",
-    title: HOME_TITLE,
-    description: HOME_DESC,
-    images: ["/og-image.png"],
+    images: [SITE.ogImage.url],
   },
+};
+
+export const viewport = {
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({ children }) {

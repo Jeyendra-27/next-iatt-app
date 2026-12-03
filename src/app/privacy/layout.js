@@ -1,18 +1,23 @@
-export const metadata = {
+import { buildMetadata } from "@/lib/seo";
+import { PageJsonLd } from "@/components/seo/JsonLd";
+
+const PAGE = {
+  path: "/privacy",
   title: "Privacy Policy",
   description:
     "How IAT Solutions collects, uses, shares, and protects your personal information — covering the data we collect, cookies, your rights, and data security.",
-  alternates: {
-    canonical: "/privacy",
-  },
-  openGraph: {
-    title: "Privacy Policy — IAT Solutions",
-    description:
-      "How IAT Solutions collects, uses, shares, and protects your personal information.",
-    url: "/privacy",
-  },
+  // shorter description for social previews (unchanged from before)
+  ogDescription:
+    "How IAT Solutions collects, uses, shares, and protects your personal information.",
 };
 
+export const metadata = buildMetadata(PAGE);
+
 export default function PrivacyLayout({ children }) {
-  return children;
+  return (
+    <>
+      <PageJsonLd {...PAGE} />
+      {children}
+    </>
+  );
 }
