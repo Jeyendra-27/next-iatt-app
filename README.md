@@ -1,60 +1,160 @@
-# IAT Technologies — Next.js (App Router)
+# IAT Solutions website
 
-The original 7-page static site converted to a production Next.js app (JavaScript,
-App Router, plain CSS — no Tailwind). The design, layout, animations and
-responsive behaviour are preserved; the original CSS is reused as-is (scoped per
-route), and the imperative DOM scripts are reimplemented with React hooks/state.
+The website for IAT Solutions, a software development company in Chennai:
+https://www.iatsolutions.co. IAT Solutions is a child company of IAT
+Technologies, which runs its training division on its own site
+(iattechnologies.com). Training content belongs there, not here.
 
-## Run it
+Built with Next.js 16 (App Router), React 19, JavaScript (not TypeScript) and
+plain CSS. Hosted on Vercel, deployed from the `main` branch on GitHub.
+
+> **Every push to `main` goes live immediately.** There is no staging step, so
+> run the checks in [Before you push](#before-you-push) on a local production
+> build first.
+
+## Requirements
+
+- Node.js 24 (the version Vercel uses; pinned in `.nvmrc` and `package.json`
+  `engines`). With nvm: `nvm use`.
+- npm (the repo uses `package-lock.json`; don't add another lock file).
+
+## Run it locally
 
 ```bash
 npm install
-npm run dev      # http://localhost:3000
-# production:
-npm run build && npm start
+npm run dev                  # development server: http://localhost:3000
+npm run build && npm start   # production build, as it runs on Vercel
 ```
 
-## Add your images
+## Scripts
 
-No image assets were included. Drop them into `public/` at these exact paths
-(the code already points here):
+| Command | What it does |
+|---|---|
+| `npm run dev` | Development server with hot reload |
+| `npm run build` | Production build. Every page should be listed as `○ (Static)` |
+| `npm start` | Serves the production build on port 3000 |
+| `npm run lint` | ESLint (flat config in `eslint.config.mjs`). Must show 0 errors |
+| `npx tsc --noEmit -p jsconfig.json` | Type-check (uses the TypeScript installed with ESLint) |
 
-```
-public/images/iatt-logo.png            # navbar + footer logo
-public/images/placeholder-desktop.png  # web & e-commerce marquee
-public/images/Clients/…                # 13 home-page client logos (see public/images/README.txt)
-```
+## Environment variables
 
-Filenames are case-sensitive and must match exactly (including the space in
-`logo (1).png` and the double extension `Solara.png.webp`). Until the files are
-added you'll see broken-image icons in those spots — nothing else is affected.
-Fonts load from Google Fonts via a `<link>` in `src/app/layout.js`, so no font
-files are needed.
+None. The site needs no environment variables or API keys. The contact form
+posts straight to Formspree from the browser (endpoint in
+`src/components/ContactForm.js`, delivering to contact@iatsolutions.co).
+If a variable is ever added, document it here and in a committed
+`.env.example`, and set it in Vercel before deploying the code that reads it.
+Never commit `.env*` files.
+
+## Before you push
+
+1. `npm run build`, `npm run lint` and `npx tsc --noEmit -p jsconfig.json` all pass.
+2. Start the production build (`npm start`) and check the pages you changed, and
+   the most important ones (`/`, `/services`, `/services/crm-hrm-erp`,
+   `/services/custom-web-applications`): status 200, the correct title,
+   description and single H1, no `noindex`, and no console errors.
+3. Check the layout at 320, 375, 768, 1024 and 1440px wide (no sideways scroll).
+4. `git status`: stage files by name, and make sure nothing from `seo-data/`,
+   `.next/`, `node_modules/` or any `.env*` file is included.
+
+Don't send test messages through the contact form; test the live form after
+deploying.
 
 ## How it's organised
 
-- `src/app/layout.js` — root layout: `<html>`/`<body>`, Google Fonts, and the
-  shared `Navbar` (persists across routes).
-- `src/app/page.js` + `src/app/<route>/page.js` — one route per original HTML file.
-- `src/app/globals.css` — only the truly shared styles (reset, design tokens,
-  base body, navbar/footer chrome).
-- `src/app/<route>/<route>.css` — each page's original CSS, scoped under
-  `.route-<name>` / `html.route-<name>` and with keyframes namespaced so the
-  seven pages never collide.
-- `src/components/` — reusable pieces (GridCanvas, SlideDeck, Navbar, Footer,
-  ContactForm, and the home widgets).
-- `src/hooks/` — shared behaviour (route class, slide-deck engine, scroll reveal,
-  count-up).
-- `src/lib/` — verbatim slide/SVG markup extracted from the originals.
+```
+src/app/
+  layout.js              root layout: <html lang="en">, site-wide metadata, fonts,
+                         skip link, Navbar
+  page.js, home.css      home page
+  <route>/page.js        one folder per page ("use client" pages)
+  <route>/layout.js      that page's metadata (title, description)
+  <route>/<route>.css    that page's styles, scoped under .route-<name>
+  not-found.js           404 page (real 404 status, noindex)
+  error.js               error page shown if a page crashes
+  global-error.js        last-resort error page (replaces the whole layout)
+  sitemap.js             /sitemap.xml
+  robots.txt             /robots.txt
+  globals.css            shared styles: reset, tokens, navbar, footer, focus, skip link
+src/components/          Navbar, Footer, ContactForm, SlideDeck, GridCanvas, home widgets
+src/hooks/               useRouteClass, useSlideDeck, useScrollReveal, useCountUp
+src/lib/                 slide content for /services, /solutions, /ai-solutions
+public/                  images, favicon, og-image.png
+next.config.mjs          security headers (CSP is Report-Only for now)
+```
 
-## Route map
+Each page calls `useRouteClass("<name>")`, which adds `route-<name>` to `<html>`
+while the page is shown. Page CSS is scoped under that class, so styles don't
+leak between pages. Because the class sits on `<html>`, a rule like
+`.route-about a` also matches the navbar and skip link; keep page selectors
+specific.
 
-| Original file        | Route            |
-|----------------------|------------------|
-| index.html           | `/`              |
-| about.html           | `/about`         |
-| services.html        | `/services`      |
-| solutions.html       | `/solutions`     |
-| ai-solutions.html    | `/ai-solutions`  |
-| web-ecommerce.html   | `/web-ecommerce` |
-| contact.html         | `/contact`       |
+## Pages
+
+| URL | Folder |
+|---|---|
+| `/` | `src/app/page.js` |
+| `/about` | `src/app/about/` |
+| `/services` | `src/app/services/page.js` (slide deck) |
+| `/services/crm-hrm-erp` | `src/app/services/crm-hrm-erp/` |
+| `/services/mobile-app-development` | `src/app/services/mobile-app-development/` |
+| `/services/custom-web-applications` | `src/app/services/custom-web-applications/` |
+| `/services/cms-website-development` | `src/app/services/cms-website-development/` |
+| `/services/ai-ml-solutions` | `src/app/services/ai-ml-solutions/` |
+| `/services/software-testing-qa` | `src/app/services/software-testing-qa/` |
+| `/solutions` | `src/app/solutions/` (slide deck) |
+| `/ai-solutions` | `src/app/ai-solutions/` (slide deck) |
+| `/web-ecommerce` | `src/app/web-ecommerce/` |
+| `/contact` | `src/app/contact/` |
+| `/terms` | `src/app/terms/` |
+| `/privacy` | `src/app/privacy/` |
+
+URLs have no trailing slash (`/about/` redirects to `/about`), and the live
+host is `www.iatsolutions.co`.
+
+## Adding a page
+
+1. Pick one clear topic that no existing page already targets.
+2. Create `src/app/<lowercase-hyphenated-name>/` with `page.js` and `layout.js`.
+   Copy an existing service page as a starting point.
+3. In `layout.js`, export `metadata` with a unique `title` (the root layout adds
+   " — IAT Solutions") and a unique `description` (about 140–160 characters).
+4. In `page.js`: exactly one `<h1>`, then `<h2>`/`<h3>` in order; wrap the
+   content in `<main id="main" tabIndex={-1}>` with `<Footer />` after it; give
+   meaningful images descriptive `alt` text and decorative ones `alt=""`.
+5. Add the URL to `src/app/sitemap.js`.
+6. Link to it from the navbar and/or footer (`src/components/Navbar.js` and
+   `Footer.js` each have their own link lists) and from at least one related page.
+7. Run the checks in [Before you push](#before-you-push).
+
+## Removing or renaming a page
+
+URLs that Google has indexed must keep working. Never delete or rename a page
+without a permanent redirect to the closest matching page (not the home page by
+default):
+
+1. Add the redirect to `redirects()` in `next.config.mjs` with
+   `permanent: true`, pointing straight at the final URL.
+2. Record it in `REDIRECTS.md`.
+3. Remove the old URL from `sitemap.js`, the navbar, the footer and in-page links.
+4. Check that the old URL answers with one redirect to a page that returns 200.
+
+## Images
+
+Images live in `public/images/` and are served at `/images/...`. Don't rename
+or move existing files; their URLs may be indexed by Google Images or linked
+from elsewhere. Name new files in lowercase with hyphens
+(`crm-dashboard.png`). Client logos for the home page carousel are in
+`public/images/Clients/` and listed in `src/components/ClientsConveyor.js`.
+
+## Blog
+
+There's no blog yet. Don't add blog routes or placeholder posts until there is
+real content to publish.
+
+## SEO project documents
+
+The site is going through a staged SEO, performance and accessibility project.
+See `CLAUDE.md` (rules and project facts), `SEO-BASELINE.md` (how the site
+looked before any change), `SEO-PLAN.md` (planned batches), `REDIRECTS.md` and
+`DEPLOY-CHECKLIST.md`. Search Console exports go in `seo-data/`, which is
+gitignored and must never be committed.
