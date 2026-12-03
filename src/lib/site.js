@@ -10,7 +10,7 @@ export const SITE = {
   titleSeparator: " — ", // used by the title template: "%s — IAT Solutions"
   defaultTitle: "Custom Software & AI Development Company in Chennai | IAT Solutions",
   defaultDescription:
-    "IAT Solutions is a custom software development company in Chennai building web apps, mobile apps, and AI solutions for businesses that have outgrown off-the-shelf tools.",
+    "IAT Solutions builds custom software, web and mobile apps, CRM and ERP systems, and AI solutions for businesses in Chennai and worldwide.",
   email: "contact@iatsolutions.co",
   telephone: "+91 89256 71055",
   logo: { url: "/images/iatt-logo.png", width: 179, height: 198 },

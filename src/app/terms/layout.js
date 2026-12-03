@@ -5,7 +5,7 @@ const PAGE = {
   path: "/terms",
   title: "Terms & Conditions",
   description:
-    "The Terms & Conditions governing the use of the IAT Solutions website and services — covering acceptable use, intellectual property, engagements, liability, and governing law.",
+    "The Terms & Conditions for using the IAT Solutions website and services: acceptable use, intellectual property, engagements, liability and governing law.",
   // shorter description for social previews (unchanged from before)
   ogDescription:
     "The Terms & Conditions governing the use of the IAT Solutions website and services.",

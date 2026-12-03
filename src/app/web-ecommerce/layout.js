@@ -3,9 +3,9 @@ import { PageJsonLd } from "@/components/seo/JsonLd";
 
 const PAGE = {
   path: "/web-ecommerce",
-  title: "Web & E-commerce",
+  title: { absolute: "Website & E-commerce Projects | IAT Solutions" },
   description:
-    "Web and e-commerce development from IAT Solutions: fast, scalable online stores, checkout flows, and business websites built to convert.",
+    "Business websites and online stores built by IAT Solutions: fast, mobile-friendly sites and checkout flows that help businesses sell online.",
 };
 
 export const metadata = buildMetadata(PAGE);

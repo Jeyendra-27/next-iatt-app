@@ -105,3 +105,7 @@ html.route-about body{font-family:var(--font-inter),sans-serif;background:var(--
 .route-about .hero h1 .ln span{transform:none}
 .route-about .draw{stroke-dashoffset:0}
 }
+
+/* Link to the parent company in "Who we are" (SEO batch 4) */
+.route-about .who-text a.group-link{color:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:2px 0}
+.route-about .who-text a.group-link:hover{text-decoration-thickness:2px}

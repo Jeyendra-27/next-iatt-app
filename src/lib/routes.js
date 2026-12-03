@@ -9,7 +9,7 @@
 
 export const ROUTES = [
   { path: "/", name: "Home", lastModified: "2026-12-03" },
-  { path: "/about", name: "About", lastModified: "2026-07-12" },
+  { path: "/about", name: "About", lastModified: "2026-12-03" },
   { path: "/services", name: "Services", lastModified: "2026-12-03" },
   { path: "/contact", name: "Contact", lastModified: "2026-12-02" },
 

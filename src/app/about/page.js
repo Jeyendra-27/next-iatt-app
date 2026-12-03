@@ -102,6 +102,14 @@ export default function AboutPage() {
               When we hand something over, it&apos;s fast, documented, and built to
               grow with you — and we stay on to support it.
             </p>
+            <p>
+              IAT Solutions is the software company of the IAT Technologies group.
+              For training, visit{" "}
+              <a className="group-link" href="https://iattechnologies.com">
+                iattechnologies.com
+              </a>
+              .
+            </p>
           </div>
           <div className="who-art rv d1">
             <div className="float" dangerouslySetInnerHTML={{ __html: ABOUT_WHOART }} />

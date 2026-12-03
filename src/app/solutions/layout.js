@@ -3,9 +3,9 @@ import { PageJsonLd } from "@/components/seo/JsonLd";
 
 const PAGE = {
   path: "/solutions",
-  title: "Custom Solutions",
+  title: { absolute: "Custom Software Projects: CRM, HRMS & POS | IAT Solutions" },
   description:
-    "Explore IAT Solutions' custom works: CRM, HRMS, POS apps, inventory and safety systems, and more custom software built for logistics, healthcare, retail, and beyond.",
+    "Custom software IAT Solutions has built: CRM, HRMS, POS, inventory, bulk email, safety tracking and tutor management systems for logistics, retail and more.",
 };
 
 export const metadata = buildMetadata(PAGE);

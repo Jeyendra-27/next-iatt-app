@@ -29,7 +29,7 @@ export default function ServicesPage() {
   return (
     <div className="route-services">
       <main id="main" tabIndex={-1}>
-      <h1 className="sr-only">Our Services</h1>
+      <h1 className="sr-only">Software Development Services</h1>
       <SlideDeck
         slides={slides}
         grid={grid}

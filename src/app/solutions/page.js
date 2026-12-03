@@ -52,7 +52,7 @@ export default function SolutionsPage() {
   return (
     <div className="route-solutions">
       <main id="main" tabIndex={-1}>
-      <h1 className="sr-only">Our Work</h1>
+      <h1 className="sr-only">Our Work: Custom Software We&apos;ve Built</h1>
       <SlideDeck
         slides={slides}
         grid={grid}

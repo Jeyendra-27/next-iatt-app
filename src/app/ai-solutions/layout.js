@@ -3,9 +3,9 @@ import { PageJsonLd } from "@/components/seo/JsonLd";
 
 const PAGE = {
   path: "/ai-solutions",
-  title: "AI Solutions",
+  title: { absolute: "AI Projects: Medical Coding, Radiology & OCR | IAT Solutions" },
   description:
-    "Explore IAT Solutions' AI: OCR, NLP, computer vision, and more AI solutions built for logistics, healthcare, retail, and beyond.",
+    "AI software IAT Solutions has built: LabFlow AI for lab reports, medical coding automation and a radiology app, using OCR, NLP and computer vision.",
 };
 
 export const metadata = buildMetadata(PAGE);

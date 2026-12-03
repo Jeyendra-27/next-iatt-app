@@ -3,9 +3,9 @@ import { PageJsonLd } from "@/components/seo/JsonLd";
 
 const PAGE = {
   path: "/contact",
-  title: "Contact",
+  title: { absolute: "Contact IAT Solutions | Software Company in Guindy, Chennai" },
   description:
-    "Get in touch with IAT Solutions to discuss your custom software, mobile app, or AI project. Based in Chennai, working with clients everywhere.",
+    "Talk to IAT Solutions about custom software, mobile apps, CRM/ERP or AI. Visit our Guindy, Chennai office (Mon–Sat, 9:30–18:30) or work with us remotely.",
 };
 
 export const metadata = buildMetadata(PAGE);

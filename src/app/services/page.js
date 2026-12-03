@@ -6,9 +6,9 @@ import ServicesPage from "./services-page";
 // wrap the six /services/* pages.
 const PAGE = {
   path: "/services",
-  title: "Services",
+  title: { absolute: "Software Development Services in Chennai | IAT Solutions" },
   description:
-    "Custom software development services from IAT Solutions: web applications, mobile apps, AI solutions, and e-commerce builds tailored to your business.",
+    "Custom software development services: CRM, HRMS and ERP, web and mobile apps, AI/ML, CMS websites and software testing, for businesses in India and worldwide.",
 };
 
 export const metadata = buildMetadata(PAGE);
