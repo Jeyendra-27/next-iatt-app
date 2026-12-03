@@ -1,8 +1,10 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import Image from "next/image";
 
-const DEVI = "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/";
+// Devicon v2.15.1 (MIT), self-hosted in public/icons/devicon/.
+const DEVI = "/icons/devicon/";
 
 const STACK = [
   ["React", "react/react-original.svg"],
@@ -51,10 +53,11 @@ export default function TechGrid() {
     <div className="tech-grid rv" id="techGrid" ref={gridRef}>
       {STACK.map(([name, path]) => (
         <div className="tcell" key={name}>
-          <img
+          <Image
             src={DEVI + path}
             alt={name}
-            loading="lazy"
+            width={52}
+            height={52}
             style={{ "--dur": "4s", "--del": "0s" }}
             onError={(e) => {
               e.currentTarget.style.opacity = ".25";

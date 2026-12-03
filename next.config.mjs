@@ -15,7 +15,7 @@ const csp = [
   `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ''}`,
   "style-src 'self' 'unsafe-inline'",
   "font-src 'self'",
-  "img-src 'self' data: https://cdn.jsdelivr.net",
+  "img-src 'self' data:",
   "connect-src 'self' https://formspree.io",
   "form-action 'self' https://formspree.io",
   "frame-ancestors 'self'",

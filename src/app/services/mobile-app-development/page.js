@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import useRouteClass from "@/hooks/useRouteClass";
 import useScrollReveal from "@/hooks/useScrollReveal";
 import GridCanvas from "@/components/GridCanvas";
@@ -23,8 +24,8 @@ const APPS = [
       "Offline support",
     ],
     icon: (
-      <img
-        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apple/apple-original.svg"
+      <Image
+        src="/icons/devicon/apple/apple-original.svg"
         alt="Apple iOS logo"
         width={32}
         height={32}
@@ -41,8 +42,8 @@ const APPS = [
       "Wide device support",
     ],
     icon: (
-      <img
-        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg"
+      <Image
+        src="/icons/devicon/android/android-original.svg"
         alt="Android logo"
         width={32}
         height={32}

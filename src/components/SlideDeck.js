@@ -6,7 +6,8 @@ import GridCanvas from "@/components/GridCanvas";
 import useSlideDeck from "@/hooks/useSlideDeck";
 import { optimiseSlideImages } from "@/lib/slide-images";
 
-const DEVICON = "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/";
+// Devicon v2.15.1 (MIT), self-hosted in public/icons/devicon/.
+const DEVICON = "/icons/devicon/";
 
 /**
  * Generic full-screen slide deck used by /services, /solutions and
