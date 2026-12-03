@@ -11,17 +11,19 @@ const BLUE = [39, 66, 245];
 // List your screenshots here — one entry per image.
 // Put the files in /public/images/ and reference them with a leading slash.
 const CARDS = [
-  "/images/clinic.png",
-  "/images/century tool.png",
-  "/images/GCW.png",
-  "/images/kingmakers.png",
-  "/images/neotouch.png",
-  "/images/serenity wellness.png"
+  { src: "/images/clinic.png", name: "Clinic" },
+  { src: "/images/century tool.png", name: "Century Tool" },
+  { src: "/images/GCW.png", name: "GCW" },
+  { src: "/images/kingmakers.png", name: "Kingmakers IAS Academy" },
+  { src: "/images/neotouch.png", name: "Neotouch" },
+  { src: "/images/serenity wellness.png", name: "Serenity Wellness" },
 ];
 
-function Card({ img }) {
+// `copy` marks the second, duplicated set in the loop: hidden from screen
+// readers so each site is announced once.
+function Card({ card, copy }) {
   return (
-    <div className="site">
+    <div className="site" aria-hidden={copy || undefined}>
       <div className="site-bar">
         <i />
         <i />
@@ -29,7 +31,7 @@ function Card({ img }) {
         <span className="url" />
       </div>
       <div className="site-body">
-        <img className="site-img" src={img} alt="Website screenshot" />
+        <img className="site-img" src={card.src} alt={`${card.name} website screenshot`} />
       </div>
     </div>
   );
@@ -72,8 +74,8 @@ export default function WebEcommercePage() {
         {/* centered moving screenshots (left → right) */}
         <div className="row">
           <div className="track right" id="rowMid">
-            {loop.map((img, i) => (
-              <Card key={i} img={img} />
+            {loop.map((card, i) => (
+              <Card key={i} card={card} copy={i >= CARDS.length} />
             ))}
           </div>
         </div>

@@ -3,22 +3,23 @@
 import { useEffect, useRef } from "react";
 
 // Client logos — place these files in /public/images/Clients/ (exact names).
+// [file, client name used for the alt text]
 const CLIENTS = [
-  "apex-logo.jpg",
-  "Balckswan2.png",
-  "donbasco.png",
-  "e-royal.png",
-  "Kingmakers-IAS-Academy-logo.webp",
-  "sais.png",
-  "Sanleva.png",
-  "neopulse.avif",
-  "Lom.avif",
-  "TNQTech.png",
-  "Vesa.png",
-  "logo (1).png",
-  "envisage-logo.jpg",
-  "rapidbox.png",
-  "mindmax.png"
+  ["apex-logo.jpg", "Apex"],
+  ["Balckswan2.png", "Blackswan"],
+  ["donbasco.png", "Don Bosco"],
+  ["e-royal.png", "E-Royal"],
+  ["Kingmakers-IAS-Academy-logo.webp", "Kingmakers IAS Academy"],
+  ["sais.png", "SAIS"],
+  ["Sanleva.png", "Sanleva"],
+  ["neopulse.avif", "NeoPulse"],
+  ["Lom.avif", "Lom"],
+  ["TNQTech.png", "TNQ Tech"],
+  ["Vesa.png", "Vesa"],
+  ["logo (1).png", "Neotouch"],
+  ["envisage-logo.jpg", "Envisage"],
+  ["rapidbox.png", "Rapidbox"],
+  ["mindmax.png", "Mindmax"],
 ];
 
 const LOGO_W = 240;
@@ -95,13 +96,13 @@ export default function ClientsConveyor() {
   return (
     <div className="carousel" ref={carouselRef}>
       <div className="cstage" id="cstage" ref={stageRef}>
-        {CLIENTS.map((file, i) => (
+        {CLIENTS.map(([file, name], i) => (
           <div
             className="clogo"
             key={file}
             ref={(el) => (nodeRefs.current[i] = el)}
           >
-            <img src={`/images/Clients/${file}`} alt="Client logo" loading="lazy" />
+            <img src={`/images/Clients/${file}`} alt={`${name} logo`} loading="lazy" />
           </div>
         ))}
       </div>
