@@ -16,60 +16,6 @@ export const HOME_DECO_2 = `<svg class="deco spin-r" style="bottom:60px;left:3%"
     <circle cx="43" cy="43" r="3.5" fill="#FF6B35"/>
   </svg>`;
 
-export const HOME_BLUEPRINT = `<svg viewBox="0 0 520 420" xmlns="http://www.w3.org/2000/svg">
-        
-        <rect class="stroke" x="30" y="30" width="460" height="340" rx="12"/>
-        
-        <line class="stroke" x1="30" y1="78" x2="490" y2="78"/>
-        <circle class="stroke s" cx="56" cy="54" r="6"/>
-        <circle class="stroke" cx="80" cy="54" r="6"/>
-        <circle class="stroke" cx="104" cy="54" r="6"/>
-        
-        <line class="stroke" x1="140" y1="78" x2="140" y2="370"/>
-        <rect class="stroke b" x="52" y="102" width="66" height="12" rx="6"/>
-        <rect class="stroke" x="52" y="132" width="66" height="12" rx="6"/>
-        <rect class="stroke" x="52" y="162" width="66" height="12" rx="6"/>
-        <rect class="stroke" x="52" y="192" width="66" height="12" rx="6"/>
-        
-        <rect class="stroke b" x="166" y="104" width="186" height="124" rx="8"/>
-        <polyline class="stroke s" points="182,200 216,168 246,184 280,142 316,158 336,124"/>
-        
-        <rect class="stroke" x="368" y="104" width="98" height="124" rx="8"/>
-        <circle class="stroke b" cx="417" cy="150" r="24"/>
-        <line class="stroke" x1="390" y1="196" x2="444" y2="196"/>
-        <line class="stroke" x1="398" y1="210" x2="436" y2="210"/>
-        
-        <rect class="stroke" x="166" y="248" width="300" height="98" rx="8"/>
-        <line class="stroke" x1="166" y1="280" x2="466" y2="280"/>
-        <line class="stroke" x1="166" y1="312" x2="466" y2="312"/>
-
-        
-        <g class="fill">
-          <rect x="166" y="104" width="186" height="124" rx="8" fill="#E8EDFE"/>
-          <polyline points="182,200 216,168 246,184 280,142 316,158 336,124" fill="none" stroke="#FF6B35" stroke-width="2.5"/>
-          <circle cx="336" cy="124" r="4" fill="#FF6B35" class="pulse"/>
-        </g>
-        <g class="fill d2">
-          <circle cx="417" cy="150" r="24" fill="#2742F5"/>
-          <text x="417" y="156" text-anchor="middle" font-weight="700" font-size="14" fill="#fff" style="font-family:var(--font-grotesk)">AI</text>
-          <circle cx="417" cy="150" r="36" fill="none" stroke="#2742F5" stroke-width="1" stroke-dasharray="3 5" opacity=".55"/>
-          <circle r="3.5" fill="#FF6B35">
-            <animateMotion dur="5s" repeatCount="indefinite" path="M 417 114 A 36 36 0 1 1 416.99 114"/>
-          </circle>
-        </g>
-        <g class="fill d3">
-          <rect x="52" y="102" width="66" height="12" rx="6" fill="#2742F5"/>
-        </g>
-
-        
-        <text class="anno" x="30" y="396">FIG. 01 — CLIENT PLATFORM / SCALE 1:1</text>
-        <text class="anno" x="368" y="96">MODULE: INSIGHT</text>
-        <line class="stroke b" x1="490" y1="30" x2="510" y2="30"/>
-        <line class="stroke b" x1="490" y1="370" x2="510" y2="370"/>
-        <line class="stroke b" x1="510" y1="30" x2="510" y2="370"/>
-        <text class="anno" x="500" y="206" transform="rotate(90 500 206)">340 PX</text>
-      </svg>`;
-
 export const HOME_SVC_ICON_1 = `<svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#2742F5" stroke-width="1.8"><rect x="2" y="2" width="18" height="18" rx="3"/><path d="M8 8l-3 3 3 3M14 8l3 3-3 3"/></svg>`;
 
 export const HOME_SVC_ICON_2 = `<svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#FF6B35" stroke-width="1.8"><circle cx="11" cy="11" r="3"/><path d="M11 2v4M11 16v4M2 11h4M16 11h4M4.6 4.6l2.8 2.8M14.6 14.6l2.8 2.8M17.4 4.6l-2.8 2.8M7.4 14.6l-2.8 2.8"/></svg>`;

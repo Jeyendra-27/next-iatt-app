@@ -2,6 +2,7 @@ import { buildMetadata } from "@/lib/seo";
 import { SITE } from "@/lib/site";
 import { PageJsonLd } from "@/components/seo/JsonLd";
 import HomePage from "./home-page";
+import HomeHero from "@/components/HomeHero";
 
 const PAGE = {
   path: "/",
@@ -15,7 +16,7 @@ export default function Page() {
   return (
     <>
       <PageJsonLd {...PAGE} />
-      <HomePage />
+      <HomePage hero={<HomeHero />} />
     </>
   );
 }

@@ -1,6 +1,5 @@
 "use client";
 
-import { useEffect } from "react";
 import Link from "next/link";
 import useRouteClass from "@/hooks/useRouteClass";
 import useScrollReveal from "@/hooks/useScrollReveal";
@@ -15,9 +14,6 @@ import ClientsConveyor from "@/components/ClientsConveyor";
 import IndustriesSection from "@/components/IndustriesSection";
 import Footer from "@/components/Footer";
 import {
-  HOME_DECO_1,
-  HOME_DECO_2,
-  HOME_BLUEPRINT,
   HOME_SVC_ICON_1,
   HOME_SVC_ICON_2,
   HOME_SICON_1,
@@ -37,36 +33,10 @@ const RawC = ({ html }) => (
   <span style={{ display: "contents" }} dangerouslySetInnerHTML={{ __html: html }} />
 );
 
-const DRIFT = [
-  { left: "6%", dur: "15s", delay: "0s", ch: "+" },
-  { left: "22%", dur: "19s", delay: "4s", ch: "{ }" },
-  { left: "47%", dur: "13s", delay: "2s", ch: "+" },
-  { left: "68%", dur: "21s", delay: "7s", ch: "</>" },
-  { left: "88%", dur: "16s", delay: "1s", ch: "+" },
-  { left: "35%", dur: "24s", delay: "9s", ch: "▢" },
-];
-
-export default function HomePage() {
+export default function HomePage({ hero }) {
   useRouteClass("home");
   useScrollReveal(".rv");
   useCountUp();
-
-  // hero blueprint parallax (mouse-follow)
-  useEffect(() => {
-    const motionOK = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const hero = document.querySelector(".route-home .hero");
-    const bpSvg = document.querySelector(".route-home .bp svg");
-    if (!motionOK || !hero || !bpSvg) return;
-    const onMove = (e) => {
-      const r = hero.getBoundingClientRect();
-      const x = (e.clientX - r.left) / r.width - 0.5;
-      const y = (e.clientY - r.top) / r.height - 0.5;
-      bpSvg.style.transform = `translate(${x * 14}px, ${y * 10}px)`;
-      bpSvg.style.transition = "transform .25s ease-out";
-    };
-    hero.addEventListener("mousemove", onMove);
-    return () => hero.removeEventListener("mousemove", onMove);
-  }, []);
 
   return (
     <div className="route-home">
@@ -83,59 +53,8 @@ export default function HomePage() {
         center={{ color: SIGNAL, alpha: 0.9 }}
       />
 
-      {/* ---------------- HERO ---------------- */}
-      <section className="hero">
-        <RawC html={HOME_DECO_1} />
-        <RawC html={HOME_DECO_2} />
-        {DRIFT.map((d, i) => (
-          <span
-            key={i}
-            className="drift"
-            style={{ left: d.left, animationDuration: d.dur, animationDelay: d.delay }}
-          >
-            {d.ch}
-          </span>
-        ))}
-
-        <div className="wrap hero-grid">
-          <div>
-            <span className="eyebrow mono">Custom software · AI solutions</span>
-            <h1>
-              <span className="ln">
-                <span>Software built</span>
-              </span>
-              <span className="ln">
-                <span>
-                  to <span className="accent">your</span> exact
-                </span>
-              </span>
-              <span className="ln">
-                <span>blueprint.</span>
-              </span>
-            </h1>
-            <p>
-              Off-the-shelf tools force your business to bend. We design, engineer,
-              and ship custom software and AI systems that fit the way you actually
-              work.
-            </p>
-            <div className="hero-cta">
-              <a href="#contact" className="btn btn-solid">
-                Book a discovery call <span className="arr">→</span>
-              </a>
-              <Link href="/services" className="btn btn-line">
-                See what we build
-              </Link>
-            </div>
-          </div>
-
-          <div className="bp">
-            <div
-              className="bp-float"
-              dangerouslySetInnerHTML={{ __html: HOME_BLUEPRINT }}
-            />
-          </div>
-        </div>
-      </section>
+      {/* HERO: a Server Component passed in from page.js (src/components/HomeHero.js) */}
+      {hero}
 
       <Ticker />
 
