@@ -1,3 +1,31 @@
+const isDev = process.env.NODE_ENV === 'development';
+
+// Content Security Policy, sent as Report-Only: browsers log violations in the
+// console but block nothing. Switch the header key to Content-Security-Policy
+// only after the live site has run without violations (see SEO-PLAN 1E).
+// 'unsafe-inline' scripts are needed because every page is static (nonces
+// would force per-request rendering). 'unsafe-eval' is only for `next dev`.
+const csp = [
+  "default-src 'self'",
+  `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ''}`,
+  "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+  "font-src 'self' https://fonts.gstatic.com",
+  "img-src 'self' data: https://cdn.jsdelivr.net",
+  "connect-src 'self' https://formspree.io",
+  "form-action 'self' https://formspree.io",
+  "frame-ancestors 'self'",
+  "base-uri 'self'",
+  "object-src 'none'",
+].join('; ');
+
+const securityHeaders = [
+  { key: 'X-Content-Type-Options', value: 'nosniff' },
+  { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+  { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), payment=(), usb=()' },
+  { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+  { key: 'Content-Security-Policy-Report-Only', value: csp },
+];
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   // Strict Mode double-invokes effects in development, which makes the slide
@@ -5,6 +33,9 @@ const nextConfig = {
   // replayed animations). Turning it off makes dev match the original behaviour.
   reactStrictMode: false,
   output: 'standalone',
+  async headers() {
+    return [{ source: '/:path*', headers: securityHeaders }];
+  },
 };
 
 export default nextConfig;
