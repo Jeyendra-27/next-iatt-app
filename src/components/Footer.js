@@ -125,18 +125,25 @@ export default function Footer() {
       </div>
 
       {/* Decorative full-width wordmark: spans the whole footer (outside the
-          container) and is cropped by the footer's bottom edge. textLength
-          makes it fill the width exactly whatever font is loaded, and the
-          fixed viewBox reserves its height, so it can't shift the layout. */}
+          container) and is cropped by the footer's bottom edge.
+          Centring: the viewBox is fitted to the letters' real ink, not the
+          text's advance width. In Space Grotesk Bold at 144 units the ink runs
+          from 9.50 to 997.06 (the "I" and "S" have unequal built-in side
+          spacing), so the viewBox starts 7 units before the ink and ends 7
+          units after it: equal margins, in viewBox units, at every width.
+          textLength (the font's own advance width) keeps the fallback font
+          the same width while the web font loads, and the fixed viewBox
+          reserves the height, so nothing shifts. Baseline 106 in a 90-unit
+          box shows about 83% of the letter height. */}
       <svg
         className="sf-word"
-        viewBox="0 0 1000 90"
-        width="1000"
+        viewBox="2.5 0 1001.55 90"
+        width="1001.55"
         height="90"
         aria-hidden="true"
         focusable="false"
       >
-        <text x="0" y="115" textLength="1000" lengthAdjust="spacingAndGlyphs">
+        <text x="0" y="106" textLength="1001.7" lengthAdjust="spacingAndGlyphs">
           IAT SOLUTIONS
         </text>
       </svg>
