@@ -12,7 +12,6 @@ import Terminal from "@/components/Terminal";
 import TechGrid from "@/components/TechGrid";
 import ClientsConveyor from "@/components/ClientsConveyor";
 import IndustriesSection from "@/components/IndustriesSection";
-import Footer from "@/components/Footer";
 import {
   HOME_SVC_ICON_1,
   HOME_SVC_ICON_2,
@@ -33,7 +32,7 @@ const RawC = ({ html }) => (
   <span style={{ display: "contents" }} dangerouslySetInnerHTML={{ __html: html }} />
 );
 
-export default function HomePage({ hero }) {
+export default function HomePage({ hero, footer }) {
   useRouteClass("home");
   useScrollReveal(".rv");
   useCountUp();
@@ -280,7 +279,7 @@ export default function HomePage({ hero }) {
       </section>
 
       </main>
-      <Footer />
+      {footer}
     </div>
   );
 }

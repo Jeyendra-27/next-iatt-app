@@ -1,5 +1,6 @@
 import { buildMetadata } from "@/lib/seo";
 import { PageJsonLd } from "@/components/seo/JsonLd";
+import Footer from "@/components/Footer";
 
 const PAGE = {
   path: "/services/crm-hrm-erp",
@@ -15,6 +16,7 @@ export default function CrmHrmsErpLayout({ children }) {
     <>
       <PageJsonLd {...PAGE} />
       {children}
+      <Footer />
     </>
   );
 }

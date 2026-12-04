@@ -42,5 +42,8 @@ coverage/
 lighthouse-reports/
 screenshots/
 
+# design references from other sites (not ours to publish)
+design-ref/
+
 # Search Console exports (private business data)
 seo-data/

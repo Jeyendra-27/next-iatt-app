@@ -4,7 +4,6 @@ import useRouteClass from "@/hooks/useRouteClass";
 import GridCanvas from "@/components/GridCanvas";
 import ContactForm from "@/components/ContactForm";
 import "./contact.css";
-import Footer from "@/components/Footer";
 
 // Standard light-page grid (blue crosses, orange hot/center) — matches the original.
 const BLUE = [39, 66, 245];
@@ -140,7 +139,6 @@ export default function ContactPage() {
         </div>
       </div>
       </main>
-      <Footer />
     </div>
   );
 }

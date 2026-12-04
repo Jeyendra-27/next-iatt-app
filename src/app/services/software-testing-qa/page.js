@@ -5,7 +5,6 @@ import useRouteClass from "@/hooks/useRouteClass";
 import useScrollReveal from "@/hooks/useScrollReveal";
 import GridCanvas from "@/components/GridCanvas";
 import "./software-testing-qa.css";
-import Footer from "@/components/Footer";
 import RelatedServices from "@/components/RelatedServices";
 
 const BLUE = [39, 66, 245];
@@ -171,7 +170,6 @@ export default function SoftwareTestingQaPage() {
         </section>
       </div>
       </main>
-      <Footer />
     </div>
   );
 }

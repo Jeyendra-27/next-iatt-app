@@ -4,7 +4,6 @@ import Link from "next/link";
 import useRouteClass from "@/hooks/useRouteClass";
 import useScrollReveal from "@/hooks/useScrollReveal";
 import GridCanvas from "@/components/GridCanvas";
-import Footer from "@/components/Footer";
 import "../legal.css";
 
 const BLUE = [39, 66, 245];
@@ -188,7 +187,6 @@ export default function TermsPage() {
       </div>
 
       </main>
-      <Footer />
     </div>
   );
 }

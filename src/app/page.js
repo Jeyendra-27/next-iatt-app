@@ -3,6 +3,7 @@ import { SITE } from "@/lib/site";
 import { PageJsonLd } from "@/components/seo/JsonLd";
 import HomePage from "./home-page";
 import HomeHero from "@/components/HomeHero";
+import Footer from "@/components/Footer";
 
 const PAGE = {
   path: "/",
@@ -16,7 +17,7 @@ export default function Page() {
   return (
     <>
       <PageJsonLd {...PAGE} />
-      <HomePage hero={<HomeHero />} />
+      <HomePage hero={<HomeHero />} footer={<Footer />} />
     </>
   );
 }

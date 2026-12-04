@@ -51,8 +51,10 @@ h1,h2,h3,.display{font-family:var(--font-grotesk),sans-serif}
 a{color:inherit;text-decoration:none}
 ::selection{background:var(--blue);color:#fff}
 
-/* ---------- NAV — Apple liquid glass (consistent across site) ---------- */
-nav{
+/* ---------- NAV — Apple liquid glass (consistent across site) ----------
+   Scoped to the site navbar with :where(), which adds no specificity, so
+   other <nav> elements (the footer links) don't pick up the pill styles. */
+nav:where(.site-nav){
   position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:100;
   display:flex;align-items:center;justify-content:space-between;gap:30px;
   width:min(var(--container-max),calc(100% - 2 * var(--page-gutter)));padding:10px 12px 10px 22px;border-radius:99px;
@@ -71,13 +73,13 @@ nav{
   overflow:hidden;animation:navIn .7s .15s cubic-bezier(.22,1,.36,1) both;
 }
 /* rim lensing + top-light gloss */
-nav::after{
+nav:where(.site-nav)::after{
   content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;
   box-shadow:inset 0 0 0 1px rgba(255,255,255,.32),inset 0 0 16px 3px rgba(255,255,255,.20);
   background:radial-gradient(130% 220% at 50% -80%,rgba(255,255,255,.42),transparent 58%);
 }
 @keyframes navIn{from{transform:translateX(-50%) translateY(-140%)}to{transform:translateX(-50%) translateY(0)}}
-nav::before{
+nav:where(.site-nav)::before{
   content:'';position:absolute;top:0;left:-60%;width:38%;height:100%;
   background:linear-gradient(105deg,transparent,rgba(255,255,255,.55) 45%,rgba(255,255,255,.85) 50%,rgba(255,255,255,.55) 55%,transparent);
   transform:skewX(-18deg);animation:sheen 9s ease-in-out infinite;pointer-events:none;
@@ -92,16 +94,16 @@ nav::before{
 .nav-links a{padding:8px 13px;border-radius:99px;color:#0D1B33;white-space:nowrap;transition:background .3s,color .25s}
 .nav-links a:hover,.nav-links a.on{background:rgba(39,66,245,.1);color:#2742F5}
 
-nav a.nav-cta{position:relative;z-index:1;padding:10px 18px;border-radius:50px;background:#000000;color:#ffffff;font-family:var(--font-grotesk);font-weight:600;font-size:.85rem;white-space:nowrap;transition:all .3s;display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(0,0,0,0.05);box-shadow:0 4px 14px rgba(0,0,0,.05)}
-nav a.nav-cta:hover{background:#000000;color:#ffffff;transform:translateY(-1px);box-shadow:0 8px 22px rgba(0,0,0,.3)}
-nav a.nav-cta .arr{transition:transform .3s}
-nav a.nav-cta:hover .arr{transform:translateX(4px)}
+nav:where(.site-nav) a.nav-cta{position:relative;z-index:1;padding:10px 18px;border-radius:50px;background:#000000;color:#ffffff;font-family:var(--font-grotesk);font-weight:600;font-size:.85rem;white-space:nowrap;transition:all .3s;display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(0,0,0,0.05);box-shadow:0 4px 14px rgba(0,0,0,.05)}
+nav:where(.site-nav) a.nav-cta:hover{background:#000000;color:#ffffff;transform:translateY(-1px);box-shadow:0 8px 22px rgba(0,0,0,.3)}
+nav:where(.site-nav) a.nav-cta .arr{transition:transform .3s}
+nav:where(.site-nav) a.nav-cta:hover .arr{transform:translateX(4px)}
 
 /* ---------- RESPONSIVE: hide desktop nav links & CTA below 1040px ---------- */
 @media(max-width:1040px){
   .nav-links{display:none}
-  nav a.nav-cta-desktop{display:none !important}
-  nav{overflow:visible} /* allow burger to be clipped correctly */
+  nav:where(.site-nav) a.nav-cta-desktop{display:none !important}
+  nav:where(.site-nav){overflow:visible} /* allow burger to be clipped correctly */
 }
 
 /* ---------- HAMBURGER BUTTON ---------- */
@@ -189,89 +191,6 @@ nav a.nav-cta:hover .arr{transform:translateX(4px)}
   padding:14px 20px !important;border-radius:14px !important;
   font-size:.95rem !important;
 }
-
-/* ============================================================
-   LEGAL MODAL (Terms / Privacy) — paste into src/app/globals.css
-   Liquid-glass styling mirrors the navbar.
-   ============================================================ */
-
-/* the two clickable links in the footer copy row */
-.legal-links { display: flex; gap: 18px; flex-wrap: wrap; }
-.legal-link {
-  background: none; border: none; padding: 0; margin: 0;
-  font: inherit; color: inherit; cursor: pointer;
-  transition: opacity 0.25s, color 0.25s;
-}
-.legal-link:hover { opacity: 1; color: #2742F5; text-decoration: underline; }
-
-/* dimmed, slightly blurred backdrop */
-.legal-overlay {
-  position: fixed; inset: 0; z-index: 1000;
-  display: flex; align-items: center; justify-content: center; padding: 24px;
-  background: rgba(8, 14, 28, 0.55);
-  -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
-  animation: legalFade 0.25s ease;
-}
-@keyframes legalFade { from { opacity: 0; } to { opacity: 1; } }
-
-/* the glass panel — same recipe as the navbar */
-.legal-modal {
-  width: min(720px, 100%); max-height: 76vh;
-  display: flex; flex-direction: column;
-  border-radius: 22px; overflow: hidden; color: #0D1B33;
-  background: linear-gradient(135deg, rgba(255,255,255,0.78), rgba(255,255,255,0.6));
-  -webkit-backdrop-filter: blur(24px) saturate(180%);
-  backdrop-filter: blur(24px) saturate(180%);
-  border: 1px solid rgba(255,255,255,0.7);
-  box-shadow: 0 24px 60px rgba(13,27,51,0.32),
-              inset 0 1px 1px rgba(255,255,255,0.85),
-              inset 0 -1px 2px rgba(13,27,51,0.05);
-  animation: legalPop 0.3s cubic-bezier(.22,1,.36,1);
-}
-@keyframes legalPop {
-  from { transform: translateY(16px) scale(0.98); opacity: 0; }
-  to   { transform: none; opacity: 1; }
-}
-
-/* fixed header with title + close button */
-.legal-modal-head {
-  display: flex; align-items: center; justify-content: space-between; gap: 16px;
-  padding: 20px 26px; border-bottom: 1px solid rgba(13,27,51,0.1);
-  flex-shrink: 0;
-}
-.legal-modal-head h3 {
-  font-family: var(--font-grotesk), sans-serif; font-size: 1.3rem; font-weight: 700; margin: 0;
-}
-.legal-close {
-  width: 38px; height: 38px; flex-shrink: 0; border-radius: 50%;
-  border: 1px solid rgba(13,27,51,0.15); background: rgba(255,255,255,0.5);
-  color: #0D1B33; font-size: 1.4rem; line-height: 1; cursor: pointer;
-  display: flex; align-items: center; justify-content: center; transition: all 0.25s;
-}
-.legal-close:hover {
-  background: #2742F5; color: #fff; border-color: #2742F5; transform: rotate(90deg);
-}
-
-/* scrollable content area */
-.legal-modal-body { padding: 24px 26px 30px; overflow-y: auto; }
-.legal-modal-body h4 {
-  font-family: var(--font-grotesk), sans-serif; font-size: 1.02rem; margin: 22px 0 8px;
-}
-.legal-modal-body h4:first-of-type { margin-top: 0; }
-.legal-modal-body p {
-  font-size: 0.92rem; line-height: 1.7; color: rgba(13,27,51,0.8); margin-bottom: 12px;
-}
-.legal-modal-body .legal-updated {
-  font-size: 0.8rem; color: rgba(13,27,51,0.55); margin-bottom: 18px;
-}
-
-@media (max-width: 600px) {
-  .legal-overlay { padding: 14px; }
-  .legal-modal { max-height: 82vh; }
-  .legal-modal-head { padding: 16px 18px; }
-  .legal-modal-body { padding: 18px; }
-}
-
 
 /* visually-hidden heading (kept for screen readers + SEO structure) */
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
@@ -367,13 +286,15 @@ main:focus{outline:none}
 
 /* Fallback where backdrop-filter is unsupported: solidify the glass */
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
-  nav{background:rgba(255,255,255,.88)}
+  nav:where(.site-nav){background:rgba(255,255,255,.88)}
   .nav-dd-menu{background:rgba(255,255,255,.94)}
   .nav-drawer{background:rgba(255,255,255,.96)}
 }
 /* ============================================================
-   FOOTER — link columns on top, giant brand signature at the
-   bottom, slim copyright/legal row underneath.
+   FOOTER — full-width band. Inside the site container: a statement
+   + contact block (left third) beside three link columns (right two
+   thirds), then a left-aligned bottom bar. Below it, a decorative
+   wordmark spans the full width and is cropped by the footer edge.
    ============================================================ */
 .site-foot{
   position:relative;z-index:2;
@@ -381,80 +302,87 @@ main:focus{outline:none}
   border-top:1px solid var(--line);
   overflow:hidden;
 }
-.sf-wrap{max-width:var(--container);margin:0 auto;padding:72px var(--page-gutter) 28px}
+.sf-wrap{max-width:var(--container);margin:0 auto;padding:clamp(56px,7vw,104px) var(--page-gutter) 0}
 
-/* --- top: blurb + link columns --- */
+/* --- top: intro (1/3) + link columns (2/3); their tops line up --- */
 .sf-top{
-  display:grid;
-  grid-template-columns:repeat(4, 1fr);
-  align-items:start;
-  gap:44px;
-  margin-bottom:84px;
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);
+  gap:clamp(32px,5vw,80px);align-items:start;
 }
-.sf-blurb small{
-  display:block;max-width:260px;
-  font-size:.92rem;line-height:1.7;color:var(--muted);
+.sf-statement{
+  font-family:var(--font-grotesk),sans-serif;font-weight:600;
+  font-size:clamp(1.45rem,1.1rem + 1.2vw,2.1rem);line-height:1.2;letter-spacing:-.015em;
+  color:var(--ink);max-width:20em;
 }
+.sf-contact{margin-top:clamp(24px,3vw,40px);max-width:30rem}
+.site-foot .sf-email{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  min-height:48px;padding:4px 0 8px;border-bottom:1.5px solid var(--ink);
+  font-size:1.05rem;font-weight:500;color:var(--ink);overflow-wrap:anywhere;
+  transition:color .25s,border-color .25s;
+}
+.sf-email .arr{flex-shrink:0;transition:transform .3s}
+.site-foot .sf-email:hover{color:var(--blue);border-color:var(--blue)}
+.sf-email:hover .arr{transform:translateX(4px)}
+.sf-details{list-style:none;margin-top:12px;font-size:.92rem;line-height:1.65;color:var(--muted)}
+.sf-details li + li{margin-top:6px}
+.sf-details address{font-style:normal}
+.site-foot .sf-details a{display:inline-flex;align-items:center;min-height:44px;font-weight:500;color:var(--ink);transition:color .25s}
+.site-foot .sf-details a:hover{color:var(--blue)}
+
+/* --- link columns: three equal columns, evenly spaced links --- */
+.sf-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,48px)}
 .sf-head{
-  display:block;margin-bottom:16px;
-  font-family:var(--font-grotesk),sans-serif;font-weight:600;font-size:1.05rem;
-  color:var(--ink);
+  /* line-height matches the statement's first line so the tops align */
+  font-family:var(--font-mono),monospace;font-size:.78rem;font-weight:500;
+  letter-spacing:.14em;text-transform:uppercase;line-height:2.2;
+  color:var(--ink);margin-bottom:clamp(8px,1.4vw,18px);
 }
 .sf-col ul{list-style:none}
-.sf-col li{margin-bottom:10px}
-.sf-col a{
-  font-size:.92rem;font-weight:500;color:var(--muted);
+/* .site-foot prefix: beats the route rules like ".route-about a{color:inherit}" */
+.site-foot .sf-col a{
+  display:inline-flex;align-items:center;min-height:44px;min-width:44px;
+  font-size:.95rem;font-weight:500;line-height:1.35;color:var(--ink);
   transition:color .25s;
 }
-.sf-col a:hover{color:var(--blue)}
+.site-foot .sf-col a:hover{color:var(--blue)}
 
-/* --- giant brand signature --- */
-.sf-brand{
-  display:flex;align-items:center;gap:clamp(14px,3vw,34px);
-  width:100%;margin-bottom:56px;
-  color:var(--ink);
-}
-.sf-brand-mark{
-  width:clamp(52px,9vw,120px);height:clamp(52px,9vw,120px);
-  object-fit:contain;flex-shrink:0;
-  transition:transform .5s cubic-bezier(.22,1,.36,1);
-}
-.sf-brand-word{
-  flex:1;min-width:0;width:100%;height:auto;display:block;
-  transition:color .3s;
-}
-.sf-brand-text{
-  font-family:var(--font-grotesk),sans-serif;font-weight:700;
-  font-size:96px;letter-spacing:-.04em;
-  fill:currentColor;
-}
-.sf-brand:hover .sf-brand-mark{transform:rotate(-8deg) scale(1.05)}
-.sf-brand:hover .sf-brand-word{color:var(--blue)}
-
-/* --- bottom row --- */
+/* --- bottom bar: small items in one left-aligned row --- */
 .sf-bottom{
-  display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;
-  padding-top:22px;border-top:1px solid var(--line);
+  display:flex;align-items:center;flex-wrap:wrap;gap:0 24px;
+  margin-top:clamp(64px,9vw,128px);
   font-size:.85rem;color:var(--muted);
 }
-.sf-legal{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
-.sf-legal .legal-link{color:var(--muted)}
-.sf-socials{display:flex;align-items:center;gap:16px}
-.sf-soc{color:var(--muted);display:flex;transition:color .25s,transform .25s}
-.sf-soc:hover{color:var(--blue);transform:translateY(-2px)}
+.site-foot .sf-legal{display:inline-flex;align-items:center;min-height:44px;color:var(--muted);transition:color .25s}
+.site-foot .sf-legal:hover{color:var(--blue);text-decoration:underline}
+.sf-socials{display:flex;align-items:center;gap:4px;margin-left:auto}
+.site-foot .sf-soc{
+  display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;
+  color:var(--muted);transition:color .25s,transform .25s;
+}
+.site-foot .sf-soc:hover{color:var(--blue);transform:translateY(-2px)}
 .sf-soc svg{width:20px;height:20px;fill:currentColor;display:block}
 
-/* --- responsive --- */
-@media(max-width:960px){
-  .sf-top{grid-template-columns:1fr 1fr;gap:36px;margin-bottom:64px}
-  .sf-blurb{grid-column:1 / -1}
-  .sf-blurb small{max-width:420px}
+/* --- full-width wordmark (decorative, cropped at the bottom edge) --- */
+.sf-word{
+  display:block;width:100%;height:auto;
+  margin-top:clamp(20px,4vw,56px);
+  color:var(--ink);pointer-events:none;user-select:none;
 }
-@media(max-width:560px){
-  .sf-wrap{padding:56px var(--page-gutter) 22px}
-  .sf-top{grid-template-columns:1fr;gap:30px;margin-bottom:52px}
-  .sf-brand{margin-bottom:40px}
-  .sf-bottom{flex-direction:column;align-items:flex-start;gap:10px}
+.sf-word text{font-family:var(--font-grotesk),sans-serif;font-weight:700;font-size:144px;fill:currentColor}
+
+/* --- responsive --- */
+@media(max-width:1023px){
+  .sf-top{grid-template-columns:minmax(0,1fr)}
+  .sf-statement{max-width:24em}
+}
+@media(max-width:767px){
+  /* services run full width; the two short columns sit side by side */
+  .sf-cols{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}
+  .sf-cols .sf-col:first-child{grid-column:1 / -1}
+  .sf-bottom{column-gap:20px}
+  .sf-bottom > span{flex-basis:100%}
+  .sf-socials{margin-left:-11px}
 }
 
 /* ============================================================

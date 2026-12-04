@@ -1,5 +1,6 @@
 import { buildMetadata } from "@/lib/seo";
 import { PageJsonLd } from "@/components/seo/JsonLd";
+import Footer from "@/components/Footer";
 
 const PAGE = {
   path: "/privacy",
@@ -18,6 +19,7 @@ export default function PrivacyLayout({ children }) {
     <>
       <PageJsonLd {...PAGE} />
       {children}
+      <Footer />
     </>
   );
 }

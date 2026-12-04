@@ -137,7 +137,7 @@ export default function Navbar() {
 
   return (
     <>
-      <nav>
+      <nav className="site-nav">
         <Link href="/" className="logo">
           <Image
             src="/images/iatt-logo.png"

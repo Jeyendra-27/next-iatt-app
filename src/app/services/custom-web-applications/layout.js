@@ -1,5 +1,6 @@
 import { buildMetadata } from "@/lib/seo";
 import { PageJsonLd } from "@/components/seo/JsonLd";
+import Footer from "@/components/Footer";
 
 const PAGE = {
   path: "/services/custom-web-applications",
@@ -15,6 +16,7 @@ export default function WebAppsLayout({ children }) {
     <>
       <PageJsonLd {...PAGE} />
       {children}
+      <Footer />
     </>
   );
 }

@@ -6,7 +6,6 @@ import useRouteClass from "@/hooks/useRouteClass";
 import useScrollReveal from "@/hooks/useScrollReveal";
 import GridCanvas from "@/components/GridCanvas";
 import "./mobile-app-development.css";
-import Footer from "@/components/Footer";
 import RelatedServices from "@/components/RelatedServices";
 
 const INK = [13, 27, 51];
@@ -231,7 +230,6 @@ export default function MobileAppDevelopmentPage() {
         </section>
       </div>
       </main>
-      <Footer />
     </div>
   );
 }
