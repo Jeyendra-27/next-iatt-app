@@ -160,26 +160,37 @@ a{color:inherit;text-decoration:none}
 }
 .site-nav.is-open .nav-panel{visibility:visible;transition-delay:0s}
 .nav-groups{
-  display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:8px 32px;
-  padding-top:14px;border-top:1px solid rgba(13,27,51,.1);
+  display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:8px 40px;
+  padding-top:18px;border-top:1px solid rgba(13,27,51,.1);
 }
 .nav-panel ul{list-style:none}
+/* tuck each list close under its heading (the 44px+ tap height already
+   adds space above the first item's text) */
+.nav-group ul{margin-top:-4px}
 .site-header .nav-panel li > a{
   display:flex;align-items:center;min-height:44px;margin:0 -10px;padding:6px 10px;border-radius:10px;
   font-size:.95rem;font-weight:500;line-height:1.3;color:var(--ink);
   transition:background-color .2s,color .2s;
 }
-.site-header .nav-main li > a{font-family:var(--font-grotesk),sans-serif;font-size:1.3rem;font-weight:600;letter-spacing:-.01em}
+/* Menu hierarchy (all weights already loaded):
+   - group headings ("Our Services", "Our Works"): Space Grotesk 700, the
+     largest text, about 1.35-1.45x the items, with a rule underneath
+   - top-level links (Home, About Us...): Space Grotesk 600, a step below
+     the headings and without the rule, so they read as destinations
+   - group items: Inter 400, smaller, in a softer navy (#26344F) that still
+     keeps 5:1+ over the darkest frosted glass */
+.site-header .nav-main li > a{font-family:var(--font-grotesk),sans-serif;font-size:clamp(1.1rem,1rem + .35vw,1.2rem);font-weight:600;letter-spacing:-.01em}
+.site-header .nav-group li > a{font-size:clamp(.9rem,.86rem + .15vw,.95rem);font-weight:400;color:#26344F}
 /* hover/current: ink text on a light blue tint (blue text can't keep 4.5:1
    on see-through glass over dark pages); the current page also gets a bar */
 .site-header .nav-panel li > a:hover,.site-header .nav-panel li > a[aria-current="page"]{background:rgba(39,66,245,.12);color:var(--ink)}
 .site-header .nav-panel li > a[aria-current="page"]{box-shadow:inset 3px 0 0 #1F36C7}
 .nav-group-title{
-  /* group labels: Space Grotesk 700 (already loaded; the mono font's
-     heaviest loaded weight is 500), about 1.15-1.25x the old .72rem */
-  display:flex;align-items:center;min-height:40px;
-  font-family:var(--font-grotesk),sans-serif;font-size:clamp(.84rem,.8rem + .2vw,.9rem);font-weight:700;
-  letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;
+  /* a styled <p> linked to its list by aria-labelledby, not an <h2>: the
+     navbar comes before each page's H1 on every page */
+  display:block;padding:0 0 7px;border-bottom:1.5px solid rgba(13,27,51,.16);
+  font-family:var(--font-grotesk),sans-serif;font-size:clamp(1.25rem,1.1rem + .5vw,1.375rem);font-weight:700;
+  line-height:1.2;letter-spacing:-.01em;white-space:nowrap;
   color:var(--ink);
 }
 .nav-foot{
@@ -214,9 +225,10 @@ a{color:inherit;text-decoration:none}
     height:calc(100dvh - var(--nav-top) - var(--page-gutter));
   }
   .nav-panel{flex:1;padding:4px 20px 20px}
-  .nav-groups{grid-template-columns:1fr;gap:18px}
-  .site-header .nav-main li > a{font-size:1.45rem;min-height:52px}
-  .site-header .nav-panel .nav-group li > a{font-size:1.02rem;min-height:48px}
+  .nav-groups{grid-template-columns:1fr;gap:32px}
+  .site-header .nav-main li > a{font-size:1.3rem;min-height:52px}
+  .site-header .nav-panel .nav-group li > a{font-size:1rem;min-height:48px}
+  .nav-group-title{font-size:1.35rem}
   .nav-foot{justify-content:stretch}
   .site-header .nav-cta{flex:1;justify-content:center;min-height:52px}
 }
