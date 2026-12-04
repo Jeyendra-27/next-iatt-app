@@ -28,7 +28,7 @@ html.route-services body{
 }
 .route-services .slide.active{opacity:1;visibility:visible;pointer-events:auto}
 .route-services .inner{
-  width:min(1180px,100%);padding:0 48px;display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center;
+  width:min(var(--container),100%);padding:0 var(--page-gutter);display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center;
 }
 .route-services .bignum{
   position:absolute;top:10vh;right:4vw;font-family:var(--font-grotesk);font-weight:700;
@@ -89,7 +89,7 @@ html.route-services body{
 .route-services #hud{
   position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:50;
   display:flex;align-items:center;justify-content:space-between;gap:30px;
-  width:min(1100px,calc(100% - 36px));padding:11px 22px;
+  width:min(var(--container-max),calc(100% - 2 * var(--page-gutter)));padding:11px 22px;
   border-radius:99px;
   background:linear-gradient(135deg,rgba(255,255,255,.2),rgba(255,255,255,.05));
   -webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);
@@ -113,7 +113,7 @@ html.route-services body{
 .route-services .slide.from-below .inner{transform:translateY(60px)}
 .route-services .slide.active .inner{transform:translateY(0)}
 @media(max-width:920px){
-.route-services .inner{grid-template-columns:1fr;gap:36px;padding:0 28px;padding-top:64px}
+.route-services .inner{grid-template-columns:1fr;gap:36px;padding-top:64px}
 .route-services .art{max-width:420px;margin:0 auto}
 .route-services .bignum{top:auto;bottom:8vh;right:6vw}
 .route-services #hint span{display:none}
@@ -124,6 +124,10 @@ html.route-services body{
 /* Phones: make the feature chips/tags much smaller */
 .route-services .chips{gap:6px}
 .route-services .chip{font-size:.30rem;padding:5px 10px}
+/* the 7 progress dots shrink so the counter, dots and scroll icon fit inside the bar */
+.route-services #hud{gap:14px}
+.route-services #dots{flex:1;min-width:0;gap:6px;justify-content:center}
+.route-services .dot{flex:0 1 34px;min-width:0}
 }
 @media(prefers-reduced-motion:reduce){
 .route-services *, .route-services *::before, .route-services *::after{animation-duration:.01ms!important;transition-duration:.01ms!important;transition-delay:0s!important}

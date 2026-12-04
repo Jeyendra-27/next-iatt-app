@@ -20,7 +20,7 @@ html.route-web-ecommerce body{
   background-image:linear-gradient(var(--gridl) 1px,transparent 1px),linear-gradient(90deg,var(--gridl) 1px,transparent 1px);
   background-size:48px 48px;}
 .route-web-ecommerce #gridCanvas{position:fixed;inset:0;width:100vw;height:100vh;z-index:4;pointer-events:none}
-.route-web-ecommerce #page{position:fixed;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:38px;padding:104px 24px 40px;text-align:center}
+.route-web-ecommerce #page{position:fixed;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:38px;padding:104px var(--page-gutter) 40px;text-align:center}
 .route-web-ecommerce .head{position:relative;z-index:5;max-width:680px;animation:r_web_ecommerce_wRiseV .8s .25s cubic-bezier(.22,1,.36,1) both}
 .route-web-ecommerce .head .eyebrow{display:inline-flex;align-items:center;gap:10px;margin-bottom:16px}
 .route-web-ecommerce .head .eyebrow::before, .route-web-ecommerce .head .eyebrow::after{content:'';width:24px;height:1.5px;background:var(--ac)}
@@ -103,7 +103,7 @@ html.route-web-ecommerce body{
 .route-web-ecommerce .v-prod .info em.s{width:55%;background:#AAB4CE}
 .route-web-ecommerce .v-prod .info u{display:block;margin-top:12px;width:60%;height:14px;border-radius:7px;background:var(--c)}
 @media(max-width:760px){
-.route-web-ecommerce #page{gap:24px;padding:92px 18px 28px}
+.route-web-ecommerce #page{gap:24px;padding:92px var(--page-gutter) 28px}
 .route-web-ecommerce .site{width:260px}
 .route-web-ecommerce .site-body{height:150px}
 .route-web-ecommerce .nlink{padding:8px 9px;font-size:.62rem}

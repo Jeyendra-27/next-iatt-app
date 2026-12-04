@@ -26,7 +26,7 @@ html.route-ai-ml body{
 .route-ai-ml #gridCanvas{position:fixed;inset:0;width:100vw;height:100vh;z-index:1;pointer-events:none}
 
 /* content column (scrolls over the fixed backdrop) */
-.route-ai-ml .wrap{position:relative;z-index:2;max-width:1080px;margin:0 auto;padding:0 24px 96px}
+.route-ai-ml .wrap{position:relative;z-index:2;max-width:var(--container);margin:0 auto;padding:0 var(--page-gutter) 96px}
 
 /* back link */
 
@@ -60,7 +60,7 @@ html.route-ai-ml body{
 .route-ai-ml .svc-ico .ln{stroke:var(--fg);stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
 .route-ai-ml .svc-ico .ac{stroke:var(--ac)}
 .route-ai-ml .card h2{font-size:1.35rem;margin-bottom:10px}
-.route-ai-ml .card p{color:var(--mut);line-height:1.65;font-size:.95rem;margin-bottom:16px}
+.route-ai-ml .card p{color:var(--mut);line-height:1.65;font-size:.95rem;margin-bottom:16px;max-width:var(--measure)}
 .route-ai-ml .card ul{list-style:none;display:flex;flex-direction:column;gap:9px}
 .route-ai-ml .card li{position:relative;padding-left:20px;font-size:.9rem;color:var(--fg)}
 .route-ai-ml .card li::before{content:'';position:absolute;left:0;top:7px;width:8px;height:8px;border-radius:50%;
@@ -73,7 +73,7 @@ html.route-ai-ml body{
 .route-ai-ml .why-item{background:rgba(255,255,255,.55);border:1px solid rgba(13,27,51,.08);border-radius:14px;padding:22px 24px}
 .route-ai-ml .why-item h3{font-size:1.08rem;margin-bottom:8px;display:flex;align-items:center;gap:9px}
 .route-ai-ml .why-item h3::before{content:'';width:10px;height:10px;border-radius:3px;background:var(--ac);flex-shrink:0}
-.route-ai-ml .why-item p{color:var(--mut);line-height:1.65;font-size:.94rem}
+.route-ai-ml .why-item p{color:var(--mut);line-height:1.65;font-size:.94rem;max-width:var(--measure)}
 
 /* tech chips */
 .route-ai-ml .tech{text-align:center;margin-bottom:70px}
@@ -109,7 +109,7 @@ html.route-ai-ml body{
   .route-ai-ml .hero-art{order:-1;max-width:380px;margin:0 auto}
 }
 @media(max-width:680px){
-  .route-ai-ml .wrap{padding:0 18px 72px}
+  .route-ai-ml .wrap{padding-bottom:72px}
   .route-ai-ml .hero{margin-top:104px;margin-bottom:44px}
   .route-ai-ml .hero p{font-size:1rem}
   .route-ai-ml .hero-art{max-width:300px}

@@ -29,7 +29,7 @@ html.route-ai-solutions body{
 .route-ai-solutions .slide{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .7s ease,visibility .7s}
 .route-ai-solutions .slide.active{opacity:1;visibility:visible;pointer-events:auto}
 .route-ai-solutions .slide.leaving{opacity:0;visibility:visible}
-.route-ai-solutions .inner{width:min(900px,100%);padding:clamp(110px,15vh,130px) 32px clamp(50px,8vh,90px);display:flex;flex-direction:column;align-items:center;text-align:center;gap:clamp(16px,2.5vh,34px)}
+.route-ai-solutions .inner{width:min(calc(860px + 2 * var(--page-gutter)),100%);padding:clamp(110px,15vh,130px) var(--page-gutter) clamp(50px,8vh,90px);display:flex;flex-direction:column;align-items:center;text-align:center;gap:clamp(16px,2.5vh,34px)}
 .route-ai-solutions .bignum{position:absolute;top:11vh;left:50%;transform:translate(-50%,30px);font-family:var(--font-grotesk);font-weight:700;
   font-size:clamp(7rem,20vw,16rem);line-height:1;opacity:.05;user-select:none;pointer-events:none;transition:transform 1s;}
 .route-ai-solutions .slide.active .bignum{transform:translate(-50%,0)}
@@ -49,7 +49,7 @@ html.route-ai-solutions body{
 .route-ai-solutions .eyebrow::before, .route-ai-solutions .eyebrow::after{content:'';width:26px;height:1.5px;background:var(--ac);transition:background 1.1s}
 .route-ai-solutions .slide h2{font-size:clamp(1.8rem,4vw,3.1rem);line-height:1.08;letter-spacing:-.02em;font-weight:700}
 .route-ai-solutions .slide h2 em{font-style:normal;color:var(--ac);transition:color 1.1s}
-.route-ai-solutions .desc{font-size:clamp(.85rem,1.8vh,1.02rem);line-height:1.7;color:var(--mut);max-width:1000px;transition:color 1.1s}
+.route-ai-solutions .desc{font-size:clamp(.85rem,1.8vh,1.02rem);line-height:1.7;color:var(--mut);max-width:var(--measure);transition:color 1.1s}
 .route-ai-solutions .meta{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;align-items:center;margin-top:4px}
 .route-ai-solutions .indus{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:.92rem}
 .route-ai-solutions .indus span{font-family:var(--font-mono),monospace;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;opacity:.55;font-weight:500}
@@ -178,7 +178,7 @@ html.route-ai-solutions body{
 .route-ai-solutions .rstat .bar span{position:absolute;left:0;top:0;bottom:0;background:var(--s);border-radius:3px}
 .route-ai-solutions .rstat .bar.f span{animation:r_ai_solutions_fillX 3s ease-in-out infinite;transform-origin:left}
 .route-ai-solutions #hud{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:50;display:none;align-items:center;justify-content:space-between;gap:30px;
-  width:min(1100px,calc(100% - 36px));padding:11px 22px;border-radius:99px;
+  width:min(var(--container-max),calc(100% - 2 * var(--page-gutter)));padding:11px 22px;border-radius:99px;
   background:linear-gradient(135deg,rgba(255,255,255,.14),rgba(255,255,255,.04));
   -webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);
   border:1px solid rgba(255,255,255,.2);
@@ -194,7 +194,7 @@ html.route-ai-solutions body{
 .route-ai-solutions #hint .wheel::after{content:'';position:absolute;left:50%;top:5px;width:3px;height:6px;margin-left:-1.5px;border-radius:2px;background:currentColor;animation:r_ai_solutions_wheelDot 1.6s ease-in-out infinite}
 @keyframes r_ai_solutions_wheelDot{0%{transform:translateY(0);opacity:1}70%{transform:translateY(10px);opacity:0}100%{opacity:0}}
 @media(max-width:920px){
-.route-ai-solutions .inner{padding:clamp(100px,14vh,120px) 22px clamp(40px,6vh,80px);gap:clamp(12px,2vh,22px)}
+.route-ai-solutions .inner{padding:clamp(100px,14vh,120px) var(--page-gutter) clamp(40px,6vh,80px);gap:clamp(12px,2vh,22px)}
 .route-ai-solutions .laptop{width:min(88vw, 40vh)}
 .route-ai-solutions #hint span{display:none}
 .route-ai-solutions #hud{padding:9px 16px}

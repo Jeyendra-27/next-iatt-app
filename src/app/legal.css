@@ -11,7 +11,7 @@ html.route-legal body{font-family:var(--font-inter),sans-serif;background:var(--
   background-size:48px 48px;overflow-x:hidden}
 .route-legal h1,.route-legal h2,.route-legal h3,.route-legal h4{font-family:var(--font-grotesk),sans-serif}
 .route-legal .mono{font-family:var(--font-mono),monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
-.route-legal .wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.route-legal .wrap{max-width:var(--container);margin:0 auto;padding:0 var(--page-gutter)}
 .route-legal a{color:inherit;text-decoration:none}
 .route-legal ::selection{background:var(--blue);color:#fff}
 .route-legal #gridCanvas{position:fixed;inset:0;width:100vw;height:100vh;z-index:-1;pointer-events:none}
@@ -58,7 +58,7 @@ html.route-legal body{font-family:var(--font-inter),sans-serif;background:var(--
 .route-legal .legal-sec:first-child{padding-top:0;border-top:none}
 .route-legal .legal-sec h2{display:flex;align-items:baseline;gap:12px;font-size:1.3rem;letter-spacing:-.01em;margin-bottom:14px}
 .route-legal .legal-sec h2 .idx{font-family:var(--font-mono),monospace;font-size:.82rem;color:var(--blue);flex-shrink:0}
-.route-legal .legal-sec p{color:var(--muted);line-height:1.8;margin-bottom:12px}
+.route-legal .legal-sec p{color:var(--muted);line-height:1.8;margin-bottom:12px;max-width:var(--measure)}
 .route-legal .legal-sec p:last-child{margin-bottom:0}
 .route-legal .legal-sec a[href^="mailto"]{color:var(--blue);font-weight:600}
 

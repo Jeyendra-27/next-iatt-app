@@ -15,6 +15,19 @@
   --muted:#56688A;
   --card:#FFFFFF;
   --line:#C9D6EE;
+
+  /* ---------- Layout: the one source of truth for page width ----------
+     --container-max  widest the content area gets (wider screens centre it)
+     --page-gutter    side space between the screen edge and the content:
+                      16px on phones, growing with the screen, 48px at most
+     --container      full width of a centred wrapper = content + both gutters
+     --measure        comfortable reading width for running text (about
+                      70-75 characters: Inter's "0", which sets the ch
+                      unit, is wider than an average letter) */
+  --container-max:1320px;
+  --page-gutter:clamp(16px,3vw,48px);
+  --container:calc(var(--container-max) + 2 * var(--page-gutter));
+  --measure:58ch;
 }
 
 *{margin:0;padding:0;box-sizing:border-box}
@@ -42,7 +55,7 @@ a{color:inherit;text-decoration:none}
 nav{
   position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:100;
   display:flex;align-items:center;justify-content:space-between;gap:30px;
-  width:min(1320px,calc(100% - 36px));padding:10px 12px 10px 22px;border-radius:99px;
+  width:min(var(--container-max),calc(100% - 2 * var(--page-gutter)));padding:10px 12px 10px 22px;border-radius:99px;
   /* Liquid glass: near-clear material, light bends at the rim rather than fogging the middle */
   background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.06) 46%,rgba(255,255,255,.16));
   -webkit-backdrop-filter:blur(6px) saturate(190%) brightness(1.07);
@@ -368,7 +381,7 @@ main:focus{outline:none}
   border-top:1px solid var(--line);
   overflow:hidden;
 }
-.sf-wrap{max-width:1320px;margin:0 auto;padding:72px 28px 28px}
+.sf-wrap{max-width:var(--container);margin:0 auto;padding:72px var(--page-gutter) 28px}
 
 /* --- top: blurb + link columns --- */
 .sf-top{
@@ -438,7 +451,7 @@ main:focus{outline:none}
   .sf-blurb small{max-width:420px}
 }
 @media(max-width:560px){
-  .sf-wrap{padding:56px 20px 22px}
+  .sf-wrap{padding:56px var(--page-gutter) 22px}
   .sf-top{grid-template-columns:1fr;gap:30px;margin-bottom:52px}
   .sf-brand{margin-bottom:40px}
   .sf-bottom{flex-direction:column;align-items:flex-start;gap:10px}

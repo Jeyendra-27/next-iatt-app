@@ -1,6 +1,6 @@
 /* 404 and error pages: shared, scoped under .status-page */
 .status-page .sp-wrap{
-  max-width:720px;margin:0 auto;padding:160px 24px 96px;
+  max-width:calc(720px + 2 * var(--page-gutter));margin:0 auto;padding:160px var(--page-gutter) 96px;
   min-height:70vh;display:flex;flex-direction:column;justify-content:center;
 }
 .status-page .sp-code{

@@ -25,7 +25,8 @@ html.route-solutions body{
 .route-solutions .slide{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .7s ease,visibility .7s}
 .route-solutions .slide.active{opacity:1;visibility:visible;pointer-events:auto}
 .route-solutions .slide.leaving{opacity:0;visibility:visible}
-.route-solutions .inner{width:min(1220px,100%);padding:64px 48px 90px;display:grid;grid-template-columns:1.08fr .92fr;gap:60px;align-items:center}
+/* side padding never below 56px here: the laptop base overhangs its column by 7% */
+.route-solutions .inner{width:min(var(--container),100%);padding:64px max(var(--page-gutter),56px) 90px;display:grid;grid-template-columns:1.08fr .92fr;gap:60px;align-items:center}
 .route-solutions .bignum{
   position:absolute;top:9vh;right:3vw;font-family:var(--font-grotesk);font-weight:700;
   font-size:clamp(7rem,20vw,17rem);line-height:1;opacity:.07;user-select:none;pointer-events:none;
@@ -140,7 +141,7 @@ html.route-solutions body{
 .route-solutions #hud{
   position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:50;
   display:flex;align-items:center;justify-content:space-between;gap:30px;
-  width:min(1100px,calc(100% - 36px));padding:11px 22px;
+  width:min(var(--container-max),calc(100% - 2 * var(--page-gutter)));padding:11px 22px;
   border-radius:99px;
   background:linear-gradient(135deg,rgba(255,255,255,.2),rgba(255,255,255,.05));
   -webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);
@@ -158,7 +159,7 @@ html.route-solutions body{
 .route-solutions #hint .wheel::after{content:'';position:absolute;left:50%;top:5px;width:3px;height:6px;margin-left:-1.5px;border-radius:2px;background:currentColor;animation:r_solutions_wheelDot 1.6s ease-in-out infinite}
 @keyframes r_solutions_wheelDot{0%{transform:translateY(0);opacity:1}70%{transform:translateY(10px);opacity:0}100%{opacity:0}}
 @media(max-width:920px){
-.route-solutions .inner{grid-template-columns:1fr;gap:30px;padding:84px 26px 100px;overflow:hidden}
+.route-solutions .inner{grid-template-columns:1fr;gap:30px;padding:84px var(--page-gutter) 100px;overflow:hidden}
 .route-solutions .slide.rev .inner{grid-template-columns:1fr}
 .route-solutions .inner>.devwrap, .route-solutions .slide.rev .inner>.devwrap{order:0}
 .route-solutions .inner>div:not(.devwrap), .route-solutions .slide.rev .inner>div:not(.devwrap){order:1}
@@ -174,7 +175,7 @@ html.route-solutions body{
 /* Phones: hide the laptop & phone mockups entirely */
 .route-solutions .devwrap{display:none}
 /* slide becomes text-only, filling the width */
-.route-solutions .inner{grid-template-columns:1fr;gap:0;padding:90px 22px 90px;overflow:hidden}
+.route-solutions .inner{grid-template-columns:1fr;gap:0;padding:90px var(--page-gutter) 90px;overflow:hidden}
 .route-solutions .slide.rev .inner{grid-template-columns:1fr}
 /* remove the bottom (horizontal) scrollbar on the fixed deck */
 html.route-solutions, html.route-solutions body{overflow:hidden}

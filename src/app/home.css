@@ -23,7 +23,7 @@ html.route-home body{
 }
 .route-home h1, .route-home h2, .route-home h3, .route-home .display{font-family:var(--font-grotesk),sans-serif}
 .route-home .mono{font-family:var(--font-mono),monospace;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
-.route-home .wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.route-home .wrap{max-width:var(--container);margin:0 auto;padding:0 var(--page-gutter)}
 .route-home a{color:inherit;text-decoration:none}
 .route-home ::selection{background:var(--blue);color:#fff}
 .route-home .btn{
@@ -186,7 +186,7 @@ html.route-home body{
 .route-home #progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:300;background:linear-gradient(90deg,var(--blue),var(--signal));transition:width .1s linear}
 .route-home .hero{overflow:hidden}
 .route-home #gridCanvas{position:fixed;inset:0;width:100vw;height:100vh;z-index:-1;pointer-events:none}
-.route-home .hero .wrap{position:relative;z-index:2}
+.route-home .hero .wrap{position:relative;z-index:2;width:100%}
 .route-home .hero .deco, .route-home .hero .drift{z-index:1}
 .route-home .deco{position:absolute;pointer-events:none;opacity:.5;z-index:0}
 .route-home .spin{animation:r_home_spin 18s linear infinite}
@@ -340,6 +340,10 @@ html.route-home body{
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   gap: 18px;
+}
+/* wide screens: two even rows of five (the 10 industries) */
+@media (min-width: 1000px) {
+  .route-home .ind-grid { grid-template-columns: repeat(5, 1fr); }
 }
 .route-home .ind-box {
   display: flex;

@@ -9,7 +9,7 @@ html.route-about body{font-family:var(--font-inter),sans-serif;background:var(--
   background-size:48px 48px;overflow-x:hidden}
 .route-about h1, .route-about h2, .route-about h3{font-family:var(--font-grotesk),sans-serif}
 .route-about .mono{font-family:var(--font-mono),monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
-.route-about .wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.route-about .wrap{max-width:var(--container);margin:0 auto;padding:0 var(--page-gutter)}
 .route-about a{color:inherit;text-decoration:none}
 .route-about ::selection{background:var(--blue);color:#fff}
 .route-about #gridCanvas{position:fixed;inset:0;width:100vw;height:100vh;z-index:-1;pointer-events:none}
